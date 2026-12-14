@@ -1611,6 +1611,141 @@
       "published_on": "2026-11-18",
       "checked_on": "2026-11-20",
       "review_days": 14
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
+      "title": "GPT-6.3 Astra model specifications",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "openai-gpt-6-3-astra-launch",
+      "title": "Introducing GPT-6.3 Astra",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "openai-gpt-6-3-astra-pricing",
+      "title": "OpenAI API text, audio and tool pricing",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "openai-6-3-audio-understanding",
+      "title": "Audio understanding in the Responses API",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/audio-understanding",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "openai-6-3-video-understanding",
+      "title": "Video understanding in the Responses API",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/tools-video-understanding",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "cognition-gpt-6-3-astra-frontiercode",
+      "title": "FrontierCode 2.0 results for GPT-6.3 Astra",
+      "publisher": "Cognition",
+      "url": "https://cognition.com/frontiercode",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "arena-gpt-6-3-astra-frontend-dec13",
+      "title": "GPT-6.3 Astra in WebDev Arena Frontend, December 13",
+      "publisher": "Arena",
+      "url": "https://arena.ai/leaderboard/code/webdev/frontend/models/gpt-6.3-astra-max-4tlc",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "plotly-gpt-6-3-astra",
+      "title": "GPT-6.3 Astra on Plotly DataAnalyticsBench",
+      "publisher": "Plotly",
+      "url": "https://plotly.com/blog/gpt-6-3-astra-plotly-data-analytics-bench/",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "aa-gpt-6-3-astra",
+      "title": "Artificial Analysis independent evaluations of GPT-6.3 Astra",
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "aa-automationbench-workflow-method",
+      "title": "AutomationBench-AA simulated SaaS workflow methodology",
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "gpt-6.3-astra-community-kingy-deliverables",
+      "title": "Kingy audits the files behind 30 Astra completion claims",
+      "url": "https://kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/",
+      "publisher": "Kingy AI / Curtis Pyke",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "gpt-6.3-astra-community-sulat-audio",
+      "title": "Sulat times sound events on recordings with known answers",
+      "url": "https://news.sulat.com/2026/12/12/audio-understanding/",
+      "publisher": "Sulat / JP Caparas",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "gpt-6.3-astra-community-creator-magic-persistent",
+      "title": "Creator Magic reports results and restarts on a persistent film task",
+      "url": "https://creatormagic.ai/blog/gpt-6-3-astra-persistent-mode/",
+      "publisher": "Creator Magic / Mike Russell",
+      "published_on": "2026-12-12",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "gpt-6.3-astra-community-every-editing",
+      "title": "Every tries iterative editing on three essays",
+      "url": "https://every.to/vibe-check/gpt-6-3",
+      "publisher": "Every / Katie Parrott",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "openai-chatgpt-work-codex-included-usage",
+      "title": "OpenAI ChatGPT Work and Codex included usage",
+      "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "publisher": "OpenAI",
+      "published_on": null,
+      "checked_on": "2026-12-14",
+      "review_days": 14
     }
   ]
 }

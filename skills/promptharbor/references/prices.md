@@ -44,18 +44,31 @@ range is shown as unknown. Empty `tiers` means no verified standard quote, not
 free inference. `audit` reports stale priced records without making permanently
 missing quotes overdue.
 
+## ChatGPT plan usage
+
+GPT-6.3 Astra has about 3× the included usage of GPT-6.2 Astra on the same
+Plus, Pro, or eligible Business plan when using Standard speed in ChatGPT
+Work and Codex. Actual task counts depend on workload. Purchased credits
+have the same per-token rates for both models at Standard speed. Calls made
+using an API key follow API pricing. [Plan usage](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) ·
+[Credit rates](https://learn.chatgpt.com/docs/pricing)
+
 ## Scope and current distinctions
 
 - Catalog OpenAI models apply 2× input and 1.5× output rates to the full request
   above 272K input tokens. GPT-6.2 Sol is $2 / $10 through 272K and $4 / $15
-  above 272K. GPT-6.2 Astra is $8 / $40 through 272K and $16 / $60 above
-  272K. Both display long-input rates through the 922K API input limit.
+  above 272K. GPT-6.2 Astra and GPT-6.3 Astra are $8 / $40 through 272K
+  and $16 / $60 above 272K. All three display long-input rates through
+  the 922K API input limit.
   Legacy budget inputs cover the short tier.
+  [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra),
   [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol),
   [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra),
   [Sol 6.1](https://developers.openai.com/api/docs/models/gpt-6.1-sol),
   [Luna](https://developers.openai.com/api/docs/models/gpt-6-luna).
 
+- For GPT-6.3 Astra, a minute of audio uses about 600 context tokens and
+  1,200 billable input tokens after its 2× audio multiplier. [Audio pricing and limits](https://developers.openai.com/api/docs/guides/audio-understanding).
 - Claude Haiku 5.5 uses $0.10 / $0.50 through 100K input and $0.50 / $2.50 above
   100K, through its 1M context. Other catalog Claude models use standard rates
   across 1M. [Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing).
@@ -99,7 +112,7 @@ missing quotes overdue.
   costs. Qwen3.8-27B has no single verified standard hosted USD quote in this
   snapshot, so its column says unknown instead of $0.
 
-Neon and both GPT-6.2 models were checked on 2026-11-20. Carbon, Hydrogen
+GPT-6.3 Astra was checked on 2026-12-14. Neon and both GPT-6.2 models were checked on 2026-11-20. Carbon, Hydrogen
 and Fable 5.2 were checked on 2026-11-13, Kimi K3.1 Pro on 2026-10-27, and
 Argon on 2026-10-14. Other observations retain their own check
 dates, including 2026-10-08. A new model does not renew older catalog prices. Cached tokens, batch/fast/priority service, audio/image billing,

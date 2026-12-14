@@ -144,3 +144,12 @@ evaluation fixtures and scoring process are in `evals/`.
   translations, taxonomy and ranking policy are identical. Exact-resource
   tests cover requests limited to removed model IDs. The maintenance report
   has no entries due for the three new models.
+
+## GPT-6.3 Astra · 2026-12-14
+
+- All 139 unit tests, repository checks and skill validation passed.
+- The exact model remained eligible for native audio and was excluded when the
+  job required direct video input. The 272,000/272,001 price boundary and the
+  922,000-input limit were verified.
+- The extracted v0.4.5 ZIP reproduced the saved Chinese audio recommendation.
+  Existing model, evidence and community records retained their original dates.

@@ -6278,6 +6278,261 @@
           "assessed_on": "2026-11-20"
         }
       }
+    },
+    {
+      "id": "gpt-6.3-astra-capabilities",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "openai-gpt-6-3-astra",
+      "kind": "official_capability",
+      "claim": "OpenAI documents native audio input, tool-assisted video understanding, function calling, and persistent reasoning.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "audio.understand",
+        "vision.video",
+        "agent.workflow",
+        "agent.computer",
+        "agent.long",
+        "context.synthesis"
+      ],
+      "measurement": null,
+      "setting": "The Responses API accepts audio directly. A configured video_read tool can inspect uploaded or host-served video. Persistent reasoning is a separate operating mode.",
+      "limitations": "Video needs the tool even when the source clip is uploaded. Published support and context capacity establish eligibility in supported environments; this entry provides no quality measurement.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.3-astra-frontiercode-2",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "cognition-gpt-6-3-astra-frontiercode",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a 44.1% mergeability score and a 48.4% pass rate. In the same Codex max setting, GPT-6.2 Astra scored 44.2% with a 48.2% pass rate.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 44.1,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Codex; max effort; all 132 tasks"
+      },
+      "setting": "Codex at max on all 132 repository tasks. Observed cost per rollout was $4.56 for GPT-6.3 Astra and $5.97 for GPT-6.2 Astra under this setup.",
+      "limitations": "The small observed score gaps offer little evidence of a quality change. Results and rollout costs are specific to the harness, task mix and effort.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.3-astra-webdev-frontend-dec13",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "arena-gpt-6-3-astra-frontend-dec13",
+      "kind": "independent_eval",
+      "claim": "Arena recorded a frontend preference rating of 1,993 with a displayed interval of ±25 and 1,314 votes for GPT-6.3 Astra (Max).",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1993,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "December 13 frontend category snapshot. Human raters compared web applications generated from prompts.",
+      "limitations": "Pairwise visual and interaction preferences depend on the opponent pool, prompts, and deployment. This does not measure production readiness or reference-to-code fidelity.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.3-astra-plotly-analytics",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "plotly-gpt-6-3-astra",
+      "kind": "independent_eval",
+      "claim": "Plotly reports 39/43 passes on the first run and 40/43 on rerun, including 20/20 routine analytics questions on the first run. Its earlier GPT-6.2 Astra run scored 41/43.",
+      "direct_tasks": [
+        "data.analysis",
+        "data.sql"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "DataAnalyticsBench",
+        "version": "December 11, 2026 release run",
+        "metric": "questions passed on initial run",
+        "value": 39,
+        "unit": "questions out of 43",
+        "protocol": "Plotly Studio Embedded via OpenRouter; provider defaults; private synthetic warehouse exam"
+      },
+      "setting": "Plotly Studio Embedded used OpenRouter provider defaults with the same harness and grading as its other releases. GPT-6.3 Astra cost $5.42 on the first run, compared with $4.11 for GPT-6.2 Astra.",
+      "limitations": "The question set is private and the warehouse is synthetic. The one- to two-question gap is within observed repeat-run variation. The report does not establish matched reasoning effort between versions.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.3-astra-automationbench-aa",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "aa-gpt-6-3-astra",
+      "kind": "independent_eval",
+      "claim": "Artificial Analysis reports 74.8% on AutomationBench-AA for GPT-6.3 Astra in Persistent mode.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [
+        "agent.long"
+      ],
+      "measurement": {
+        "benchmark": "AutomationBench-AA",
+        "version": "657-task simulated SaaS workflow suite",
+        "metric": "average share of objectives completed without guardrail violations",
+        "value": 74.8,
+        "unit": "percent",
+        "protocol": "Artificial Analysis independent evaluation; Persistent reasoning mode; partial-credit workflow objective scoring"
+      },
+      "setting": "The 657-task benchmark uses simulated business applications across six domains. The score averages the share of objectives achieved without violating task restrictions.",
+      "limitations": "This is partial objective credit in a specific operating mode. It differs from Zapier's fully completed task rate and gives no direct guarantee of reliable execution in production apps.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.3-astra-community-01",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "gpt-6.3-astra-community-kingy-deliverables",
+      "kind": "community_test",
+      "claim": "All six browser apps and all six workbooks passed the author’s functional checks on their first submissions. All six app sessions disclosed that they had been unable to verify the result in a live browser.",
+      "direct_tasks": [
+        "software.frontend",
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Part of 30 offline assignments run once each in Codex CLI 0.177.1 at high effort. Kingy used Chrome and Playwright for the apps and recalculated the workbooks in LibreOffice with held-out input changes.",
+      "limitations": "Small, precisely specified assignments with one submission each. The selected backend was inferred from the Codex request. The checks covered specified behavior, with no assessment of design quality or Microsoft Excel compatibility.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null,
+      "community": {
+        "author": "Curtis Pyke",
+        "origin_id": "kingyai-astra63-30-job-checks-20261211",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-14",
+        "artifact_urls": [
+          "https://kingy.ai/wp-content/uploads/astra-completion-20261212-54deefc3ca/web01.html",
+          "https://kingy.ai/wp-content/uploads/astra-completion-20261212-54deefc3ca/evidence.zip"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "Public artifacts and held-out functional checks support narrowly defined browser and spreadsheet work. The host’s browser limitation still calls for local verification.",
+          "confidence": "low",
+          "assessed_on": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.3-astra-community-02",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "gpt-6.3-astra-community-sulat-audio",
+      "kind": "community_test",
+      "claim": "Astra located a chime, a refund request and an offer within roughly two seconds of their known positions. It listed the non-speech events from a separate 12-second clip in the correct order across three requests.",
+      "direct_tasks": [
+        "audio.understand"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "The author called the Responses API with the exact API ID and default settings, supplied synthetic clips directly, and repeated the four support-call prompts as separate requests.",
+      "limitations": "The principal test used one scripted 45-second call and one short non-speech clip. It offers limited coverage of real recordings with overlap, accents, noise or multiple languages.",
+      "reported_on": "2026-12-12",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null,
+      "community": {
+        "author": "JP Caparas",
+        "origin_id": "sulat-astra63-audio-timing-20261212",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-14",
+        "artifact_urls": [
+          "https://news.sulat.com/wp-content/uploads/2026/12/openai-audio-understanding-astra-timestamps-vs-truth.png"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "Known event times and repeated checks support timing and identification on these short clips. The small synthetic set limits transfer.",
+          "confidence": "low",
+          "assessed_on": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.3-astra-community-03",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "gpt-6.3-astra-community-creator-magic-persistent",
+      "kind": "community_test",
+      "claim": "Astra produced three versions of a 90-second code-rendered film and resumed from saved files. The author reports two server errors at 61 minutes and four restarts in total.",
+      "direct_tasks": [
+        "agent.long"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "One API task in persistent mode; the author explicitly requested versioned outputs. The report includes the prompt, rendered versions and a screenshot of the failure.",
+      "limitations": "One creative project with human restarts. Mike Russell discloses that he is an OpenAI Codex Ambassador. The report cannot establish a platform-wide failure rate.",
+      "reported_on": "2026-12-12",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null,
+      "community": {
+        "author": "Mike Russell",
+        "origin_id": "creator-magic-astra63-persistent-film-20261212",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-14",
+        "artifact_urls": [
+          "https://creatormagic.ai/_astro/gpt-6-3-astra-persistent-mode-crash.CVCTBdM1_Z1hkjz9.webp",
+          "https://x.com/imikerussell/status/2131531998074138720"
+        ],
+        "rating": {
+          "value": 5.5,
+          "rationale": "Versioned outputs made the delivered work recoverable, while recurrent interruptions limit confidence in this session as an unattended long run.",
+          "confidence": "low",
+          "assessed_on": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "gpt-6.3-astra-community-04",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "gpt-6.3-astra-community-every-editing",
+      "kind": "community_test",
+      "claim": "Parrott reports that Astra asked useful questions during three essay collaborations, incorporated feedback, and got closer to her voice over multiple passes.",
+      "direct_tasks": [
+        "writing.edit"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Firsthand launch-week editorial use with repeated human feedback on three essays. The account appears in the article’s public introduction.",
+      "limitations": "One writer’s perception of voice, without published before-and-after drafts, a blinded grader or standardized settings in the public account.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-14",
+      "comparison_group": null,
+      "community": {
+        "author": "Katie Parrott",
+        "origin_id": "every-astra63-three-essay-editing-20261211",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-14",
+        "artifact_urls": [],
+        "rating": {
+          "value": 6.5,
+          "rationale": "Useful questions and responsiveness to feedback are relevant to iterative editing. The report offers a narrow, subjective voice assessment.",
+          "confidence": "low",
+          "assessed_on": "2026-12-14"
+        }
+      }
     }
   ]
 }

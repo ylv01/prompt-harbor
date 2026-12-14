@@ -1,0 +1,18 @@
+{
+  "prompt": "我有一段合成的多人项目会议录音。请从录音中整理关键决定、未决事项和行动项，标出发言人和可复核的时间点。我现在用 GPT-6.2 Astra，也能使用 GPT-6.3 Astra 和 Gemini 4 Neon。",
+  "language": "zh-CN",
+  "tasks": [
+    "audio.understand"
+  ],
+  "classification_method": "host_semantic",
+  "input_modalities": [
+    "text",
+    "audio"
+  ],
+  "available_models": [
+    "gpt-6.2-astra",
+    "gpt-6.3-astra",
+    "gemini-4-neon"
+  ],
+  "current_model": "gpt-6.2-astra"
+}

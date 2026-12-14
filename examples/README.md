@@ -5,7 +5,8 @@ The current model in fixtures is a declared hypothetical value, not inferred
 from the assistant running the skill. Use `--as-of 2026-10-08` for the historical examples, and
 `--as-of 2026-10-14` for Argon, `--as-of 2026-10-27` for Kimi K3.1 and
 `--as-of 2026-11-13` for Carbon, Hydrogen and Fable 5.2. The Neon example uses
-`--as-of 2026-11-20`. Omit the date for current advice. Reproduce the original
+`--as-of 2026-11-20` and the Astra audio example uses `--as-of 2026-12-14`.
+Omit the date for current advice. Reproduce the original
 October outputs, including the saved handoffs, from the [previous snapshot](https://github.com/ylv01/prompt-harbor/tree/4851e016b37f11b6c427835fec20792e00ea0307).
 
 ## One question
@@ -31,6 +32,7 @@ python skills/promptharbor/scripts/harbor.py recommend --job examples/argon.json
 python skills/promptharbor/scripts/harbor.py recommend --job examples/kimi31.json
 python skills/promptharbor/scripts/harbor.py recommend --job examples/november-models.json
 python skills/promptharbor/scripts/harbor.py recommend --job examples/neon.json --as-of 2026-11-20
+python skills/promptharbor/scripts/harbor.py recommend --job examples/gpt63-astra-audio.json --as-of 2026-12-14
 ```
 
 A backtest combines quantitative methodology and repository work. Coding evidence
@@ -83,6 +85,10 @@ Complete task records are preserved in [the evidence catalog](../skills/promptha
 `neon.json` compares Neon and Hydrogen for SQL and analytics on a synthetic
 data warehouse. See the [saved Chinese recommendation](neon-output.zh-CN.md)
 for task evidence, standard API prices and switching advice.
+
+`gpt63-astra-audio.json` asks for decisions and action items from a synthetic
+meeting recording. The saved recommendation checks which user-listed models
+accept audio input. [Chinese audio output](gpt63-astra-audio-output.zh-CN.md)
 
 ## A whole engineering project
 

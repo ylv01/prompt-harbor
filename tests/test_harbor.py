@@ -3,7 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,7 +109,9 @@ class RecommendationTests(unittest.TestCase):
         self.assertEqual([r['model_id'] for r in affordable['recommendations']], ['glm-5.3-flash'])
 
     def test_old_snapshot_cannot_claim_current_winner(self):
-        r = harbor.route({'tasks':['software.repo']}, self.data, date(2027,1,1))
+        snapshot = date.fromisoformat(self.data['models']['snapshot_date'])
+        expired = snapshot + timedelta(days=self.data['policy']['metadata_max_age_days'] + 1)
+        r = harbor.route({'tasks':['software.repo']}, self.data, expired)
         self.assertFalse(r['candidates'])
         self.assertEqual(r['decision'], 'insufficient_evidence')
 
