@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.5 — 2026-12-14
+
+- Add `gpt-6.3-astra` with exact-version task evidence, community reports and
+  both Standard text pricing tiers. Document included usage for eligible
+  ChatGPT plans at Standard speed.
+- Record native audio input and tool-based video analysis. Add a Chinese audio
+  example and regression coverage for input modalities and price boundaries.
+
 ## 0.4.4 — 2026-11-20
 
 - Add Gemini 4 Neon with task evidence, community reports, a standard API price

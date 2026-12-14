@@ -1506,6 +1506,55 @@
       "setting": "在已登录的 Codex 中使用 high 档位和默认速度，配合 Blender 5.2.1。作者另用保留的第三视角检查结果，并重新打开保存的文件。",
       "limitations": "只有一份干净的合成场景，每个模型只运行一次，地标由人工标注。源图缺少真实拍摄中的相机变化。",
       "rating_rationale": "可编辑场景和另行核验的结果支持范围明确的空间重建。桌宽偏差与单场景限制了可迁移性。"
+    },
+    "gpt-6.3-astra-capabilities": {
+      "claim": "OpenAI 文档确认原生音频输入、借助工具的视频理解、函数调用及持久推理。",
+      "setting": "Responses API 可直接接收音频。配置 video_read 工具后，可检查上传或由宿主提供的视频。持久推理是独立工作模式。",
+      "limitations": "即使已经上传视频，仍需启用相应工具。这条记录证明在支持的环境下可使用这些能力和上下文容量，无质量评测数据。"
+    },
+    "gpt-6.3-astra-frontiercode-2": {
+      "claim": "Cognition 公布可合并性得分为 44.1%，通过率为 48.4%。在同一 Codex max 设置下，GPT-6.2 Astra 得分为 44.2%，通过率为 48.2%。",
+      "setting": "在 Codex max 档位运行全部 132 项代码库任务。该设置下，GPT-6.3 Astra 单次执行实测花费为 4.56 美元，GPT-6.2 Astra 为 5.97 美元。",
+      "limitations": "实测分差很小，难以据此判断质量变化。结果和单次执行成本取决于框架、任务组合和推理档位。"
+    },
+    "gpt-6.3-astra-webdev-frontend-dec13": {
+      "claim": "Arena 为 GPT-6.3 Astra（Max）记录的前端偏好分为 1,993，页面显示区间为 ±25，有 1,314 票。",
+      "setting": "12 月 13 日前端分榜快照。人工投票者对比根据提示生成的网页应用。",
+      "limitations": "界面和交互偏好取决于对手集合、提示和部署。该评测不衡量生产环境就绪程度或按参考图实现的保真度。"
+    },
+    "gpt-6.3-astra-plotly-analytics": {
+      "claim": "Plotly 公布首轮通过 39/43，复跑通过 40/43。首轮常规分析题通过 20/20。此前 GPT-6.2 Astra 的一次运行通过 41/43。",
+      "setting": "Plotly Studio Embedded 通过 OpenRouter 使用服务商默认设置，框架和评分与其其他发布测试一致。GPT-6.3 Astra 首轮花费 5.42 美元，GPT-6.2 Astra 的实测花费为 4.11 美元。",
+      "limitations": "题库未公开，数据仓库是合成的。一到两题的差异处于已观测的复跑波动内。报告没有确认不同版本使用相同推理档位。"
+    },
+    "gpt-6.3-astra-automationbench-aa": {
+      "claim": "Artificial Analysis 测得 GPT-6.3 Astra 在持久推理模式下的 AutomationBench-AA 得分为 74.8%。",
+      "setting": "评测覆盖六个业务领域的 657 项模拟应用任务，按在遵守任务限制的情况下完成的目标比例取平均。",
+      "limitations": "该指标是指定运行模式下的目标部分得分，与 Zapier 的整项任务完成率不同，也无法直接保证生产环境中的执行可靠性。"
+    },
+    "gpt-6.3-astra-community-01": {
+      "claim": "六个浏览器应用和六份工作簿的首份提交均通过作者的功能检查。六次应用会话都明确说明未能在实际浏览器中验证结果。",
+      "setting": "30 项离线任务的一个子集。每项在 Codex CLI 0.177.1 的 high 档位运行一次。Kingy 用 Chrome 和 Playwright 检查应用，并在 LibreOffice 中用未向模型公开的输入变更重新计算工作簿。",
+      "limitations": "任务范围小、要求明确，每项只提交一次。实际后端依据 Codex 的请求型号判断。只核对规定行为，未评价设计质量或 Microsoft Excel 兼容性。",
+      "rating_rationale": "公开产物和保留用例支持对范围明确的前端和表格任务的判断。宿主的浏览器限制意味着交付方仍需在本地验收。"
+    },
+    "gpt-6.3-astra-community-02": {
+      "claim": "Astra 找到了提示音、退款请求和客服提出的方案，时间与已知位置相差约两秒以内。在另一段 12 秒的音频中，三次请求都按正确顺序列出了非语音事件。",
+      "setting": "作者在 Responses API 的默认设置下指定正式型号，直接输入合成音频，并用独立请求重复测试四个客服通话问题。",
+      "limitations": "主要样本仅有一段 45 秒的脚本通话和一段短非语音音频。对重叠语音、口音、背景噪声或多语言实录的覆盖有限。",
+      "rating_rationale": "已知事件时间与重复核验支持这组短片段的定位和识别结果。合成样本较少，推广范围有限。"
+    },
+    "gpt-6.3-astra-community-03": {
+      "claim": "Astra 生成了三个版本的 90 秒代码渲染短片，并从已保存的文件接续。作者报告两次在第 61 分钟遇到服务端错误，总共重启四次。",
+      "setting": "通过 API 使用 persistent 模式测试一项任务；作者明确要求保留各版本。报告提供提示词、渲染成片和报错截图。",
+      "limitations": "只涉及一个需要人工重启的创作项目。Mike Russell 披露自己是 OpenAI Codex Ambassador。该报告无法估算平台整体故障率。",
+      "rating_rationale": "分版本保存使产物得以恢复。多次中断降低了对这次任务能无人值守跑完的信心。"
+    },
+    "gpt-6.3-astra-community-04": {
+      "claim": "Parrott 说，在合作修改三篇文章时，Astra 提出了有用的问题，采纳了反馈，经过多轮后更贴近她的写作语气。",
+      "setting": "发布当周，作者对三篇文章进行多轮人工反馈。实测描述来自文章公开的导言。",
+      "limitations": "对语气的判断来自一位写作者。公开部分没有修改前后的稿件、盲评或统一的运行设置。",
+      "rating_rationale": "提问质量和吸收反馈的表现与迭代编辑相关。对写作语气的判断范围有限，也带有主观性。"
     }
   },
   "models": {
@@ -1670,6 +1719,15 @@
         "于 2026 年 11 月 17 日上线。支持文本、图片输入和文本输出。完整上下文窗口为 105 万 Token，最大输入 92.2 万，最大输出 12.8 万。知识截止 2026 年 5 月 18 日。",
         "推理档位为 low、medium、high、xhigh 和 max。Responses API 配置相应工具后支持网页或文件检索、函数调用和电脑操作，并提供多 Agent 委派测试版。",
         "标准 API 在输入不超过 27.2 万 Token 时，缓存输入价格为每百万 Token $0.40。超过 27.2 万时，整次请求按长上下文档位计费。"
+      ]
+    },
+    "gpt-6.3-astra": {
+      "notes": [
+        "2026 年 12 月 11 日发布。支持文本、图像和音频输入，输出文本。原生音频可通过 Responses API 使用。视频分析需要在支持的集成中启用 Responses API 的视频理解工具。",
+        "总上下文为 105 万 Token，最多输入 92.2 万 Token、输出 12.8 万 Token。OpenAI 公布的知识截止日期为 2026 年 5 月 18 日。",
+        "固定推理档位为 low、medium、high、xhigh 和 max。持久推理是 Responses API 的独立模式。支持函数调用，具体工具取决于集成环境。Fast 模式单独计费。",
+        "短上下文的标准缓存输入价为每百万 Token 0.40 美元。原生音频每分钟占约 600 个上下文 Token，计费约 1,200 个输入 Token。视频费用取决于工具实际读取的画面和音频。",
+        "在 ChatGPT Work 和 Codex 使用 Standard 速度时，Plus、Pro 和含 Work/Codex 用量的 Business 席位，其 GPT-6.3 Astra 套餐内可用量约为同套餐 GPT-6.2 Astra 的 3 倍。实际可完成的任务数随工作量而变。[套餐用量说明](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)。"
       ]
     }
   }

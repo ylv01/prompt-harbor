@@ -1,6 +1,6 @@
 # Community task ratings
 
-Reviewed: **2026-11-20**. All **23** catalog models were searched.
+Reviewed: **2026-12-14**. All **24** catalog models were searched.
 
 Scores are PromptHarbor editorial judgments of specific reported outcomes, on a 0–10 scale. They are not benchmark measurements or global model ratings.
 Unknown task ratings remain unknown. A **proxy** label means only adjacent-task reports support that rating; it is not a direct observation of that task.
@@ -26,12 +26,13 @@ See the [rating rubric and weighting rules](../skills/promptharbor/references/co
 | Claude Haiku 5.5 | No admitted task reports | 3 |
 | Gemini 4 Argon | No admitted task reports | 4 |
 | Kimi K3.1 Pro | No admitted task reports | 5 |
-| Gemini 4 Carbon | `software.frontend` **7.0**; `software.frontend.design` **4.9**; `software.frontend.fidelity` **4.0**; `software.security` **5.5** | 3 |
-| Gemini 4 Hydrogen | `software.frontend` **7.0**; `software.frontend.fidelity` **7.0** (proxy); `software.repo` **6.5** | 2 |
-| Claude Fable 5.2 | `software.architecture` **4.5**; `software.debug` **7.5**; `software.frontend` **7.5**; `software.frontend.design` **7.5**; `software.frontend.fidelity` **7.5** | 3 |
-| Gemini 4 Neon | `context.retrieve` **7.0**; `software.algorithm` **5.5**; `software.frontend` **8.0**; `writing.edit` **8.0** | 4 |
-| GPT-6.2 Sol | `agent.workflow` **6.5**; `software.algorithm` **7.5**; `software.frontend` **7.0**; `software.frontend.design` **7.0**; `vision.spatial` **7.5** | 4 |
-| GPT-6.2 Astra | `agent.long` **4.5**; `software.frontend` **7.5**; `software.frontend.design` **7.5** (proxy); `vision.spatial` **7.5** | 3 |
+| Gemini 4 Carbon | No admitted task reports | 3 |
+| Gemini 4 Hydrogen | No admitted task reports | 2 |
+| Claude Fable 5.2 | No admitted task reports | 3 |
+| Gemini 4 Neon | No admitted task reports | 4 |
+| GPT-6.2 Sol | No admitted task reports | 4 |
+| GPT-6.2 Astra | No admitted task reports | 3 |
+| GPT-6.3 Astra | `agent.long` **5.5**; `audio.understand` **7.5**; `data.spreadsheet` **8.0**; `software.frontend` **8.0**; `writing.edit` **6.5** | 4 |
 
 ## GPT-6.1 Sol
 
@@ -918,10 +919,6 @@ Search: 2026-11-13 · status: reviewed
 
 Queries: `"Gemini 4 Carbon" tested review November 2026`; `"Gemini 4 Carbon" "I" "tested"`; `site:simonwillison.net "Gemini 4 Carbon"`; `site:frontierswe.com "Gemini 4 Carbon"`
 
-- `software.frontend`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend.design`: **4.9/10**, low confidence, direct_and_proxy mapping, 2 origin(s).
-- `software.frontend.fidelity`: **4.0/10**, low confidence, direct mapping, 1 origin(s).
-- `software.security`: **5.5/10**, low confidence, direct mapping, 1 origin(s).
 
 ### [llm-gemini 0.36: Carbon SVG and standalone 3D results](https://simonwillison.net/2026/Nov/10/llm-gemini/)
 
@@ -971,9 +968,6 @@ Search: 2026-11-13 · status: reviewed
 
 Queries: `"Gemini 4 Hydrogen" "I tested" review`; `"Gemini 4 Hydrogen" "thinking" "Terminal"`; `"Gemini 4 Hydrogen" "cflewis"`; `"Gemini 4 Hydrogen" "data-ottawa"`; `"Gemini 4 Hydrogen" benchmark model card`
 
-- `software.frontend`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend.fidelity`: **7.0/10**, low confidence, proxy mapping, 1 origin(s).
-- `software.repo`: **6.5/10**, low confidence, direct mapping, 1 origin(s).
 
 ### [Hydrogen image-to-HTML artifact report](https://news.ycombinator.com/item?id=50474893)
 
@@ -1007,11 +1001,6 @@ Search: 2026-11-13 · status: reviewed
 
 Queries: `"Fable 5.2" "tested" review -site:anthropic.com`; `"Fable 5.2" "I" "test" coding review`; `"Fable 5.2" site:reddit.com/r/ClaudeAI`; `"Fable 5.2" "MineBench"`
 
-- `software.architecture`: **4.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.debug`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend.design`: **7.5/10**, low confidence, direct_and_proxy mapping, 2 origin(s).
-- `software.frontend.fidelity`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
 
 ### [Claude Fable 5.2: five coding tests with internet blocked](https://www.gekkode.com/en/intelligence-artificielle/claude-fable-5-2-review/)
 
@@ -1059,10 +1048,6 @@ Search: 2026-11-20 · status: reviewed
 
 Queries: `"Gemini 4 Neon" tested review`; `"Gemini 4 Neon" "I tried" coding`; `"Gemini 4 Neon" site:news.ycombinator.com OR site:reddit.com`
 
-- `context.retrieve`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
-- `software.algorithm`: **5.5/10**, low confidence, direct mapping, 2 origin(s).
-- `software.frontend`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
-- `writing.edit`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
 
 ### [Gemini 4 Neon hands-on chess page tests](https://www.datacamp.com/blog/gemini-4-neon)
 
@@ -1140,11 +1125,6 @@ Search: 2026-11-20 · status: reviewed
 
 Queries: `GPT-6.2 Sol hands-on tested coding code tests independent`; `GPT-6.2 Sol support tool grounding hands-on repeated trials`; `GPT-6.2 Sol vs Claude Opus 5.5 hands-on shader`
 
-- `agent.workflow`: **6.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.algorithm`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend.design`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
-- `vision.spatial`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
 
 ### [Kingy tests Sol on revised requirements in Python modules](https://kingy.ai/blog/gpt-6-2-sol-prompt-history-coding-test/)
 
@@ -1206,10 +1186,6 @@ Search: 2026-11-20 · status: reviewed
 
 Queries: `GPT-6.2 Astra hands-on website dashboard November 2026`; `GPT-6.2 Astra hands-on Blender reconstruction testing`; `GPT-6.2 Astra long agent firsthand Offloop review`
 
-- `agent.long`: **4.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.frontend.design`: **7.5/10**, low confidence, proxy mapping, 1 origin(s).
-- `vision.spatial`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
 
 ### [Tom's Guide builds an interactive household dashboard with Astra](https://www.tomsguide.com/ai/chatgpt/i-tested-chatgpts-new-gpt-6-2-astra-with-one-prompt-and-built-a-website-id-actually-use)
 
@@ -1250,3 +1226,69 @@ The author reports that Astra could get absorbed in a detail and move off course
 **Rating reason:** The report gives a concrete failure mode for sustained execution. Missing task logs and run counts keep the weight small.
 
 **Limits:** The account gives no task-by-task logs, sample size, effort setting, or measured failure rate.
+
+## GPT-6.3 Astra
+
+Search: 2026-12-14 · status: reviewed
+
+Queries: `"GPT-6.3 Astra" hands on tested December 2026 coding review`; `"GPT-6.3 Astra" tested site:kingy.ai OR site:tomsguide.com OR site:datacamp.com OR site:eesel.ai December 2026`; `"GPT-6.3 Astra" "I tested" spreadsheet video understanding long context first-hand December 2026`; `"GPT-6.3 Astra" benchmark writing editing hands on original site:every.to OR site:kingy.ai OR site:datacamp.com OR site:hwbusters.com`
+
+- `agent.long`: **5.5/10**, low confidence, direct mapping, 1 origin(s).
+- `audio.understand`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
+- `data.spreadsheet`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `writing.edit`: **6.5/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Kingy audits the files behind 30 Astra completion claims](https://kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/)
+
+**8/10** · mixed · artifact_report · low confidence. Author: Curtis Pyke.
+Reported: 2026-12-11 · first seen: 2026-12-14 · assessed: 2026-12-14.
+Direct tasks: `software.frontend`, `data.spreadsheet`. Proxy tasks: None.
+
+All six browser apps and all six workbooks passed the author’s functional checks on their first submissions. All six app sessions disclosed that they had been unable to verify the result in a live browser.
+
+**Rating reason:** Public artifacts and held-out functional checks support narrowly defined browser and spreadsheet work. The host’s browser limitation still calls for local verification.
+
+**Limits:** Small, precisely specified assignments with one submission each. The selected backend was inferred from the Codex request. The checks covered specified behavior, with no assessment of design quality or Microsoft Excel compatibility.
+
+Artifacts: [artifact 1](https://kingy.ai/wp-content/uploads/astra-completion-20261212-54deefc3ca/web01.html), [artifact 2](https://kingy.ai/wp-content/uploads/astra-completion-20261212-54deefc3ca/evidence.zip).
+
+### [Sulat times sound events on recordings with known answers](https://news.sulat.com/2026/12/12/audio-understanding/)
+
+**7.5/10** · positive · artifact_report · low confidence. Author: JP Caparas.
+Reported: 2026-12-12 · first seen: 2026-12-14 · assessed: 2026-12-14.
+Direct tasks: `audio.understand`. Proxy tasks: None.
+
+Astra located a chime, a refund request and an offer within roughly two seconds of their known positions. It listed the non-speech events from a separate 12-second clip in the correct order across three requests.
+
+**Rating reason:** Known event times and repeated checks support timing and identification on these short clips. The small synthetic set limits transfer.
+
+**Limits:** The principal test used one scripted 45-second call and one short non-speech clip. It offers limited coverage of real recordings with overlap, accents, noise or multiple languages.
+
+Artifacts: [artifact 1](https://news.sulat.com/wp-content/uploads/2026/12/openai-audio-understanding-astra-timestamps-vs-truth.png).
+
+### [Creator Magic reports results and restarts on a persistent film task](https://creatormagic.ai/blog/gpt-6-3-astra-persistent-mode/)
+
+**5.5/10** · mixed · artifact_report · low confidence. Author: Mike Russell.
+Reported: 2026-12-12 · first seen: 2026-12-14 · assessed: 2026-12-14.
+Direct tasks: `agent.long`. Proxy tasks: None.
+
+Astra produced three versions of a 90-second code-rendered film and resumed from saved files. The author reports two server errors at 61 minutes and four restarts in total.
+
+**Rating reason:** Versioned outputs made the delivered work recoverable, while recurrent interruptions limit confidence in this session as an unattended long run.
+
+**Limits:** One creative project with human restarts. Mike Russell discloses that he is an OpenAI Codex Ambassador. The report cannot establish a platform-wide failure rate.
+
+Artifacts: [artifact 1](https://creatormagic.ai/_astro/gpt-6-3-astra-persistent-mode-crash.CVCTBdM1_Z1hkjz9.webp), [artifact 2](https://x.com/imikerussell/status/2131531998074138720).
+
+### [Every tries iterative editing on three essays](https://every.to/vibe-check/gpt-6-3)
+
+**6.5/10** · positive · firsthand · low confidence. Author: Katie Parrott.
+Reported: 2026-12-11 · first seen: 2026-12-14 · assessed: 2026-12-14.
+Direct tasks: `writing.edit`. Proxy tasks: None.
+
+Parrott reports that Astra asked useful questions during three essay collaborations, incorporated feedback, and got closer to her voice over multiple passes.
+
+**Rating reason:** Useful questions and responsiveness to feedback are relevant to iterative editing. The report offers a narrow, subjective voice assessment.
+
+**Limits:** One writer’s perception of voice, without published before-and-after drafts, a blinded grader or standardized settings in the public account.

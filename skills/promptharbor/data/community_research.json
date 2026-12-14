@@ -421,6 +421,24 @@
         "gpt-6.2-astra-community-02",
         "gpt-6.2-astra-community-03"
       ]
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "searched_on": "2026-12-14",
+      "queries": [
+        "\"GPT-6.3 Astra\" hands on tested December 2026 coding review",
+        "\"GPT-6.3 Astra\" tested site:kingy.ai OR site:tomsguide.com OR site:datacamp.com OR site:eesel.ai December 2026",
+        "\"GPT-6.3 Astra\" \"I tested\" spreadsheet video understanding long context first-hand December 2026",
+        "\"GPT-6.3 Astra\" benchmark writing editing hands on original site:every.to OR site:kingy.ai OR site:datacamp.com OR site:hwbusters.com"
+      ],
+      "status": "reviewed",
+      "summary": "Four firsthand sources cover bounded browser and spreadsheet deliverables, native audio timing, persistent creative work and iterative writing. Formal leaderboards and general reactions are outside these community ratings.",
+      "evidence_ids": [
+        "gpt-6.3-astra-community-01",
+        "gpt-6.3-astra-community-02",
+        "gpt-6.3-astra-community-03",
+        "gpt-6.3-astra-community-04"
+      ]
     }
   ]
 }

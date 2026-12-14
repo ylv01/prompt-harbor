@@ -1,9 +1,9 @@
 <p align="center"><img src="assets/brand/hero.svg" width="900" alt="PromptHarbor：理解任务，选择模型，汇合成果"></p>
 <p align="center">
   <a href="LICENSE"><img src="assets/badges/license.svg" alt="Apache 2.0 许可证"></a>
-  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="版本 0.4.4"></a>
+  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="版本 0.4.5"></a>
   <a href="skills/promptharbor/SKILL.md"><img src="assets/badges/skill.svg" alt="Agent Skill"></a>
-  <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="模型数据 2026-11-20"></a>
+  <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="模型数据 2026-12-14"></a>
 </p>
 <p align="center"><b>给它一个问题，它给你最值得考虑的 Top 3 模型。<br>给它一个工程，它帮你拆分、分配模型，并把成果带回主窗口。</b></p>
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
@@ -119,6 +119,7 @@ python skills/promptharbor/scripts/harbor.py recommend --job examples/argon.json
 python skills/promptharbor/scripts/harbor.py recommend --job examples/kimi31.json
 python skills/promptharbor/scripts/harbor.py recommend --job examples/november-models.json
 python skills/promptharbor/scripts/harbor.py recommend --job examples/neon.json --as-of 2026-11-20
+python skills/promptharbor/scripts/harbor.py recommend --job examples/gpt63-astra-audio.json --as-of 2026-12-14
 python skills/promptharbor/scripts/harbor.py recommend --prompt "总结这段视频"
 python skills/promptharbor/scripts/project.py compile --project examples/library-system/project.json --out out/handoffs
 python skills/promptharbor/scripts/project.py compile --project examples/library-system/project.json --out out/handoffs-zh --language zh-CN
@@ -134,19 +135,19 @@ job 和 project 可设置 `"language": "zh-CN"`（也接受 `"zh"`）、`"en"` �
 `--language zh-CN` 可覆盖 JSON 设置。宿主应同时用中文撰写目标、任务说明与验收标准，
 脚本不会翻译这些自由文本或契约原文。交付前应检查 `PLAN.md` 和各部分提示词的语言。
 
-复现历史示例时使用示例记录的日期，Neon 示例使用 `--as-of 2026-11-20`，Carbon、Hydrogen 和 Fable 5.2 示例使用 11 月 13 日，Kimi K3.1 保留 10 月 27 日、Argon 保留 10 月 14 日及其他旧示例的原日期；当前建议应省略它，不能用旧日期绕过
+复现历史示例时使用示例记录的日期，Astra 音频示例使用 `--as-of 2026-12-14`，Neon 示例使用 11 月 20 日，Carbon、Hydrogen 和 Fable 5.2 示例使用 11 月 13 日，Kimi K3.1 保留 10 月 27 日、Argon 保留 10 月 14 日及其他旧示例的原日期；当前建议应省略它，不能用旧日期绕过
 过期检查。数据过期时可能不返回推荐。
 要用原始目录完整复现 10 月示例，请使用[清理前的仓库快照](https://github.com/ylv01/prompt-harbor/tree/4851e016b37f11b6c427835fec20792e00ea0307)。
 
 ## 依据与社区评价
 
-**2026-11-20 快照收录 23 个模型、49 个细分任务，全部模型都已开展社区检索。**
+**2026-12-14 快照收录 24 个模型、49 个细分任务，全部模型都已开展社区检索。**
 证据与来源数量见[覆盖表](docs/COVERAGE.md)；每个模型的任务评分、理由、来源和
 置信度见[社区评价表](docs/COMMUNITY.md)。没有合适材料的任务保持未知。
 
 | 厂商 | 已收录模型 |
 |---|---|
-| OpenAI | GPT-6.2 Sol、GPT-6.2 Astra、GPT-6.1 Sol、GPT-6 Luna |
+| OpenAI | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.2 Astra、GPT-6.1 Sol、GPT-6 Luna |
 | Anthropic | Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 |
 | Google | Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 3.8 Flash |
 | DeepSeek | DeepSeek V4.1 Flash |
@@ -156,7 +157,14 @@ job 和 project 可设置 `"language": "zh-CN"`（也接受 `"zh"`）、`"en"` �
 | Xiaomi | MiMo-V2.6-Pro、MiMo-V2.6-Flash、MiMo-V2.6-Pro-UltraSpeed |
 | Z.ai | GLM-5.3、GLM-5.3-Flash |
 
-本次新增正式 API 型号 `gemini-4-carbon`、`gemini-4-hydrogen` 和
+GPT-6.3 Astra 的正式 API 型号为 `gpt-6.3-astra`。Responses API 支持直接输入录音，
+视频通过专用工具分析。中文示例展示在已有模型里按原始录音输入筛选候选。
+[官方型号](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [中文音频示例](examples/gpt63-astra-audio-output.zh-CN.md)
+
+在 ChatGPT Work 和 Codex 使用 Standard 速度时，Plus、Pro 及含 Work/Codex 用量的
+Business 席位，6.3 Astra 的套餐内可用量约为同套餐 6.2 Astra 的 3 倍。[官方用量说明](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
+
+11 月 13 日新增正式 API 型号 `gemini-4-carbon`、`gemini-4-hydrogen` 和
 `claude-fable-5-2`，各自使用新版本的任务证据和社区报告。Carbon、Hydrogen 的
 输入、思考和输出共用 1,048,576 token；Fable 5.2 为 1M 上下文、最高 128K 输出。
 见[三款模型中文示例](examples/november-models-output.zh-CN.md)，按已有资源比较
