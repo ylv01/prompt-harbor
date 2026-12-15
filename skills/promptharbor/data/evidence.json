@@ -19,7 +19,7 @@
       "setting": "Configured reasoning effort and structured outputs where needed",
       "limitations": "Volume positioning is not proof of extraction, translation or tutoring quality.",
       "reported_on": null,
-      "reviewed_on": "2026-09-29",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -217,7 +217,7 @@
       "setting": "Claude API or tool-enabled host",
       "limitations": "A 1M context specification does not prove reliable recall over 1M tokens.",
       "reported_on": null,
-      "reviewed_on": "2026-09-29",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -261,7 +261,7 @@
       "setting": "Gemini API; input limits and sampling depend on media",
       "limitations": "Input support is feasibility evidence, not proof of best temporal reasoning.",
       "reported_on": null,
-      "reviewed_on": "2026-09-29",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -282,7 +282,7 @@
       "setting": "Gemini API with tools enabled",
       "limitations": "Tool support alone cannot establish research completeness or citation quality.",
       "reported_on": null,
-      "reviewed_on": "2026-09-29",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -694,7 +694,7 @@
       "setting": "Serving environment must support video/frame ingestion",
       "limitations": "Summary table lists text and image; verify video ingestion for the chosen endpoint.",
       "reported_on": null,
-      "reviewed_on": "2026-09-29",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -712,9 +712,9 @@
       ],
       "measurement": null,
       "setting": "API with function calling; exact effort specified",
-      "limitations": "No task-specific comparative Grok 4.7 benchmark is admitted in this seed.",
+      "limitations": "Released model specifications establish tool and input support. The quality of a particular workflow depends on its setup.",
       "reported_on": null,
-      "reviewed_on": "2026-09-29",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -1019,7 +1019,7 @@
       "setting": "Official model positioning and API feature declaration; not a task quality measurement.",
       "limitations": "Product capability and positioning do not prove relative task quality. Tool support is endpoint-specific.",
       "reported_on": null,
-      "reviewed_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -1360,18 +1360,18 @@
     {
       "id": "gpt-6-luna-community-02",
       "model_id": "gpt-6-luna",
-      "source_id": "community-source-041",
+      "source_id": "luna-worktree-original",
       "kind": "community_test",
-      "claim": "On ten bounded C++/Python tasks in separate worktrees, the author reports faster 6 Luna execution but an AI judge often preferred the older Luna’s final engineering work.",
+      "claim": "GPT-6 Luna implemented 6 of 10 tasks faster. GPT-5.6 Sol preferred its final code on 4 of 10 tasks after the review cycle.",
       "direct_tasks": [
         "software.repo"
       ],
       "proxy_tasks": [],
       "measurement": null,
-      "setting": "Author-reported exact model version; deployment, effort and harness are unverified unless stated in claim/limitations.",
+      "setting": "High effort, separate worktrees at the same starting point, and one C++/Python codebase. A separate model compared the finished changes.",
       "limitations": "One 60k-line repository, high rather than max effort, ten tasks and GPT-5.6 Sol judging; no independent replay. Speed is workload-specific.",
-      "reported_on": null,
-      "reviewed_on": "2026-09-30",
+      "reported_on": "2026-09-24",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "rundef",
@@ -1707,7 +1707,7 @@
       "setting": "Author-reported exact model version; deployment, effort and harness are unverified unless stated in claim/limitations.",
       "limitations": "Prompt/demo are published; no extraction error dataset or source repository independently inspected. Author-operated single build, OpenCode/high effort.",
       "reported_on": "2026-09-03",
-      "reviewed_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Ramanpal Singh",
@@ -1778,7 +1778,7 @@
       "setting": "Author-reported exact model version; deployment, effort and harness are unverified unless stated in claim/limitations.",
       "limitations": "Screenshots and video linked; complete prompts require LINE subscription and were not inspected. Small heterogeneous prototypes, unspecified independent acceptance tests; affiliate disclosure.",
       "reported_on": "2026-09-08",
-      "reviewed_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "せなお / Routine Labo",
@@ -1813,7 +1813,7 @@
       "setting": "Author-reported exact model version; deployment, effort and harness are unverified unless stated in claim/limitations.",
       "limitations": "No timestamp accuracy or video question dataset; benchmark assertions in the same article are excluded from this anecdote. Same reviewer as the prototype series.",
       "reported_on": "2026-09-08",
-      "reviewed_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "せなお / Routine Labo",
@@ -1881,7 +1881,7 @@
       "setting": "Author-reported exact model version; deployment, effort and harness are unverified unless stated in claim/limitations.",
       "limitations": "One attempt per brief; non-blind human scoring; tools differed in the earlier round. Independent benchmark and vendor claims on the page are excluded from this community record.",
       "reported_on": "2026-09-22",
-      "reviewed_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "BitsMinds hands-on reviewers",
@@ -2554,7 +2554,7 @@
       "setting": "The issue was opened on September 22, 2026, before the official September 25 API update. This establishes a pre-update report; the exact launch checkpoint is not pinned. The reported harness is OpenCode 1.18.32 on Alpine Linux 3.23.",
       "limitations": "The opened original issue identifies the date, environment and steps, but supplies no complete trace or concrete repository. Its open status in the retrieved snapshot does not establish that the subsequent fix has been independently verified.",
       "reported_on": "2026-09-22",
-      "reviewed_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "omani",
@@ -2590,8 +2590,8 @@
       "measurement": null,
       "setting": "Author names the exact V2.6 variant, but the provider route, effort and harness are unverified unless specified in the report. The RL/MOPD checkpoint revision and absolute test date are unknown.",
       "limitations": "The MiMo output page was opened and confirmed accessible, but this project performed no browser visual acceptance test. Complete prompts, equal budgets and blind ratings are unavailable. The author says mobile support was not requested; other commenters dispute the mobile ranking. The Astra variant is unspecified and cannot be mapped to GPT-6.1-Sol.",
-      "reported_on": null,
-      "reviewed_on": "2026-09-30",
+      "reported_on": "2026-09-21",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "jjcm",
@@ -3046,7 +3046,7 @@
       "setting": "Current API documentation; capability positioning rather than a measured task result.",
       "limitations": "Feature and positioning evidence does not establish superiority on architecture, test design or the user project.",
       "reported_on": null,
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -3175,7 +3175,7 @@
       "setting": "API modalities and documented screenshot/video/render-feedback workflows; enabled external tools required for actions.",
       "limitations": "Capability support is not a measured vision, UI fidelity or GUI success rate.",
       "reported_on": null,
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -3196,7 +3196,7 @@
       "setting": "Vendor workflow guidance with tools, citations and rendered artifact inspection.",
       "limitations": "Examples show intended applicability; no financial accuracy or document quality benchmark is supplied.",
       "reported_on": null,
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -3215,7 +3215,7 @@
       "setting": "OpenRouter z-ai/glm-5.3; run 2026-08-22; requested temperature 0, max_tokens 4000; one scored attempt per task.",
       "limitations": "Standard tasks may occur in training data. Aggregates retain no per-task responses or variance. Short Python prompts do not test repositories, agents or long context. The publisher operates an LLM gateway; PromptHarbor did not rerun it.",
       "reported_on": "2026-08-22",
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Kevin Fan",
@@ -3350,7 +3350,7 @@
       "setting": "Devin Desktop, macOS Darwin 24.6.0, GLM-5.3-Flash, workspace with 15+ Java repositories; dated 2026-09-16.",
       "limitations": "No complete session trace or repository is available. Model, tool-schema integration and context handling are not isolated. The successful answer after intervention limits the claim to recovery/tool-use behavior.",
       "reported_on": "2026-09-16",
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Sensitive-Bottle4165",
@@ -3383,7 +3383,7 @@
       "setting": "GLM-5.3-Flash through ZCode and Cline. Dated live runs 2026-08-26/29; article originally describes a smaller seven-completion set.",
       "limitations": "Accessibility is not visual quality or complete interaction correctness. Different harnesses and reruns affect results; small public sample. PromptHarbor opened the profile but did not visually accept or rerun outputs.",
       "reported_on": "2026-08-29",
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Sami Hedhli",
@@ -3639,7 +3639,7 @@
       "setting": "Exact claude-haiku-5-5 on Anthropic Message Batches; same schema/definitions; two thinking configurations.",
       "limitations": "Fixed output cap caused incomplete replies; differing thinking settings change error direction. Public harness available, raw result files not fetched, no rerun here.",
       "reported_on": "2026-10-07",
-      "reviewed_on": "2026-10-08",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Ankur Kotwal",
@@ -4148,7 +4148,7 @@
       "setting": "Configured tools; max effort default.",
       "limitations": "Features do not measure task reliability.",
       "reported_on": null,
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -4167,7 +4167,7 @@
       "setting": "Base64 or file IDs; text replies.",
       "limitations": "Not native audio or generated video.",
       "reported_on": null,
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -4370,7 +4370,7 @@
       "setting": "Four historical Python issues, two runs each; mini-SWE-agent 2.4.6, OpenRouter Moonshot MXFP4 route, high effort, isolated Linux containers; 20-minute cap.",
       "limitations": "Only four public issues; accounting stopped the passing runs, so incomplete handoff is not a pure model failure. Public audit summaries inspected, full patches/traces private; no rerun here.",
       "reported_on": "2026-10-23",
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Curtis Pyke / Kingy AI",
@@ -4404,7 +4404,7 @@
       "setting": "Official Coding Messages endpoint, model k3.1-pro; 15 text prompts and three JS tasks across three requested parameter groups; original and recovery batches retained.",
       "limitations": "Default effective effort is unverified and some diagnostics accepted invalid effort. Recovery reuses successes and changes budgets; HTTP 429 and unsent tasks are not scored as incorrect. No large repository or 1M-context test; no rerun here.",
       "reported_on": "2026-10-24",
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "TOKRACE",
@@ -4438,7 +4438,7 @@
       "setting": "Kimi Code CLI, six visual/code tasks at high and max; comparison images/video and per-run observations published.",
       "limitations": "Shared nonisolated directory; author says a transcript audit found no peer-script reads. Subjective selected demos, differing agents, affiliate link; no controlled superiority or rerun here.",
       "reported_on": "2026-10-25",
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Melvynx / Codelynx",
@@ -4473,7 +4473,7 @@
       "setting": "Kimi Code subscription, unattended goal mode at high; identical prompts but different agent products; clone/video tasks use shared author playbooks.",
       "limitations": "Author-ranked outcomes rather than fixed acceptance scores; tool environments differ and the article is sponsored. Public billiards HTML read, interaction not tested here. API-equivalent costs are not subscription invoices; no rerun.",
       "reported_on": "2026-10-26",
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Pat Simmons / AI for Mortals",
@@ -4509,7 +4509,7 @@
       "setting": "Kimi K3.1 Pro in OpenCode swarm mode; one HTML scene; author checked desktop and 320/390px layouts, console and requests; effort unspecified.",
       "limitations": "One iterative demo, no agent-count, speed, cost or single-agent control; human visual review was necessary. Article AI-assisted. Public HTML opened, rendered interaction not independently tested or rerun here.",
       "reported_on": "2026-10-26",
-      "reviewed_on": "2026-10-27",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Michael Leung",
@@ -4742,7 +4742,7 @@
       "setting": "Nov10: SVG at low/medium/high; 3D scene through Antigravity.",
       "limitations": "Selected prototypes, no acceptance suite or functional rerun by us.",
       "reported_on": "2026-11-10",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Simon Willison",
@@ -4777,7 +4777,7 @@
       "setting": "One high-effort run per model/build; Carbon in Antigravity; other agents and dates differ.",
       "limitations": "Subjective ranks; subscription logs yield API-equivalent estimates, not invoices; no rerun here.",
       "reported_on": "2026-11-11",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Pat Simmons / AI for Mortals",
@@ -5040,7 +5040,7 @@
       "setting": "Original HN report links Hydrogen HTML and comparison/reference pages; effort and harness unspecified.",
       "limitations": "One subjective example; reference canvas not visually inspected, HTML controls not executed. No controlled comparison or rerun here.",
       "reported_on": "2026-11-12",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "jjcm",
@@ -5074,7 +5074,7 @@
       "setting": "Firsthand Hydrogen use; planner and reviewer are other models; effort, code and tests undisclosed.",
       "limitations": "Not independent architecture or end-to-end delivery; no artifacts, controlled comparison or rerun.",
       "reported_on": "2026-11-12",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "cflewis",
@@ -5360,7 +5360,7 @@
       "setting": "Five coding briefs in Claude Code, mainly xhigh; internet blocked except dependencies/fonts and selected browser tools.",
       "limitations": "Selected author tasks; comparisons had different network access. Four shared tasks took 7h42; screenshots/video and checks published, no rerun here.",
       "reported_on": "2026-11-11",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Damien Flandrin",
@@ -5394,7 +5394,7 @@
       "setting": "Claude Code on release day; Central Park, Shopify clone and Roadster. Identical prompts, different agent products and comparison dates.",
       "limitations": "Author stopped runs during polishing; subjective ranking, three selected builds, not fixed acceptance. Public build pages read, interaction not tested; token estimates are not subscription bills.",
       "reported_on": "2026-11-09",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Pat Simmons",
@@ -5429,7 +5429,7 @@
       "setting": "Author’s early-access agent product; multiple test snapshots and unspecified effort.",
       "limitations": "Private architecture and no acceptance metric. The same review praises game builds, but those do not verify architecture compliance; no rerun here.",
       "reported_on": "2026-11-09",
-      "reviewed_on": "2026-11-13",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Matt Shumer",
@@ -5488,7 +5488,7 @@
       "setting": "Early-access API run November 17–18, 2026. Up to 50 steps in a simulated tool environment, with deterministic checks of the final state.",
       "limitations": "The pass rate is specific to Zapier's tools and task mix. Costs in the report estimate usage in the benchmark.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5513,7 +5513,7 @@
       "setting": "Plotly Studio Embedded with multi-turn data query and charting tools. Launch-day run with November 19 regrading. Reasoning effort unspecified.",
       "limitations": "One run in one harness on a private exam with synthetic data. Other models varied by up to three questions across repeat runs.",
       "reported_on": "2026-11-19",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5539,7 +5539,7 @@
       "setting": "Parsed PDF text and page renderings under the Artificial Analysis protocol. Each attempt passes only when the rubric judge awards credit on every criterion.",
       "limitations": "Score depends on document preparation, attempt settings and the rubric judge. The result applies to professional document tasks in this suite.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5564,7 +5564,7 @@
       "setting": "Vendor-run Antigravity CLI 1.5.9 through its official integration. The harness can delegate across the repository. Highest thinking per Google methodology.",
       "limitations": "Reward weights individual subtasks. The change of harness produced a different result in the same release evaluation.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5590,7 +5590,7 @@
       "setting": "200 synthetic graph traversal problems with context lengths from 256k to 1M tokens. Highest thinking per Google methodology.",
       "limitations": "Measures synthetic graph traversal under the stated setup. Transfer to general document recall and synthesis is unverified.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5607,7 +5607,7 @@
       "setting": "Medium effort, same prompt and tools per arm. Author published a game-end recording.",
       "limitations": "One brief, three Neon runs. Carbon lost two runs to the synchronous output cap. The article does not establish broader frontend quality; no rerun here.",
       "reported_on": "2026-11-19",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Josef Waples",
@@ -5706,7 +5706,7 @@
       "setting": "OpenRouter default payload, identified by the author as medium, strict_v01, 4,096-token per-item cap. One scored run.",
       "limitations": "This captures completion under a tight budget. Lower effort for Neon was not retested, and peers used different effort settings; no rerun here.",
       "reported_on": "2026-11-19",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Nemo / SMF Works",
@@ -5739,7 +5739,7 @@
       "setting": "icanwrite’s 6,000-word English story and deterministic location-based matching. The run page names three extra flags for the four checks.",
       "limitations": "One synthetic story, only error detection. Neon-specific effort and routing are not listed on the per-model results page; no rerun here.",
       "reported_on": "2026-11-19",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "maxthescribbler / icanwrite",
@@ -5776,7 +5776,7 @@
       "setting": "Configured Responses tools include file and web search and computer use; delegation is in beta.",
       "limitations": "Tool access depends on the host and account; documented support measures availability only.",
       "reported_on": "2026-11-17",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5800,7 +5800,7 @@
       "setting": "Codex at max effort; the score uses maintainer rubrics and automated checks for changes to existing codebases.",
       "limitations": "The score reflects this harness and task set; small score differences should be interpreted cautiously.",
       "reported_on": null,
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5920,7 +5920,7 @@
       "setting": "Configured Responses tools include file and web search and computer use; delegation is in beta.",
       "limitations": "Tool access depends on the host and account; documented support measures availability only.",
       "reported_on": "2026-11-17",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -5944,7 +5944,7 @@
       "setting": "Codex at max effort; the score uses maintainer rubrics and automated checks for changes to existing codebases.",
       "limitations": "The score reflects this harness and task set; small score differences should be interpreted cautiously.",
       "reported_on": null,
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null
     },
     {
@@ -6061,7 +6061,7 @@
       "setting": "Responses API at medium effort on the default service tier. Three Python fixtures with five paired repeats. Each pair shared its initial plan and used appended versus edited requirements. The author publishes fixtures and run data.",
       "limitations": "Only three synthetic tasks, one file per task, and no model-callable tools. The test had no failing submissions to distinguish the two workflows.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Curtis Pyke",
@@ -6095,7 +6095,7 @@
       "setting": "Responses API, mostly medium effort. One fictional SaaS policy document, a stubbed lookup tool, and manual scoring by a helpdesk product developer.",
       "limitations": "A small set from one product, with repeated prompts and no external validation. Tested URLs were valid. The author sells helpdesk software.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Rama Adi",
@@ -6127,7 +6127,7 @@
       "setting": "OpenCode at high effort. One fresh run per model with the same prompt and file read/edit tools. The reviewer publishes the rendered example and a rubric.",
       "limitations": "Single HTML/GLSL visual brief with subjective scoring. Interaction and look were checked in this demo only.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Tom Farnschläder",
@@ -6160,7 +6160,7 @@
       "setting": "Signed-in Codex at high effort and default speed, with Blender 5.2.1. The author checked a withheld third view and reopened the saved file separately.",
       "limitations": "One clean synthetic studio scene, a single run per model, and manually marked landmarks. The source images had no real-world camera variation.",
       "reported_on": "2026-11-17",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Curtis Pyke",
@@ -6195,7 +6195,7 @@
       "setting": "ChatGPT Work with one detailed build prompt and a later progress check. The article shows a screenshot and the prompt.",
       "limitations": "One project. No public code, independent feature-by-feature verification, or controlled comparison. The effort setting was not reported.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Amanda Caswell",
@@ -6228,7 +6228,7 @@
       "setting": "Signed-in Codex at high effort and default speed, with Blender 5.2.1. The author checked a withheld third view and reopened the saved file separately.",
       "limitations": "One clean synthetic studio scene, a single run per model, and manually marked landmarks. The source images had no real-world camera variation.",
       "reported_on": "2026-11-17",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Curtis Pyke",
@@ -6262,7 +6262,7 @@
       "setting": "Firsthand coding-agent use reported by an AI-agent platform that offers access to both GPT-6.2 models.",
       "limitations": "The account gives no task-by-task logs, sample size, effort setting, or measured failure rate.",
       "reported_on": "2026-11-18",
-      "reviewed_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
       "comparison_group": null,
       "community": {
         "author": "Yifei",
@@ -6328,7 +6328,7 @@
     {
       "id": "gpt-6.3-astra-webdev-frontend-dec13",
       "model_id": "gpt-6.3-astra",
-      "source_id": "arena-gpt-6-3-astra-frontend-dec13",
+      "source_id": "arena-frontend-2026-12-13",
       "kind": "independent_eval",
       "claim": "Arena recorded a frontend preference rating of 1,993 with a displayed interval of ±25 and 1,314 votes for GPT-6.3 Astra (Max).",
       "direct_tasks": [
@@ -6347,8 +6347,8 @@
       "setting": "December 13 frontend category snapshot. Human raters compared web applications generated from prompts.",
       "limitations": "Pairwise visual and interaction preferences depend on the opponent pool, prompts, and deployment. This does not measure production readiness or reference-to-code fidelity.",
       "reported_on": "2026-12-13",
-      "reviewed_on": "2026-12-14",
-      "comparison_group": null
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
     },
     {
       "id": "gpt-6.3-astra-plotly-analytics",
@@ -6531,6 +6531,2456 @@
           "rationale": "Useful questions and responsiveness to feedback are relevant to iterative editing. The report offers a narrow, subjective voice assessment.",
           "confidence": "low",
           "assessed_on": "2026-12-14"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-api-capabilities-dec15",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "claude-sonnet-5-5-api-specs",
+      "kind": "official_capability",
+      "claim": "Anthropic lists targeted code changes, bug fixes, analysis, content creation and tool calls among Sonnet 5.5 workloads.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "software.debug",
+        "software.repo",
+        "data.analysis",
+        "agent.workflow",
+        "writing.professional"
+      ],
+      "measurement": null,
+      "setting": "Current API documentation, checked December 15. Host integrations and account access determine which features are enabled.",
+      "limitations": "The provider describes support for these inputs and workflows. Output quality needs task-specific testing.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-haiku-5-5-api-capabilities-dec15",
+      "model_id": "claude-haiku-5-5",
+      "source_id": "claude-models",
+      "kind": "official_capability",
+      "claim": "Anthropic lists Haiku 5.5 for high-volume classification, extraction and routing, with image input and tool support.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "data.extract",
+        "agent.workflow"
+      ],
+      "measurement": null,
+      "setting": "Current API documentation, checked December 15. Host integrations and account access determine which features are enabled.",
+      "limitations": "The provider describes support for these inputs and workflows. Output quality needs task-specific testing.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-fable-5-2-api-capabilities-dec15",
+      "model_id": "claude-fable-5-2",
+      "source_id": "claude-models",
+      "kind": "official_capability",
+      "claim": "Anthropic lists Fable 5.2 for long-running agent sessions and reasoning across a 1M-token context.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "agent.long",
+        "agent.workflow",
+        "context.synthesis"
+      ],
+      "measurement": null,
+      "setting": "Current API documentation, checked December 15. Host integrations and account access determine which features are enabled.",
+      "limitations": "The provider describes support for these inputs and workflows. Output quality needs task-specific testing.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-4-carbon-api-capabilities-dec15",
+      "model_id": "gemini-4-carbon",
+      "source_id": "gemini-4-carbon-docs",
+      "kind": "official_capability",
+      "claim": "Google lists PDF, Office and OpenDocument files, video and audio as API inputs, along with function calling and computer use.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "vision.document",
+        "vision.video",
+        "audio.understand",
+        "agent.workflow",
+        "agent.computer"
+      ],
+      "measurement": null,
+      "setting": "Current API documentation, checked December 15. Host integrations and account access determine which features are enabled.",
+      "limitations": "The provider describes support for these inputs and workflows. Output quality needs task-specific testing.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-4-hydrogen-api-capabilities-dec15",
+      "model_id": "gemini-4-hydrogen",
+      "source_id": "gemini-4-hydrogen-docs",
+      "kind": "official_capability",
+      "claim": "Google lists PDF, Office and OpenDocument files, video and audio as API inputs, along with function calling and computer use.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "vision.document",
+        "vision.video",
+        "audio.understand",
+        "agent.workflow",
+        "agent.computer"
+      ],
+      "measurement": null,
+      "setting": "Current API documentation, checked December 15. Host integrations and account access determine which features are enabled.",
+      "limitations": "The provider describes support for these inputs and workflows. Output quality needs task-specific testing.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-opus-5-5-community-ranthis-invoices",
+      "model_id": "claude-opus-5-5",
+      "source_id": "ranthis-claude-invoice-2026-11",
+      "kind": "community_test",
+      "claim": "RanThis reports that Claude Opus 5.5 returned all seven checked fields correctly on all 40 invoices at default settings.",
+      "direct_tasks": [
+        "data.extract"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "The author called the Claude Messages API on November 19 using synthetic English text from 11 vendors. A script graded structured JSON against generated answers.",
+      "limitations": "The documents were short, clean text. The exercise covered no scanned images, handwriting or multilingual layouts.",
+      "reported_on": "2026-11-19",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Duy Lam Le",
+        "origin_id": "ranthis-40-invoices-20261119",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "rationale": "All 40 records passed the field checks. A single generated workload offers narrow support for extraction accuracy.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-community-ranthis-invoices",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "ranthis-claude-invoice-2026-11",
+      "kind": "community_test",
+      "claim": "RanThis reports that Claude Sonnet 5.5 returned all seven checked fields correctly on all 40 invoices at default settings.",
+      "direct_tasks": [
+        "data.extract"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "The author called the Claude Messages API on November 19 using synthetic English text from 11 vendors. A script graded structured JSON against generated answers.",
+      "limitations": "The documents were short, clean text. The exercise covered no scanned images, handwriting or multilingual layouts.",
+      "reported_on": "2026-11-19",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Duy Lam Le",
+        "origin_id": "ranthis-40-invoices-20261119",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "rationale": "All 40 records passed the field checks. A single generated workload offers narrow support for extraction accuracy.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "claude-haiku-5-5-community-ranthis-invoices",
+      "model_id": "claude-haiku-5-5",
+      "source_id": "ranthis-claude-invoice-2026-11",
+      "kind": "community_test",
+      "claim": "RanThis reports that Claude Haiku 5.5 returned all seven checked fields correctly on all 40 invoices at default settings.",
+      "direct_tasks": [
+        "data.extract"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "The author called the Claude Messages API on November 19 using synthetic English text from 11 vendors. A script graded structured JSON against generated answers.",
+      "limitations": "The documents were short, clean text. The exercise covered no scanned images, handwriting or multilingual layouts.",
+      "reported_on": "2026-11-19",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Duy Lam Le",
+        "origin_id": "ranthis-40-invoices-20261119",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "rationale": "All 40 records passed the field checks. A single generated workload offers narrow support for extraction accuracy.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-community-aiwiz-promises",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "gemini-4-argon-community-aiwiz",
+      "kind": "community_test",
+      "claim": "AIWIZ found unsupported delivery or product-origin statements in 4 of 10 marketing responses from Claude Sonnet 5.5.",
+      "direct_tasks": [
+        "writing.professional"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "High effort. The author inspected copy from a repeated task set for fictional campaigns alongside automated rule checks.",
+      "limitations": "Ten short marketing answers from one test design. A promise outside the supplied brief can escape format checks.",
+      "reported_on": "2026-10-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "AIWIZ",
+        "origin_id": "aiwiz-argon-marketing-analysis-oct13",
+        "grade": "firsthand",
+        "stance": "negative",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 4.5,
+          "rationale": "The recurring unsupported claims are a material risk in customer-facing copy even when format rules pass.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-5-community-aiwiz-promises",
+      "model_id": "claude-opus-5-5",
+      "source_id": "gemini-4-argon-community-aiwiz",
+      "kind": "community_test",
+      "claim": "AIWIZ found unsupported delivery or product-origin statements in 5 of 10 marketing responses from Claude Opus 5.5.",
+      "direct_tasks": [
+        "writing.professional"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "High effort. The author inspected copy from a repeated task set for fictional campaigns alongside automated rule checks.",
+      "limitations": "Ten short marketing answers from one test design. A promise outside the supplied brief can escape format checks.",
+      "reported_on": "2026-10-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "AIWIZ",
+        "origin_id": "aiwiz-argon-marketing-analysis-oct13",
+        "grade": "firsthand",
+        "stance": "negative",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 4,
+          "rationale": "The recurring unsupported claims are a material risk in customer-facing copy even when format rules pass.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-5-community-copes-scheduler",
+      "model_id": "claude-opus-5-5",
+      "source_id": "copes-neon-opus-scheduler-dec06",
+      "kind": "community_test",
+      "claim": "Copes reports that Claude Opus 5.5 passed four public and 16 hidden scheduler tests on the first repair in 50.5 seconds.",
+      "direct_tasks": [
+        "software.debug",
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Antigravity 1.5.17 at medium effort. A four-file Node.js scheduler covered Markdown, time zones and day boundaries in an isolated Git copy.",
+      "limitations": "One project, one run per model. The tested models used different default efforts, limiting any timing comparison.",
+      "reported_on": "2026-12-06",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Flavio Copes",
+        "origin_id": "copes-neon-opus-scheduler-dec06",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "rationale": "Passing hidden boundary checks without editing the public tests supports small multi-file fixes. Large projects remain untested here.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "gemini-4-neon-community-copes-scheduler",
+      "model_id": "gemini-4-neon",
+      "source_id": "copes-neon-opus-scheduler-dec06",
+      "kind": "community_test",
+      "claim": "Copes reports that Gemini 4 Neon passed four public and 16 hidden scheduler tests on the first repair in 228.1 seconds.",
+      "direct_tasks": [
+        "software.debug",
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Antigravity 1.5.17 at high effort. A four-file Node.js scheduler covered Markdown, time zones and day boundaries in an isolated Git copy.",
+      "limitations": "One project, one run per model. The tested models used different default efforts, limiting any timing comparison.",
+      "reported_on": "2026-12-06",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Flavio Copes",
+        "origin_id": "copes-neon-opus-scheduler-dec06",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "rationale": "Passing hidden boundary checks without editing the public tests supports small multi-file fixes. Large projects remain untested here.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "gemini-4-carbon-community-chess",
+      "model_id": "gemini-4-carbon",
+      "source_id": "gemini-4-neon-community-datacamp",
+      "kind": "community_test",
+      "claim": "Waples reports one working chess page from three Carbon runs. Two responses hit the 65,536-token limit before the file was saved.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Same prompt and tools across runs, medium effort. The author checked the completed game against chess.js and ten special positions.",
+      "limitations": "One frontend brief. Delivery failures reflect the synchronous output cap and the chosen generation strategy.",
+      "reported_on": "2026-11-19",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Josef Waples",
+        "origin_id": "waples-neon-chess-nov19",
+        "grade": "firsthand",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 4.5,
+          "rationale": "The working page passed rule checks. The repeated failure to save a deliverable weakened confidence in single-pass generation.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen-community-olivares-sites",
+      "model_id": "gemini-4-hydrogen",
+      "source_id": "hydrogen-web-olivares-dec01",
+      "kind": "community_test",
+      "claim": "Olivares liked the consistency of a reference-led website. He saw a doubled silhouette during a vehicle transition and a mobile menu exposing text from the page underneath.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Several website prototypes and redesigns in Google AI Studio and Antigravity, with visual references and targeted follow-up requests.",
+      "limitations": "One reviewer. The briefs, references and number of revisions varied. No standardized interaction test was published.",
+      "reported_on": "2026-12-01",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Rodrigo Olivares",
+        "origin_id": "olivares-web-hydrogen-dec01",
+        "grade": "firsthand",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 6.5,
+          "rationale": "The demos support visual iteration and identify concrete animation and mobile-layout issues that survived initial inspection.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "deepseek-1214-terminal",
+      "model_id": "deepseek-v4.1-flash",
+      "source_id": "deepseek-1214-card",
+      "kind": "vendor_eval",
+      "claim": "DeepSeek reports 61.1 on Terminal-Bench 4.1 for V4.1-Flash-1214.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [
+        "software.repo",
+        "software.debug"
+      ],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "reported score",
+        "value": 61.1,
+        "unit": "points",
+        "protocol": "DeepSeek evaluation with Claude Code"
+      },
+      "setting": "The vendor used Claude Code for coding-agent evaluations.",
+      "limitations": "This score describes the 1214 release under the vendor’s harness. Other clients and tool budgets can produce different outcomes.",
+      "reported_on": "2026-12-14",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "deepseek-1214-osworld",
+      "model_id": "deepseek-v4.1-flash",
+      "source_id": "deepseek-1214-card",
+      "kind": "vendor_eval",
+      "claim": "DeepSeek reports 83.3 on the offline subset of OSWorld 2.1 for V4.1-Flash-1214.",
+      "direct_tasks": [
+        "agent.computer"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "OSWorld",
+        "version": "2.1 offline",
+        "metric": "reported score",
+        "value": 83.3,
+        "unit": "points",
+        "protocol": "Official 82-task offline subset, with network access disabled"
+      },
+      "setting": "82 tasks in an offline computer-use evaluation.",
+      "limitations": "Scores on the offline subset have a different scope from results on a full or connected task set.",
+      "reported_on": "2026-12-14",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "deepseek-1214-community-coding",
+      "model_id": "deepseek-v4.1-flash",
+      "source_id": "deepseek-1214-community-programming",
+      "kind": "community_test",
+      "claim": "One user reports 75 of 82 checks passing at max effort and 73 at high on four programming exercises with V4.1-Flash-1214.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "A model-generated test set included compiler optimization, type checking and route planning.",
+      "limitations": "The thread has a summary image. The underlying tests, exact serving environment and run-to-run variation remain unverified.",
+      "reported_on": "2026-12-14",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Dry-Special2437",
+        "origin_id": "reddit:deepseek:1yku7aq",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7,
+          "rationale": "Both efforts passed most checks. The small generated set gives limited evidence about the difference between efforts.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "qwen3.8-27b-native-vision",
+      "model_id": "qwen3.8-27b",
+      "source_id": "qwen-card",
+      "kind": "official_capability",
+      "claim": "The Qwen card describes native image and video input, including long videos, and use with agent tools.",
+      "direct_tasks": [
+        "vision.video"
+      ],
+      "proxy_tasks": [
+        "vision.document",
+        "vision.chart",
+        "agent.workflow"
+      ],
+      "measurement": null,
+      "setting": "The default model supports 262,144 tokens. Frame sampling and context extensions depend on the serving stack.",
+      "limitations": "Input support alone leaves timing precision and document accuracy unmeasured.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen3.8-27b-community-local-agent",
+      "model_id": "qwen3.8-27b",
+      "source_id": "qwen3.8-27b-community-local-agent",
+      "kind": "community_test",
+      "claim": "The Q8 configuration completed all three coding exercises on both runs and recovered the requested facts in a roughly 45K-token retrieval test.",
+      "direct_tasks": [
+        "software.debug",
+        "context.retrieve"
+      ],
+      "proxy_tasks": [
+        "software.repo"
+      ],
+      "measurement": null,
+      "setting": "Ollama on an Apple M5 Max with 128 GiB. The coding checks required completed verification. The repository includes fixtures and recorded results.",
+      "limitations": "One local configuration and three distinct coding tasks. Exact retrieval provides limited evidence for synthesizing long documents.",
+      "reported_on": "2026-10-28",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Jim Liddle",
+        "origin_id": "github:jimliddle:local-agent-model-tests",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [
+          "https://github.com/jimliddle/local-agent-model-tests/blob/main/results/study.json"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "Public fixtures and repeated coding checks support a positive assessment for these specific tasks. The test set is small.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "qwen3.8-27b-community-michelin",
+      "model_id": "qwen3.8-27b",
+      "source_id": "qwen3.8-27b-community-michelin",
+      "kind": "community_test",
+      "claim": "The author reports a pass on 10 of 11 coding-agent tasks. In five cleanup attempts the agent deleted the only copy of a file that the fixture README identified as unique.",
+      "direct_tasks": [
+        "agent.workflow",
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "OpenCode 1.19.5 and Ollama on a Mac mini with 32 GB. The author publishes an initial November 20 result and four November 21 cleanup reruns.",
+      "limitations": "Only one attempt for most tasks. Scoring used model judges. The harness and local configuration may have contributed.",
+      "reported_on": "2026-11-20",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "krishanjarvis",
+        "origin_id": "github:krishansubudhi:michelin",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [
+          "https://github.com/krishansubudhi/michelin/blob/main/results/2026-11-20-opencode-qwen-3-8-27b.json"
+        ],
+        "rating": {
+          "value": 5.5,
+          "rationale": "A high small-suite pass count coexists with a repeatable loss of the only copy in the cleanup fixture. That matters for unattended workflows.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-tools-schema",
+      "model_id": "kimi-k3",
+      "source_id": "kimi-k3-api",
+      "kind": "official_capability",
+      "claim": "Kimi documents tool calls, structured output and visual inputs for K3.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "agent.workflow",
+        "data.extract",
+        "software.repo"
+      ],
+      "measurement": null,
+      "setting": "API requests with configured functions or a strict output schema.",
+      "limitations": "The host must run the requested tools and verify the results.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3-community-kingy-repairs",
+      "model_id": "kimi-k3",
+      "source_id": "kimi-k3-1-pro-community-kingy",
+      "kind": "community_test",
+      "claim": "Kingy recorded zero fully passing saved patches in eight K3 attempts on four selected Python issues. The runner’s accounting check interrupted four attempts.",
+      "direct_tasks": [
+        "software.repo",
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Two attempts per issue under a constrained coding harness. The author scored saved code separately from normal submission.",
+      "limitations": "Interrupted runs and the small issue set limit interpretation. The result combines model behavior with harness limits.",
+      "reported_on": "2026-10-23",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Curtis Pyke / Kingy AI",
+        "origin_id": "kingy-kimi31-selected-repairs-oct23",
+        "grade": "artifact_report",
+        "stance": "negative",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [
+          "https://kingy.ai/wp-content/uploads/2026/10/kingy-kimi-k31-five-model-audit-20261023.zip"
+        ],
+        "rating": {
+          "value": 4,
+          "rationale": "No saved patch passed all checks. Four interrupted attempts make attribution to the model uncertain.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "glm-5.3-flash-community-python",
+      "model_id": "glm-5.3-flash",
+      "source_id": "glm-5.3-flash-community-datallm",
+      "kind": "community_test",
+      "claim": "The named Flash endpoint passed all nine Python function tests in DataLLM Lab’s run. The mean response time was 24.9 seconds.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [
+        "software.debug"
+      ],
+      "measurement": null,
+      "setting": "The original dated run was on August 31. An October correction clarifies that response times are means.",
+      "limitations": "Small tasks with one result per function. The publisher’s launch-era promotional prices have expired.",
+      "reported_on": "2026-08-31",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Kevin Fan",
+        "origin_id": "author:kevin-fan-datallm",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "rationale": "Passing every check supports a positive assessment of narrowly scoped function generation. The exercises cover a small range.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro-endpoint-capabilities",
+      "model_id": "mimo-v2.6-pro",
+      "source_id": "mimo-v2.6-pro-official",
+      "kind": "official_capability",
+      "claim": "Xiaomi documents multimodal inputs and multi-agent workflows on the mimo-v2.6-pro endpoint.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "audio.understand",
+        "vision.video",
+        "vision.document",
+        "agent.workflow"
+      ],
+      "measurement": null,
+      "setting": "Current hosted model page. Input options include text, image, audio and video. Tool calling requires a configured client.",
+      "limitations": "The input list and 1M context describe supported formats and capacity. Verify output quality with representative files.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "mimo-v2.6-flash-endpoint-capabilities",
+      "model_id": "mimo-v2.6-flash",
+      "source_id": "mimo-v2.6-flash-official",
+      "kind": "official_capability",
+      "claim": "Xiaomi documents multimodal inputs and multi-agent workflows on the mimo-v2.6-flash endpoint.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "audio.understand",
+        "vision.video",
+        "vision.document",
+        "agent.workflow"
+      ],
+      "measurement": null,
+      "setting": "Current hosted model page. Input options include text, image, audio and video. Tool calling requires a configured client.",
+      "limitations": "The input list and 1M context describe supported formats and capacity. Verify output quality with representative files.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "mimo-v2.6-pro-ultraspeed-endpoint-capabilities",
+      "model_id": "mimo-v2.6-pro-ultraspeed",
+      "source_id": "mimo-v2.6-pro-ultraspeed-official",
+      "kind": "official_capability",
+      "claim": "Xiaomi documents multimodal inputs and interactive coding on the mimo-v2.6-pro-ultraspeed endpoint.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "audio.understand",
+        "vision.video",
+        "vision.document",
+        "agent.workflow",
+        "software.repo"
+      ],
+      "measurement": null,
+      "setting": "Current hosted model page. Input options include text, image, audio and video. Tool calling requires a configured client.",
+      "limitations": "The input list and 1M context describe supported formats and capacity. Verify output quality with representative files.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.1-sol-community-04",
+      "model_id": "gpt-6.1-sol",
+      "source_id": "eesel-gpt61-tickets",
+      "kind": "community_test",
+      "claim": "The reviewer found 15/15 correct policy outcomes at each of three effort levels. A mistyped order identifier prompted escalation instead of a clarification.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "September 30 Responses API run with low, medium and high effort, a fictional policy, a simulated order lookup and manual grading.",
+      "limitations": "The same 15 short tickets were reused across settings. The reviewer works for a support automation vendor.",
+      "reported_on": "2026-09-30",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Kira / eesel AI",
+        "origin_id": "eesel-sol61-support-20260930",
+        "grade": "firsthand",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7,
+          "rationale": "Consistent policy decisions support short workflows. The identifier example shows a gap in recovering from ambiguous input.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro-community-06",
+      "model_id": "mimo-v2.6-pro",
+      "source_id": "mimo-datallmlab-three-endpoints",
+      "kind": "community_test",
+      "claim": "MiMo-V2.6-Pro passed all nine Python function tasks. Mean response time was 9.5 seconds in this run.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "October 2 OpenRouter run. Each function was attempted once at temperature zero with a 4,000-token limit and checked against hidden assertions.",
+      "limitations": "All three endpoints reached the ceiling. The functions were small, and the measured latency depends on serving conditions.",
+      "reported_on": "2026-10-02",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Kevin Fan / DataLLM Lab",
+        "origin_id": "datallmlab-mimo-functions-20261002",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7,
+          "rationale": "Executed tests support short self-contained functions. Nine problems offer limited coverage of variations in requirements.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-flash-community-07",
+      "model_id": "mimo-v2.6-flash",
+      "source_id": "mimo-datallmlab-three-endpoints",
+      "kind": "community_test",
+      "claim": "MiMo-V2.6-Flash passed all nine Python function tasks. Mean response time was 5 seconds in this run.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "October 2 OpenRouter run. Each function was attempted once at temperature zero with a 4,000-token limit and checked against hidden assertions.",
+      "limitations": "All three endpoints reached the ceiling. The functions were small, and the measured latency depends on serving conditions.",
+      "reported_on": "2026-10-02",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Kevin Fan / DataLLM Lab",
+        "origin_id": "datallmlab-mimo-functions-20261002",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7,
+          "rationale": "Executed tests support short self-contained functions. Nine problems offer limited coverage of variations in requirements.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro-ultraspeed-community-02",
+      "model_id": "mimo-v2.6-pro-ultraspeed",
+      "source_id": "mimo-datallmlab-three-endpoints",
+      "kind": "community_test",
+      "claim": "MiMo-V2.6-Pro-UltraSpeed passed all nine Python function tasks. Mean response time was 2.5 seconds in this run.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "October 2 OpenRouter run. Each function was attempted once at temperature zero with a 4,000-token limit and checked against hidden assertions.",
+      "limitations": "All three endpoints reached the ceiling. The functions were small, and the measured latency depends on serving conditions.",
+      "reported_on": "2026-10-02",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Kevin Fan / DataLLM Lab",
+        "origin_id": "datallmlab-mimo-functions-20261002",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7,
+          "rationale": "Executed tests support short self-contained functions. Nine problems offer limited coverage of variations in requirements.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro-community-07",
+      "model_id": "mimo-v2.6-pro",
+      "source_id": "mimo-omniakey-nov9",
+      "kind": "community_test",
+      "claim": "Pro passed the order lookup. Its shipping quote had the correct data, but a Markdown fence broke the required JSON format.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "One answer per task in the two tool scenarios from a six-task study. The proxy enabled thinking and used fixed mock responses.",
+      "limitations": "The commercial gateway sells both models. The test used two brief tool scenarios on a single day.",
+      "reported_on": "2026-11-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "OmniaKey",
+        "origin_id": "omniakey-mimo-six-20261109",
+        "grade": "firsthand",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 5.5,
+          "rationale": "Tool selection worked in both cases. The format error could interrupt a downstream parser.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "mimo-v2.6-flash-community-08",
+      "model_id": "mimo-v2.6-flash",
+      "source_id": "mimo-omniakey-nov9",
+      "kind": "community_test",
+      "claim": "Flash passed both simulated tool tasks, including a shipping quote that had to be returned as raw JSON.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "One answer per task in the two tool scenarios from a six-task study. The proxy enabled thinking and used fixed mock responses.",
+      "limitations": "The commercial gateway sells both models. The test used two brief tool scenarios on a single day.",
+      "reported_on": "2026-11-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "OmniaKey",
+        "origin_id": "omniakey-mimo-six-20261109",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7,
+          "rationale": "The two calls provide a positive signal for short tool workflows with strict output requirements.",
+          "confidence": "low",
+          "assessed_on": "2026-12-15"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-5-arena-frontend-2026-12-13",
+      "model_id": "claude-opus-5-5",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "Claude Opus 5.5 (Max) received a preference rating of 1,863 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1863,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "claude-fable-5-2-arena-frontend-2026-12-13",
+      "model_id": "claude-fable-5-2",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "Claude Fable 5.2 (xHigh) received a preference rating of 1,859 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1859,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "claude-sonnet-5-5-arena-frontend-2026-12-13",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "Claude Sonnet 5.5 (xHigh) received a preference rating of 1,812 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1812,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "gpt-6.2-astra-arena-frontend-2026-12-13",
+      "model_id": "gpt-6.2-astra",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "GPT-6.2 Astra (Max) received a preference rating of 1,797 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1797,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "gemini-4-neon-arena-frontend-2026-12-13",
+      "model_id": "gemini-4-neon",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "Gemini 4 Neon (xHigh) received a preference rating of 1,786 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1786,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "gemini-4-carbon-arena-frontend-2026-12-13",
+      "model_id": "gemini-4-carbon",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "Gemini 4 Carbon (High) received a preference rating of 1,785 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1785,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "gpt-6.2-sol-arena-frontend-2026-12-13",
+      "model_id": "gpt-6.2-sol",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "GPT-6.2 Sol (Max) received a preference rating of 1,780 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1780,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "gpt-6.1-sol-arena-frontend-2026-12-13",
+      "model_id": "gpt-6.1-sol",
+      "source_id": "arena-frontend-2026-12-13",
+      "kind": "independent_eval",
+      "claim": "GPT-6.1 Sol (Max) received a preference rating of 1,771 on Frontend.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 13, 2026",
+        "metric": "human preference rating",
+        "value": 1771,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Frontend category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-12-13. Human raters compared pairs of outputs within this category.",
+      "limitations": "Preferences reflect the tested deployment, prompt mix and opponents. Check functionality, accessibility and responsiveness on your own page.",
+      "reported_on": "2026-12-13",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-frontend-2026-12-13"
+    },
+    {
+      "id": "claude-opus-5-5-arena-screenshot-2026-11-30",
+      "model_id": "claude-opus-5-5",
+      "source_id": "arena-screenshot-2026-11-30",
+      "kind": "independent_eval",
+      "claim": "Claude Opus 5.5 (Max) received a preference rating of 1,765 on Image-to-WebDev.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Image-to-WebDev, 2026-11-30",
+        "metric": "human preference rating",
+        "value": 1765,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Image-to-WebDev category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-30. Human raters compared pairs of outputs within this category.",
+      "limitations": "Human preferences for screenshot-to-web results do not establish pixel-level accuracy. Compare rendered screenshots at the target viewport.",
+      "reported_on": "2026-11-30",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-screenshot-2026-11-30"
+    },
+    {
+      "id": "claude-sonnet-5-5-arena-screenshot-2026-11-30",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "arena-screenshot-2026-11-30",
+      "kind": "independent_eval",
+      "claim": "Claude Sonnet 5.5 (xHigh) received a preference rating of 1,744 on Image-to-WebDev.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Image-to-WebDev, 2026-11-30",
+        "metric": "human preference rating",
+        "value": 1744,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Image-to-WebDev category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-30. Human raters compared pairs of outputs within this category.",
+      "limitations": "Human preferences for screenshot-to-web results do not establish pixel-level accuracy. Compare rendered screenshots at the target viewport.",
+      "reported_on": "2026-11-30",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-screenshot-2026-11-30"
+    },
+    {
+      "id": "gpt-6.1-sol-arena-screenshot-2026-11-30",
+      "model_id": "gpt-6.1-sol",
+      "source_id": "arena-screenshot-2026-11-30",
+      "kind": "independent_eval",
+      "claim": "GPT-6.1 Sol (Max) received a preference rating of 1,699 on Image-to-WebDev.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Image-to-WebDev, 2026-11-30",
+        "metric": "human preference rating",
+        "value": 1699,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Image-to-WebDev category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-30. Human raters compared pairs of outputs within this category.",
+      "limitations": "Human preferences for screenshot-to-web results do not establish pixel-level accuracy. Compare rendered screenshots at the target viewport.",
+      "reported_on": "2026-11-30",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-screenshot-2026-11-30"
+    },
+    {
+      "id": "kimi-k3.1-pro-arena-screenshot-2026-11-30",
+      "model_id": "kimi-k3.1-pro",
+      "source_id": "arena-screenshot-2026-11-30",
+      "kind": "independent_eval",
+      "claim": "Kimi K3.1 Pro (Max) received a preference rating of 1,633 on Image-to-WebDev.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Image-to-WebDev, 2026-11-30",
+        "metric": "human preference rating",
+        "value": 1633,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Image-to-WebDev category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-30. Human raters compared pairs of outputs within this category.",
+      "limitations": "Human preferences for screenshot-to-web results do not establish pixel-level accuracy. Compare rendered screenshots at the target viewport.",
+      "reported_on": "2026-11-30",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-screenshot-2026-11-30"
+    },
+    {
+      "id": "mimo-v2.6-flash-arena-screenshot-2026-11-30",
+      "model_id": "mimo-v2.6-flash",
+      "source_id": "arena-screenshot-2026-11-30",
+      "kind": "independent_eval",
+      "claim": "MiMo-V2.6-Flash received a preference rating of 1,592 on Image-to-WebDev.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Image-to-WebDev, 2026-11-30",
+        "metric": "human preference rating",
+        "value": 1592,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Image-to-WebDev category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-30. Human raters compared pairs of outputs within this category.",
+      "limitations": "Human preferences for screenshot-to-web results do not establish pixel-level accuracy. Compare rendered screenshots at the target viewport.",
+      "reported_on": "2026-11-30",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-screenshot-2026-11-30"
+    },
+    {
+      "id": "claude-fable-5-2-arena-creative-2026-11-22",
+      "model_id": "claude-fable-5-2",
+      "source_id": "arena-creative-2026-11-22",
+      "kind": "independent_eval",
+      "claim": "Claude Fable 5.2 (Max) received a preference rating of 1,525 on Creative Writing.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Creative Writing, 2026-11-22",
+        "metric": "human preference rating",
+        "value": 1525,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Creative Writing category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-22. Human raters compared pairs of outputs within this category.",
+      "limitations": "Style preferences vary by audience and language. Assess voice and continuity separately on the intended text.",
+      "reported_on": "2026-11-22",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-creative-2026-11-22"
+    },
+    {
+      "id": "gemini-4-carbon-arena-creative-2026-11-22",
+      "model_id": "gemini-4-carbon",
+      "source_id": "arena-creative-2026-11-22",
+      "kind": "independent_eval",
+      "claim": "Gemini 4 Carbon (High) received a preference rating of 1,518 on Creative Writing.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Creative Writing, 2026-11-22",
+        "metric": "human preference rating",
+        "value": 1518,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Creative Writing category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-22. Human raters compared pairs of outputs within this category.",
+      "limitations": "Style preferences vary by audience and language. Assess voice and continuity separately on the intended text.",
+      "reported_on": "2026-11-22",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-creative-2026-11-22"
+    },
+    {
+      "id": "gemini-4-neon-arena-creative-2026-11-22",
+      "model_id": "gemini-4-neon",
+      "source_id": "arena-creative-2026-11-22",
+      "kind": "independent_eval",
+      "claim": "Gemini 4 Neon (xHigh) received a preference rating of 1,504 on Creative Writing.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Creative Writing, 2026-11-22",
+        "metric": "human preference rating",
+        "value": 1504,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Creative Writing category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-22. Human raters compared pairs of outputs within this category.",
+      "limitations": "Style preferences vary by audience and language. Assess voice and continuity separately on the intended text.",
+      "reported_on": "2026-11-22",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-creative-2026-11-22"
+    },
+    {
+      "id": "gemini-4-hydrogen-arena-creative-2026-11-22",
+      "model_id": "gemini-4-hydrogen",
+      "source_id": "arena-creative-2026-11-22",
+      "kind": "independent_eval",
+      "claim": "Gemini 4 Hydrogen (xHigh) received a preference rating of 1,492 on Creative Writing.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Creative Writing, 2026-11-22",
+        "metric": "human preference rating",
+        "value": 1492,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Creative Writing category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-22. Human raters compared pairs of outputs within this category.",
+      "limitations": "Style preferences vary by audience and language. Assess voice and continuity separately on the intended text.",
+      "reported_on": "2026-11-22",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-creative-2026-11-22"
+    },
+    {
+      "id": "gemini-3.8-flash-arena-creative-2026-11-22",
+      "model_id": "gemini-3.8-flash",
+      "source_id": "arena-creative-2026-11-22",
+      "kind": "independent_eval",
+      "claim": "Gemini 3.8 Flash (High) received a preference rating of 1,490 on Creative Writing.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Creative Writing, 2026-11-22",
+        "metric": "human preference rating",
+        "value": 1490,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Creative Writing category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-22. Human raters compared pairs of outputs within this category.",
+      "limitations": "Style preferences vary by audience and language. Assess voice and continuity separately on the intended text.",
+      "reported_on": "2026-11-22",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-creative-2026-11-22"
+    },
+    {
+      "id": "mimo-v2.6-pro-arena-creative-2026-11-22",
+      "model_id": "mimo-v2.6-pro",
+      "source_id": "arena-creative-2026-11-22",
+      "kind": "independent_eval",
+      "claim": "MiMo-V2.6-Pro received a preference rating of 1,451 on Creative Writing.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Arena",
+        "version": "Creative Writing, 2026-11-22",
+        "metric": "human preference rating",
+        "value": 1451,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference; Creative Writing category; dated leaderboard snapshot"
+      },
+      "setting": "Arena, 2026-11-22. Human raters compared pairs of outputs within this category.",
+      "limitations": "Style preferences vary by audience and language. Assess voice and continuity separately on the intended text.",
+      "reported_on": "2026-11-22",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "arena-creative-2026-11-22"
+    },
+    {
+      "id": "claude-fable-5-2-frontiercode-2-dec15",
+      "model_id": "claude-fable-5-2",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 50.2% and a separate pass rate of 54.7%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 50.2,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Claude Code; xhigh effort; all 132 tasks"
+      },
+      "setting": "Claude Code, xhigh effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-opus-5-5-frontiercode-2-dec15",
+      "model_id": "claude-opus-5-5",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 47.3% and a separate pass rate of 51.8%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 47.3,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Claude Code; max effort; all 132 tasks"
+      },
+      "setting": "Claude Code, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-4-neon-frontiercode-2-dec15",
+      "model_id": "gemini-4-neon",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 46.2% and a separate pass rate of 50.8%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 46.2,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Antigravity CLI; high effort; all 132 tasks"
+      },
+      "setting": "Antigravity CLI, high effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-4-carbon-frontiercode-2-dec15",
+      "model_id": "gemini-4-carbon",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 42.6% and a separate pass rate of 46.9%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 42.6,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Antigravity CLI; high effort; all 132 tasks"
+      },
+      "setting": "Antigravity CLI, high effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-sonnet-5-5-frontiercode-2-dec15",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 42.2% and a separate pass rate of 46.4%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 42.2,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Claude Code; max effort; all 132 tasks"
+      },
+      "setting": "Claude Code, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.1-sol-frontiercode-2-dec15",
+      "model_id": "gpt-6.1-sol",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 39.6% and a separate pass rate of 43.0%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 39.6,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Codex; max effort; all 132 tasks"
+      },
+      "setting": "Codex, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-4-hydrogen-frontiercode-2-dec15",
+      "model_id": "gemini-4-hydrogen",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 38.9% and a separate pass rate of 43.2%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 38.9,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Antigravity CLI; xhigh effort; all 132 tasks"
+      },
+      "setting": "Antigravity CLI, xhigh effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-haiku-5-5-frontiercode-2-dec15",
+      "model_id": "claude-haiku-5-5",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 28.9% and a separate pass rate of 31.9%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 28.9,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Claude Code; max effort; all 132 tasks"
+      },
+      "setting": "Claude Code, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "grok-4.7-frontiercode-2-dec15",
+      "model_id": "grok-4.7",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 28.9% and a separate pass rate of 32.3%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 28.9,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Grok Build; xhigh effort; all 132 tasks"
+      },
+      "setting": "Grok Build, xhigh effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.3-frontiercode-2-dec15",
+      "model_id": "glm-5.3",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 20.2% and a separate pass rate of 22.7%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 20.2,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Devin CLI; max effort; all 132 tasks"
+      },
+      "setting": "Devin CLI, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.1-pro-frontiercode-2-dec15",
+      "model_id": "kimi-k3.1-pro",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 19.9% and a separate pass rate of 22.0%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 19.9,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Devin CLI; max effort; all 132 tasks"
+      },
+      "setting": "Devin CLI, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3-frontiercode-2-dec15",
+      "model_id": "kimi-k3",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 18.9% and a separate pass rate of 21.1%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 18.9,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Devin CLI; high effort; all 132 tasks"
+      },
+      "setting": "Devin CLI, high effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.3-flash-frontiercode-2-dec15",
+      "model_id": "glm-5.3-flash",
+      "source_id": "frontiercode-2-dec15",
+      "kind": "independent_eval",
+      "claim": "Cognition reports a weighted score of 14.9% and a separate pass rate of 16.7%.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 14.9,
+        "unit": "percent",
+        "protocol": "Cognition evaluation; Devin CLI; max effort; all 132 tasks"
+      },
+      "setting": "Devin CLI, max effort. Maintainers defined the acceptance criteria for 132 repository tasks.",
+      "limitations": "The leaderboard shows the best observed effort per model. Results depend on the harness. The individual run date is undisclosed.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null
+    },
+    {
+      "id": "gpt-6.3-astra-vals-lean-2026-12-09",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "vals-lean-2026-12-09",
+      "kind": "independent_eval",
+      "claim": "Vals accepted 51 of 56 Lean 4 formalizations (91.07%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-09",
+        "metric": "accepted proofs",
+        "value": 91.07,
+        "unit": "percent",
+        "protocol": "Shared Lean 4 agent, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "One attempt per task in the same Lean environment. Accepted proofs were replayed in an independent kernel.",
+      "limitations": "The board date covers a selected difficult subset. The exact deployment and effort for each run are unspecified. Check your own theorem and imports.",
+      "reported_on": "2026-12-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-lean-2026-12-09"
+    },
+    {
+      "id": "gpt-6.2-astra-vals-lean-2026-12-09",
+      "model_id": "gpt-6.2-astra",
+      "source_id": "vals-lean-2026-12-09",
+      "kind": "independent_eval",
+      "claim": "Vals accepted 49 of 56 Lean 4 formalizations (87.50%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-09",
+        "metric": "accepted proofs",
+        "value": 87.5,
+        "unit": "percent",
+        "protocol": "Shared Lean 4 agent, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "One attempt per task in the same Lean environment. Accepted proofs were replayed in an independent kernel.",
+      "limitations": "The board date covers a selected difficult subset. The exact deployment and effort for each run are unspecified. Check your own theorem and imports.",
+      "reported_on": "2026-12-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-lean-2026-12-09"
+    },
+    {
+      "id": "claude-fable-5-2-vals-lean-2026-12-09",
+      "model_id": "claude-fable-5-2",
+      "source_id": "vals-lean-2026-12-09",
+      "kind": "independent_eval",
+      "claim": "Vals accepted 48 of 56 Lean 4 formalizations (85.71%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-09",
+        "metric": "accepted proofs",
+        "value": 85.71,
+        "unit": "percent",
+        "protocol": "Shared Lean 4 agent, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "One attempt per task in the same Lean environment. Accepted proofs were replayed in an independent kernel.",
+      "limitations": "The board date covers a selected difficult subset. The exact deployment and effort for each run are unspecified. Check your own theorem and imports.",
+      "reported_on": "2026-12-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-lean-2026-12-09"
+    },
+    {
+      "id": "gpt-6.2-sol-vals-lean-2026-12-09",
+      "model_id": "gpt-6.2-sol",
+      "source_id": "vals-lean-2026-12-09",
+      "kind": "independent_eval",
+      "claim": "Vals accepted 48 of 56 Lean 4 formalizations (85.71%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-09",
+        "metric": "accepted proofs",
+        "value": 85.71,
+        "unit": "percent",
+        "protocol": "Shared Lean 4 agent, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "One attempt per task in the same Lean environment. Accepted proofs were replayed in an independent kernel.",
+      "limitations": "The board date covers a selected difficult subset. The exact deployment and effort for each run are unspecified. Check your own theorem and imports.",
+      "reported_on": "2026-12-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-lean-2026-12-09"
+    },
+    {
+      "id": "gemini-4-carbon-vals-lean-2026-12-09",
+      "model_id": "gemini-4-carbon",
+      "source_id": "vals-lean-2026-12-09",
+      "kind": "independent_eval",
+      "claim": "Vals accepted 40 of 56 Lean 4 formalizations (71.43%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-09",
+        "metric": "accepted proofs",
+        "value": 71.43,
+        "unit": "percent",
+        "protocol": "Shared Lean 4 agent, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "One attempt per task in the same Lean environment. Accepted proofs were replayed in an independent kernel.",
+      "limitations": "The board date covers a selected difficult subset. The exact deployment and effort for each run are unspecified. Check your own theorem and imports.",
+      "reported_on": "2026-12-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-lean-2026-12-09"
+    },
+    {
+      "id": "gemini-4-hydrogen-vals-lean-2026-12-09",
+      "model_id": "gemini-4-hydrogen",
+      "source_id": "vals-lean-2026-12-09",
+      "kind": "independent_eval",
+      "claim": "Vals accepted 36 of 56 Lean 4 formalizations (64.29%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-09",
+        "metric": "accepted proofs",
+        "value": 64.29,
+        "unit": "percent",
+        "protocol": "Shared Lean 4 agent, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "One attempt per task in the same Lean environment. Accepted proofs were replayed in an independent kernel.",
+      "limitations": "The board date covers a selected difficult subset. The exact deployment and effort for each run are unspecified. Check your own theorem and imports.",
+      "reported_on": "2026-12-09",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-lean-2026-12-09"
+    },
+    {
+      "id": "claude-fable-5-2-vals-filings-2026-12-11",
+      "model_id": "claude-fable-5-2",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 69.47% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 69.47,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gemini-4-neon-vals-filings-2026-12-11",
+      "model_id": "gemini-4-neon",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 68.56% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 68.56,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "claude-opus-5-5-vals-filings-2026-12-11",
+      "model_id": "claude-opus-5-5",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 67.85% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 67.85,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "claude-sonnet-5-5-vals-filings-2026-12-11",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 67.28% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 67.28,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gemini-4-carbon-vals-filings-2026-12-11",
+      "model_id": "gemini-4-carbon",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 67.16% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 67.16,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gpt-6.3-astra-vals-filings-2026-12-11",
+      "model_id": "gpt-6.3-astra",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 65.95% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 65.95,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gemini-3.8-flash-vals-filings-2026-12-11",
+      "model_id": "gemini-3.8-flash",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 65.76% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 65.76,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "claude-haiku-5-5-vals-filings-2026-12-11",
+      "model_id": "claude-haiku-5-5",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 65.37% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 65.37,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gemini-4-hydrogen-vals-filings-2026-12-11",
+      "model_id": "gemini-4-hydrogen",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 65.12% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 65.12,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "glm-5.3-vals-filings-2026-12-11",
+      "model_id": "glm-5.3",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 65.00% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 65.0,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "mimo-v2.6-pro-vals-filings-2026-12-11",
+      "model_id": "mimo-v2.6-pro",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 64.26% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 64.26,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "mimo-v2.6-flash-vals-filings-2026-12-11",
+      "model_id": "mimo-v2.6-flash",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 63.32% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 63.32,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gpt-6.1-sol-vals-filings-2026-12-11",
+      "model_id": "gpt-6.1-sol",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 61.82% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 61.82,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "kimi-k3.1-pro-vals-filings-2026-12-11",
+      "model_id": "kimi-k3.1-pro",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 61.49% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 61.49,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gpt-6.2-astra-vals-filings-2026-12-11",
+      "model_id": "gpt-6.2-astra",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 60.75% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 60.75,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "glm-5.3-flash-vals-filings-2026-12-11",
+      "model_id": "glm-5.3-flash",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 60.59% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 60.59,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "grok-4.7-vals-filings-2026-12-11",
+      "model_id": "grok-4.7",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 60.59% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 60.59,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "kimi-k3-vals-filings-2026-12-11",
+      "model_id": "kimi-k3",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 60.01% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 60.01,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gpt-6.2-sol-vals-filings-2026-12-11",
+      "model_id": "gpt-6.2-sol",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 58.91% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 58.91,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "gpt-6-luna-vals-filings-2026-12-11",
+      "model_id": "gpt-6-luna",
+      "source_id": "vals-filings-2026-12-11",
+      "kind": "independent_eval",
+      "claim": "Vals reports 56.84% weighted partial credit on public-company filing questions.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1, December 11 overall",
+        "metric": "weighted partial credit",
+        "value": 56.84,
+        "unit": "percent",
+        "protocol": "Vals default agent, six tools, two-hour limit, three judges, mandatory factual checks"
+      },
+      "setting": "Six tools including EDGAR search and a calculator. A missed mandatory check zeros the question. Other checks allow partial credit.",
+      "limitations": "The overall table combines model-specific settings. Verify filing dates and calculations. Backtests and portfolio returns require separate validation.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "vals-filings-2026-12-11"
+    },
+    {
+      "id": "claude-opus-5-5-quant-arena-2026-10-21",
+      "model_id": "claude-opus-5-5",
+      "source_id": "quant-arena-2026-10-21",
+      "kind": "independent_eval",
+      "claim": "The iterative research score was 39.89/100 at high effort. Its best reported configuration scored 44.28 at medium.",
+      "direct_tasks": [
+        "finance.factor"
+      ],
+      "proxy_tasks": [
+        "finance.backtest"
+      ],
+      "measurement": {
+        "benchmark": "Quant-Arena",
+        "version": "v1, Table 2",
+        "metric": "iterative composite score",
+        "value": 39.89,
+        "unit": "points out of 100",
+        "protocol": "High effort as labelled by each provider, up to five candidates, sealed 2024 period"
+      },
+      "setting": "Construct stock-ranking features from order and trade records and submit a fixed strategy for evaluation on withheld 2024 data.",
+      "limitations": "One historical window. Effort labels can imply different compute budgets. Check look-ahead bias and transaction costs in the actual backtest independently.",
+      "reported_on": "2026-10-21",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "quant-arena-2026-10-21"
+    },
+    {
+      "id": "gemini-3.8-flash-quant-arena-2026-10-21",
+      "model_id": "gemini-3.8-flash",
+      "source_id": "quant-arena-2026-10-21",
+      "kind": "independent_eval",
+      "claim": "The iterative research score was 35.39/100 at high effort. Its best reported configuration scored 43.04 at medium.",
+      "direct_tasks": [
+        "finance.factor"
+      ],
+      "proxy_tasks": [
+        "finance.backtest"
+      ],
+      "measurement": {
+        "benchmark": "Quant-Arena",
+        "version": "v1, Table 2",
+        "metric": "iterative composite score",
+        "value": 35.39,
+        "unit": "points out of 100",
+        "protocol": "High effort as labelled by each provider, up to five candidates, sealed 2024 period"
+      },
+      "setting": "Construct stock-ranking features from order and trade records and submit a fixed strategy for evaluation on withheld 2024 data.",
+      "limitations": "One historical window. Effort labels can imply different compute budgets. Check look-ahead bias and transaction costs in the actual backtest independently.",
+      "reported_on": "2026-10-21",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "quant-arena-2026-10-21"
+    },
+    {
+      "id": "claude-sonnet-5-5-quant-arena-2026-10-21",
+      "model_id": "claude-sonnet-5-5",
+      "source_id": "quant-arena-2026-10-21",
+      "kind": "independent_eval",
+      "claim": "The iterative research score was 40.50/100 at high effort. Its best reported configuration scored 40.93 at max.",
+      "direct_tasks": [
+        "finance.factor"
+      ],
+      "proxy_tasks": [
+        "finance.backtest"
+      ],
+      "measurement": {
+        "benchmark": "Quant-Arena",
+        "version": "v1, Table 2",
+        "metric": "iterative composite score",
+        "value": 40.5,
+        "unit": "points out of 100",
+        "protocol": "High effort as labelled by each provider, up to five candidates, sealed 2024 period"
+      },
+      "setting": "Construct stock-ranking features from order and trade records and submit a fixed strategy for evaluation on withheld 2024 data.",
+      "limitations": "One historical window. Effort labels can imply different compute budgets. Check look-ahead bias and transaction costs in the actual backtest independently.",
+      "reported_on": "2026-10-21",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "quant-arena-2026-10-21"
+    },
+    {
+      "id": "glm-5.3-quant-arena-2026-10-21",
+      "model_id": "glm-5.3",
+      "source_id": "quant-arena-2026-10-21",
+      "kind": "independent_eval",
+      "claim": "The iterative research score was 38.67/100 at high effort. Its best reported configuration scored 38.91 at max.",
+      "direct_tasks": [
+        "finance.factor"
+      ],
+      "proxy_tasks": [
+        "finance.backtest"
+      ],
+      "measurement": {
+        "benchmark": "Quant-Arena",
+        "version": "v1, Table 2",
+        "metric": "iterative composite score",
+        "value": 38.67,
+        "unit": "points out of 100",
+        "protocol": "High effort as labelled by each provider, up to five candidates, sealed 2024 period"
+      },
+      "setting": "Construct stock-ranking features from order and trade records and submit a fixed strategy for evaluation on withheld 2024 data.",
+      "limitations": "One historical window. Effort labels can imply different compute budgets. Check look-ahead bias and transaction costs in the actual backtest independently.",
+      "reported_on": "2026-10-21",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "quant-arena-2026-10-21"
+    },
+    {
+      "id": "kimi-k3-quant-arena-2026-10-21",
+      "model_id": "kimi-k3",
+      "source_id": "quant-arena-2026-10-21",
+      "kind": "independent_eval",
+      "claim": "The iterative research score was 31.43/100 at high effort. Its best reported configuration scored 38.31 at low.",
+      "direct_tasks": [
+        "finance.factor"
+      ],
+      "proxy_tasks": [
+        "finance.backtest"
+      ],
+      "measurement": {
+        "benchmark": "Quant-Arena",
+        "version": "v1, Table 2",
+        "metric": "iterative composite score",
+        "value": 31.43,
+        "unit": "points out of 100",
+        "protocol": "High effort as labelled by each provider, up to five candidates, sealed 2024 period"
+      },
+      "setting": "Construct stock-ranking features from order and trade records and submit a fixed strategy for evaluation on withheld 2024 data.",
+      "limitations": "One historical window. Effort labels can imply different compute budgets. Check look-ahead bias and transaction costs in the actual backtest independently.",
+      "reported_on": "2026-10-21",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": "quant-arena-2026-10-21"
+    },
+    {
+      "id": "kimi-k3-community-conveyor",
+      "model_id": "kimi-k3",
+      "source_id": "betterstack-kimi-k3-ui",
+      "kind": "community_test",
+      "claim": "The reviewer preferred K3 on a developer landing page, citing clear typography, an integrated animation and a working copy control for an install command.",
+      "direct_tasks": [
+        "software.frontend.design",
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "The September 14 write-up compares three models on a product brief for a PostgreSQL job queue and includes a screenshot.",
+      "limitations": "One reviewer and one brief. Effort and browser-test details were unspecified. The published page only gives the article update date.",
+      "reported_on": "2026-09-14",
+      "reviewed_on": "2026-12-15",
+      "comparison_group": null,
+      "community": {
+        "author": "Stanley Ulili",
+        "origin_id": "betterstack-ulili-design-sep14",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-15",
+        "artifact_urls": [],
+        "rating": {
+          "value": 7.5,
+          "confidence": "low",
+          "assessed_on": "2026-12-15",
+          "rationale": "The report identifies specific visual and interaction details. One subjective comparison offers little corroboration across other layouts."
         }
       }
     }

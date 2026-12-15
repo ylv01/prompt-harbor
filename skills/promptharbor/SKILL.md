@@ -3,17 +3,14 @@ name: promptharbor
 description: Identify the domain and task behind an ordinary prompt, recommend a Top 3 of suitable LLMs using current evaluations and weighted community reports, and advise whether to switch. For complex projects, split the work, offer Top 3 choices per part, produce copyable handoff prompts with shared interface contracts, and integrate returned work in the main conversation. Use when the user wants model advice or has enabled PromptHarbor routing for this conversation.
 license: Apache-2.0
 metadata:
-  version: "0.4.5"
+  version: "0.5.0"
 ---
 
 # PromptHarbor
 
-**Understand the work. Choose the model. Bring the pieces together.**
-
-Two modes: offer Top 3 model choices for a question; or coordinate a project across
-models through user-carried prompts and returned artifacts. This skill uses the
-host's semantic understanding and browsing. Python helpers are optional,
-deterministic evidence and handoff tools—not an embedded classifier LLM.
+Identify the task, recommend up to three models the user can access, and explain
+whether switching is worth the effort. For a project, write the handoff prompts
+and integrate the returned work in this conversation.
 
 ## Start with the user's intent
 
@@ -80,6 +77,8 @@ deterministic evidence and handoff tools—not an embedded classifier LLM.
    show the broader Top 3 without assuming subscriptions or demanding a purchase.
    With fewer than three supported eligible models, show the actual count and
    explain the gap. Never fill slots with unsupported specialty claims.
+   When an API name now routes to a different model, explain the change and
+   confirm access before treating the replacement as an available option.
 6. Apply [community weighting](references/community.md) across relevant models:
    read original task reports, retain successes and failures, and assess each
    supported report from **0 to 10** with a concise rationale, assessment date and
@@ -100,8 +99,9 @@ For Chinese answers without Python, [Chinese catalog text](data/locales/zh-CN.js
 provides task labels, checks, evidence summaries and model notes keyed by the
 original IDs. Preserve the original source URLs and measured values.
 
-Respond in the user's language, including any saved recommendation document.
-Prefer a short comparison table:
+Lead with the concrete task and the switch decision. Give each candidate one
+specific reason tied to a measured outcome or a failure mode. Keep the answer
+in the user's language, including any saved recommendation document.
 
 - **Task:** domain → subdomain → task; mention mixed tasks when relevant.
 - **Top 3:** rank, exact model + verified effort/tools, task-fit reason, price reference,

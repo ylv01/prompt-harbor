@@ -26,7 +26,7 @@ EXPIRED = {'glm-5.3-flash-deepswe', 'glm-5.3-flash-terminal', 'glm-5.3-flash-hle
 
 class FreshnessTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=CLEAN)
         # Reproduce the catalog known on October 8. Later model verification
         # and task reports must not turn this historical clean fixture into a
         # queue of future-dated records. Source dates and validity stay intact.

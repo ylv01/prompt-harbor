@@ -1,4 +1,6 @@
-# Validation record · 2026-10-08
+# Validation record
+
+## Initial validation · 2026-10-08
 
 Observed locally on Windows with Python 3.13.9:
 
@@ -153,3 +155,17 @@ evaluation fixtures and scoring process are in `evals/`.
   922,000-input limit were verified.
 - The extracted v0.4.5 ZIP reproduced the saved Chinese audio recommendation.
   Existing model, evidence and community records retained their original dates.
+
+## Catalog refresh · 2026-12-15
+
+- All 142 local tests passed, including dated price and model changes, the
+  Argon transition and the bilingual book-page recommendation.
+- The standalone v0.5.0 ZIP reproduced the three model choices and price
+  references in both languages, selected Argon only on its historical query,
+  and regenerated all files in the library project example.
+- Compared the restored December 14 catalog with the previous release across
+  models, sources, evidence, community reviews, translations, taxonomy and policy.
+- Of 331 records, 186 passed the date checks, including 58 community reports
+  covering all 23 active models. The maintenance queue still contains 145 expired
+  evidence records and 94 source reviews. Model metadata, price references and
+  community searches were current on the snapshot date.

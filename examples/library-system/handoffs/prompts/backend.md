@@ -1,30 +1,30 @@
 # 分工提示词：后端：API 与事务
 
-计划默认模型：**claude-opus-5-5**
+计划默认模型：**gpt-6.1-sol**
 
-仓库实现有供应商测评可参考；数据库与本项目业务规则仍需独立验收，不声称它是数据库领域冠军。
+继续以当前可用模型作为计划默认，Top 3 仍可自由选择。尚无针对同一任务的实测证明切换值得，建议先试做再决定。
 
 ## Top 3 候选模型
 
 | 排名 | 模型 | 适合本任务的依据 | 价格参考 |
 |---|---|---|---|
-| 1 | **Claude Haiku 5.5** (`claude-haiku-5-5`) | 有匹配该任务的独立评测，对应任务：SQL 生成；有官方能力说明或相邻任务证据，对应任务：代码库功能实现 | $0.1 / $0.5 (输入长度 ≤100,000 tokens); $0.5 / $2.5 (输入长度 >100,000–≤1,000,000 tokens)<br>[价格来源](https://platform.claude.com/docs/en/about-claude/pricing) · 2026-10-08 |
-| 2 | **Claude Opus 5.5** (`claude-opus-5-5`) | 有匹配该任务的厂商评测，对应任务：代码库功能实现；已计入社区评价，可查看评分及来源；仅覆盖部分任务 | $4 / $20 (输入长度 ≤1,000,000 tokens)<br>[价格来源](https://platform.claude.com/docs/en/about-claude/pricing) · 2026-10-08 |
-| 3 | **GLM-5.3-Flash** (`glm-5.3-flash`) | 有匹配该任务的厂商评测，对应任务：代码库功能实现；已计入社区评价，可查看评分及来源；仅覆盖部分任务 | $0.15 / $0.5 (输入长度 ≤1,000,000 tokens)<br>[价格来源](https://docs.z.ai/guides/overview/pricing) · 2026-10-08 |
+| 1 | **Gemini 4 Neon** (`gemini-4-neon`) | 有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现；已计入社区评价，可查看评分及来源 | $3 / $15 (输入长度 ≤1,048,576 tokens) · 标准付费 API 参考价，各上下文长度同价。输出包含思考 token。缓存费用、工具费用和订阅额度另计。<br>[价格来源](https://aistudio.google.com/docs/pricing#gemini-4-neon) · 2026-12-15 |
+| 2 | **Gemini 4 Hydrogen** (`gemini-4-hydrogen`) | 有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现；已计入社区评价，可查看评分及来源 | $1.5 / $7.5 (输入长度 ≤1,048,576 tokens) · 标准付费 API 参考价，不按上下文长度加价；输出包含思考 token。免费层额度与工具费用需单独确认。<br>[价格来源](https://aistudio.google.com/docs/models/gemini-4-hydrogen#pricing) · 2026-12-15 |
+| 3 | **GPT-6.2 Astra** (`gpt-6.2-astra`) | 有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现 | $8 / $40 (输入长度 ≤272,000 tokens); $16 / $60 (输入长度 >272,000–≤922,000 tokens) · 标准 API 未缓存价。输入超过 27.2 万 Token 时，整次请求按长上下文价格计费。缓存、工具和处理档位另计。<br>[价格来源](https://developers.openai.com/api/docs/pricing) · 2026-12-15 |
 
 价格参考：标准文本 API 非缓存输入 / 输出单价，单位为美元 / 百万 tokens。仅供对比，不改变推荐权重；订阅、本地部署、音频、图像、工具及缓存费用需单独确认。
 
-- 1. **Claude Haiku 5.5** (`claude-haiku-5-5`): 有匹配该任务的独立评测，对应任务：SQL 生成；有官方能力说明或相邻任务证据，对应任务：代码库功能实现. 来源: [Claude Haiku 5.5 release evaluation](https://www.anthropic.com/claude-haiku-5-5), [Plotly Haiku 5.5 data analytics exam](https://plotly.com/blog/claude-haiku-5-5-plotly-data-analytics-bench/)
-- 2. **Claude Opus 5.5** (`claude-opus-5-5`): 有匹配该任务的厂商评测，对应任务：代码库功能实现；已计入社区评价，可查看评分及来源；仅覆盖部分任务. 来源: [Claude Opus 5.5 release evaluation](https://www.anthropic.com/claude-opus-5-5), [Opus 5.5 found two defects in the author's Stackchan/Home Assistant code](https://digitalhandwerk.rocks/ki/testbericht-zu-claude-opus-5-5-und-fehleranalyse/), [Three-run skill comparison: Opus 5.5 and Sonnet 5.5](https://www.reddit.com/r/ClaudeAI/comments/1wtend0/tested_sonnet_55_vs_opus_55_with_the_same_skills/), [Opus 5.5 versus Sonnet 5.5 on a large test refactor](https://www.reddit.com/r/ClaudeCode/comments/1wtdgwy/where_does_sonnet_55_actually_fit_into_your_agent/)
-- 3. **GLM-5.3-Flash** (`glm-5.3-flash`): 有匹配该任务的厂商评测，对应任务：代码库功能实现；已计入社区评价，可查看评分及来源；仅覆盖部分任务. 来源: [GLM-5.3-Flash official machine-readable evaluation results](https://huggingface.co/zai-org/GLM-5.3-Flash/raw/main/.eval_results/GLM-5.3-Flash.yaml), [GLM-5.3-Flash implements planned backend and debugging work](https://www.reddit.com/r/opencode/comments/1wroplu/xiaomi_mimo_26_flash_vs_glm_53_flash/), [GLM-5.3-Flash Devin Desktop tool-schema error loop](https://www.reddit.com/r/CognitionLabs/comments/1whs4oj/bug_report_glm53_flash_model_gets_stuck_in_a/)
+- 1. **Gemini 4 Neon** (`gemini-4-neon`): 有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现；已计入社区评价，可查看评分及来源. 来源: [Gemini 4 Neon Benchmark Results for Data Analysis](https://plotly.com/blog/gemini-4-neon-plotly-data-analytics-bench/), [Gemini 4 Neon model card](https://deepmind.google/models/model-cards/gemini-4-neon/), [Flavio Copes tests a four-file scheduling repair in Antigravity](https://flaviocopes.com/gemini-4-neon-vs-opus-5-5/), [FrontierCode 2.0 · repository changes by model and harness](https://cognition.com/frontiercode)
+- 2. **Gemini 4 Hydrogen** (`gemini-4-hydrogen`): 有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现；已计入社区评价，可查看评分及来源. 来源: [Gemini 4 Hydrogen model card](https://deepmind.google/models/model-cards/gemini-4-hydrogen/), [Gemini 4 Hydrogen data analytics exam](https://plotly.com/blog/gemini-4-hydrogen-plotly-data-analytics-bench/), [Hydrogen code-worker firsthand report](https://news.ycombinator.com/item?id=50471670), [FrontierCode 2.0 · repository changes by model and harness](https://cognition.com/frontiercode)
+- 3. **GPT-6.2 Astra** (`gpt-6.2-astra`): 有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现. 来源: [FrontierCode 2.0 original benchmark leaderboard](https://cognition.com/frontiercode), [GPT-6.2 Astra test on PlotlyDataAnalyticsBench](https://plotly.com/blog/gpt-6-2-astra-plotly-data-analytics-bench/)
 
 实际使用的模型由用户选择。无论选择哪个候选，都应遵循同一份接口契约和验收标准。
 
 ## 各模型的适用限制
 
-- **Claude Haiku 5.5** (`claude-haiku-5-5`): 2026 年 10 月 7 日发布，定位于范围明确的信息抽取、摘要和辅助任务；数据分析依据来自一个 Plotly 执行环境。 单次输入超过 10 万 token 时，每百万输入/输出价格为 0.50/2.50 美元。默认推理档位为 medium，较高档位评测可能不同。 SQL 数据分析成绩没有评测表结构设计、事务正确性或完整后端交付。
-- **Claude Opus 5.5** (`claude-opus-5-5`): 需另行核查账号权限、地区和工具环境。
-- **GLM-5.3-Flash** (`glm-5.3-flash`): 原生支持文本、图片和视频；文件支持属于服务输入包装，不是单独的模态；视频 Agent 示例不作为原生音频输入的依据。 无法关闭推理；支持 low、high、max，默认 max；最大输出为 128K。 官方上下文写作 1M；此处按保守的 1000000 token 记录。 MIT 许可证权重：https://huggingface.co/zai-org/GLM-5.3-Flash；价格：https://docs.z.ai/guides/overview/pricing Coding Plan 配额与 API token 价格分别计算；FlashX 是独立的加速托管档位，其吞吐速度不等于 Flash 的任务质量分数。
+- **Gemini 4 Neon** (`gemini-4-neon`): Google 于 2026 年 11 月 18 日发布正式版 gemini-4-neon。Gemini API 仅提供付费访问，Gemini 应用和 Antigravity 的访问权限取决于账号及订阅。 输入、思考、工具调用和最终输出共用 1,048,576 token。默认同步输出最多 65,536 token，后台长输出可使用窗口内的剩余额度。 支持文本、图片、音频、视频以及 PDF、Office 和 OpenDocument 文件输入，输出文本。思考档位为 low、medium、high（默认）和 xhigh。函数调用、搜索和计算机操作需要相应的运行环境。暂不支持 Live API。 标准输入／输出每百万 token 为 3／15 美元，各上下文长度同价。隐式缓存输入每百万 token 为 0.15 美元。官方价格未标注促销到期日。
+- **Gemini 4 Hydrogen** (`gemini-4-hydrogen`): 正式 API 型号 gemini-4-hydrogen 于 11 月 12 日发布。Cloud 将其列为短期 GA 版本，退役至少提前 45 天通知。API 有免费与付费层，消费端选择权限及账号额度不同。 输入、思考、工具调用与最终输出共享 1,048,576 token。前台每段输出最多 65,536；更长输出需要后台执行或续写，并预留窗口空间。 支持文本、图片、音频、视频以及 PDF、Office 和 OpenDocument 文件输入，仅输出文本。思考档位为 low、medium、high（默认）、xhigh；工具、搜索及计算机操作需要配置环境，不支持 Live API。 标准每百万 token 输入/输出为 1.50/7.50 美元，不按上下文长度加价，未标注促销到期日。免费层有速率限制，不能视为生产用量无限免费；缓存和搜索另行计费。
+- **GPT-6.2 Astra** (`gpt-6.2-astra`): 于 2026 年 11 月 17 日上线。支持文本、图片输入和文本输出。完整上下文窗口为 105 万 Token，最大输入 92.2 万，最大输出 12.8 万。知识截止 2026 年 5 月 18 日。 推理档位为 low、medium、high、xhigh 和 max。Responses API 配置相应工具后支持网页或文件检索、函数调用和电脑操作，并提供多 Agent 委派测试版。 标准 API 在输入不超过 27.2 万 Token 时，缓存输入价格为每百万 Token $0.40。超过 27.2 万时，整次请求按长上下文档位计费。
 
 ## 项目目标
 

@@ -17,7 +17,7 @@ NOW = date(2026, 12, 14)
 
 class AstraDecemberTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
 
     def route(self, model=ASTRA, *, today=NOW, **options):
         job = {'tasks': ['data.analysis'], 'available_models': [model], **options}

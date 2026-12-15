@@ -53,6 +53,7 @@ MESSAGES = {
     'metadata_needs_refresh': '模型资料需要更新', 'no_fresh_task_evidence': '缺少有效的任务证据',
     'Access: {access}; open weights: {weights}; context: {context} tokens.': '资源：{access}；开放权重：{weights}；上下文：{context} tokens。',
     'yes': '是', 'no': '否', 'not rated': '暂无评分',
+    'Community {score}/10 ({confidence} confidence)': '社区 {score}/10（置信度{confidence}）',
     'Recorded API input/output: ${input}/${output} per million tokens; subscription entitlement is separate.': '记录的 API 输入/输出单价为每百万 tokens ${input}/${output}；订阅权益需单独确认。',
     'Applicable API price: unknown; check provider and account.': '适用的 API 价格未知，请确认厂商和账号信息。',
     'Price reference': '价格参考', 'Price source': '价格来源',

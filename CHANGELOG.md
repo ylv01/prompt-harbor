@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.5.0 — 2026-12-15
+
+- Rewrite both READMEs around a mobile book review page, then extend the
+  example into a four-part project with a shared contract.
+- Refresh model availability, prices and task-specific community reports.
+  Record Kimi K3.1 Pro weights, Qwen video input, DeepSeek Flash 1214 and
+  Google's transition from Argon to Carbon.
+- Add frontend, screenshot-to-web, creative writing, repository, filing
+  research, quantitative research and Lean proof evaluations. Filter coverage and community summaries
+  by the snapshot's eligibility and evidence windows.
+- Preserve previous values for dated recommendations and project handoffs.
+- Show the domain and subdomain in the CLI, with linked measurements for
+  single-task recommendations where available.
+
 ## 0.4.5 — 2026-12-14
 
 - Add `gpt-6.3-astra` with exact-version task evidence, community reports and

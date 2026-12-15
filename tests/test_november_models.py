@@ -29,7 +29,7 @@ def decisions(result):
 
 class NovemberModelsTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
         self.models = {m['id']: m for m in self.data['models']['models']}
         self.sources = {s['id']: s for s in self.data['sources']['sources']}
 

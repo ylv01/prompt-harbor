@@ -57,7 +57,7 @@ def community_fixture(value=8, origin='fixture-author', task='software.frontend.
 
 class CommunityTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
         self.job = {'tasks': ['software.frontend.design']}
 
     def result(self, today=NOW, **extra):
@@ -190,7 +190,7 @@ class CommunityTests(unittest.TestCase):
 
 class EditorialAssessmentTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
 
     def test_score_is_task_specific_and_missing_does_not_mean_zero(self):
         report = community_fixture(value=8)

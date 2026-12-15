@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import math
 import re
@@ -20,10 +21,40 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8-sig"))
 
 
-def load_data(root=ROOT):
+def load_data(root=ROOT, *, as_of=None):
     data = {name: read_json(root / "data" / f"{name}.json")
             for name in ("taxonomy", "models", "sources", "evidence", "policy", "community_research")}
     data['locale_zh'] = read_json(root / 'data/locales/zh-CN.json')
+    history = sorted((root / 'data/history').glob('*.json'), reverse=True)
+    data['history'] = {'schema_version': 1, 'revisions': [read_json(path) for path in history]}
+    return catalog_at(data, as_of) if as_of else data
+
+
+def catalog_at(data, today):
+    """Undo later reviews for a dated query without mutating the current catalog."""
+    revisions = data.get('history', {}).get('revisions', [])
+    pending = [rev for rev in revisions
+               if today.isoformat() < rev['effective_on'] <= data['models']['snapshot_date']]
+    if not pending:
+        return data
+    data = copy.deepcopy(data)
+    for revision in pending:
+        for table in ('models', 'sources', 'evidence', 'community_research'):
+            key = 'models' if table == 'community_research' else table
+            previous = revision.get(table, {})
+            rows = data[table][key]
+            # Null marks an entry introduced in this revision. Otherwise
+            # only the previous values of fields changed by review are stored.
+            data[table][key] = [row | previous.get(row['id'], {}) for row in rows
+                                if previous.get(row['id'], {}) is not None]
+        for table, changes in revision.get('locale_zh', {}).items():
+            translations = data['locale_zh'][table]
+            for key, prior in changes.items():
+                if prior is None:
+                    translations.pop(key, None)
+                else:
+                    translations[key] = prior
+        data['models']['snapshot_date'] = revision['previous_snapshot']
     return data
 
 
@@ -284,6 +315,7 @@ def community_assessment(rows, task, today):
 
 
 def community_report(data, today):
+    data = catalog_at(data, today)
     models = []
     sources = {s['id']: s for s in data['sources']['sources']}
     source_ids = set()
@@ -350,6 +382,7 @@ def ranking_support(candidate, candidates, job, data, today):
 
 def route(job, data, today=None):
     today = today or date.today()
+    data = catalog_at(data, today)
     validate(data)
     validate_job(job, data)
     job = dict(job)
@@ -362,7 +395,7 @@ def route(job, data, today=None):
         job["input_modalities"] = sorted({"text"} | {defaults[t] for t in job["tasks"] if t in defaults})
     tasks = set(job["tasks"])
     sources = {s["id"]: s for s in data["sources"]["sources"]}
-    excluded, candidates, relevant = [], [], []
+    excluded, candidates, relevant, warnings = [], [], [], []
     for ev in data["evidence"]["evidence"]:
         if tasks & set(ev["direct_tasks"] + ev["proxy_tasks"]):
             relevant.append(ev)
@@ -370,6 +403,11 @@ def route(job, data, today=None):
         reasons = eligibility(model, job, data, today)
         if reasons:
             excluded.append({"model_id": model["id"], "reasons": reasons})
+            if model["status"] == "retired" and (
+                model["id"] == job.get("current_model") or model["id"] in job.get("available_models", [])
+            ):
+                notes = catalog_text(data, 'models', model['id'], 'notes', model['notes'], language)
+                warnings.append(" ".join(notes))
             continue
         rows = [ev for ev in relevant if ev["model_id"] == model["id"] and evidence_fresh(ev, data, today)]
         weights = data['policy']['ranking']
@@ -398,7 +436,6 @@ def route(job, data, today=None):
     candidates.sort(key=lambda c: (-len(c["covered_tasks"]), -c["ranking"]["support"], c["model_id"]))
     best_coverage = max((key(c) for c in candidates), default=None)
     top = [c for c in candidates if key(c) == best_coverage]
-    warnings = []
     if len(candidates) < 3:
         warnings.append(say('Only {count} eligible evidence-backed candidates; missing Top 3 slots are not invented.', count=len(candidates)))
     if any(c["missing_tasks"] for c in candidates[:3]):
@@ -499,7 +536,19 @@ def route(job, data, today=None):
         reason = ('；' if language == 'zh-CN' else '; ').join(
             say(label) + say(' for ') + ', '.join(task_text(t, 'label') for t in sorted(group))
             for label, group in groups if group)
-        if community:
+        if len(tasks) == 1 and c['direct_tasks']:
+            kind = 'independent_eval' if independent_tasks else 'vendor_eval'
+            direct = [ev for ev in c['evidence'] if ev['kind'] == kind and ev['measurement']
+                      and tasks.intersection(ev['direct_tasks'])]
+            if direct:
+                ev = max(direct, key=lambda row: row['reported_on'] or row['reviewed_on'])
+                claim = catalog_text(data, 'evidence', ev['id'], 'claim', ev['claim'], language)
+                reason = f"{claim} [{say(kind)}]({sources[ev['source_id']]['url']})"
+        if community and len(tasks) == 1:
+            rating = c['ranking']['tasks'][0]
+            reason += ' · ' + say('Community {score}/10 ({confidence} confidence)',
+                                  score=rating['community_score'], confidence=say(rating['community_confidence']))
+        elif community:
             reason += say("; weighted community reports included (see signed signal and sources)")
         if c["missing_tasks"]:
             reason += say("; partial task coverage")
@@ -519,14 +568,16 @@ def route(job, data, today=None):
 
 def markdown(result, data=None):
     language = result.get('language', 'en')
-    if language == 'zh-CN' and data is None:
-        data = load_data()
+    if language == 'zh-CN':
+        data = catalog_at(data if data is not None else load_data(), iso(result['as_of']))
     def say(template, **values):
         return message(template, language, **values)
     def evidence_text(ev, field, original=None):
         return catalog_text(data, 'evidence', ev['id'], field,
                             ev[field] if original is None else original, language) if data else (ev[field] if original is None else original)
-    lines = ["# PromptHarbor", "", " → ".join(t["label"] for t in result["classification"]), "",
+    paths = [" → ".join((task['domain'], task['subdomain'], task['label']))
+             for task in result['classification']]
+    lines = ["# PromptHarbor", "", *[f"- {path}" for path in paths], "",
              f"**{say('Decision')}:** {say(result['decision'])} · **{say('Confidence')}:** {say(result['confidence'])}",
              '**Top 3:** '+say('choose using task fit and the models you can access.'), '',
              f"**{say('Switch')}:** {say(result['switch']['action'])} — {result['switch']['reason']}", ""]
@@ -568,6 +619,7 @@ def markdown(result, data=None):
 
 
 def audit(data, today):
+    data = catalog_at(data, today)
     due_models = [m["id"] for m in data["models"]["models"] if eligibility(m, {"tasks": []}, data, today) == ["metadata_needs_refresh"]]
     stale = [e["id"] for e in data["evidence"]["evidence"] if not evidence_fresh(e, data, today)]
     research_due = [r['id'] for r in data['community_research']['models']
@@ -601,7 +653,7 @@ def main(argv=None):
     p.add_argument("--fail-due", action="store_true")
     args = parser.parse_args(argv)
     try:
-        data = load_data()
+        data = load_data(as_of=getattr(args, 'as_of', None))
         validate(data)
         if args.command == "validate":
             output = {"valid": True, "models": len(data["models"]["models"]), "tasks": len(data["taxonomy"]["tasks"]), "evidence": len(data["evidence"]["evidence"])}
@@ -619,7 +671,7 @@ def main(argv=None):
                 job['language'] = args.language
             output = route(job, data, args.as_of)
             if args.format == "markdown":
-                print(markdown(output))
+                print(markdown(output, data))
                 return 0
         print(json.dumps(output, ensure_ascii=False, indent=2))
         return 1 if args.command == "audit" and args.fail_due and output["due"] else 0

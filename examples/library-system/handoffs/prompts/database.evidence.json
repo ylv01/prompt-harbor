@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-10-08",
-  "snapshot_date": "2026-10-08",
+  "as_of": "2026-12-15",
+  "snapshot_date": "2026-12-15",
   "language": "zh-CN",
   "classification": [
     {
@@ -23,12 +23,6 @@
   },
   "excluded": [
     {
-      "model_id": "gpt-6-astra",
-      "reasons": [
-        "no_fresh_task_evidence"
-      ]
-    },
-    {
       "model_id": "gpt-6.1-sol",
       "reasons": [
         "no_fresh_task_evidence"
@@ -48,12 +42,6 @@
     },
     {
       "model_id": "claude-sonnet-5-5",
-      "reasons": [
-        "no_fresh_task_evidence"
-      ]
-    },
-    {
-      "model_id": "claude-fable-5-1",
       "reasons": [
         "no_fresh_task_evidence"
       ]
@@ -120,6 +108,60 @@
     },
     {
       "model_id": "claude-haiku-5-5",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gemini-4-argon",
+      "reasons": [
+        "unavailable_or_preview"
+      ]
+    },
+    {
+      "model_id": "kimi-k3.1-pro",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gemini-4-carbon",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gemini-4-hydrogen",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "claude-fable-5-2",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gemini-4-neon",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gpt-6.2-sol",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gpt-6.2-astra",
+      "reasons": [
+        "no_fresh_task_evidence"
+      ]
+    },
+    {
+      "model_id": "gpt-6.3-astra",
       "reasons": [
         "no_fresh_task_evidence"
       ]

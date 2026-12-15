@@ -5,30 +5,33 @@
   "models": [
     {
       "id": "gpt-6.1-sol",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"gpt-6.1-sol\" official model",
         "\"GPT-6.1 Sol\" review writing",
         "\"GPT-6.1 Sol\" planner Qwen",
-        "\"GPT 6.1 Sol\" disappointing game"
+        "\"GPT 6.1 Sol\" disappointing game",
+        "\"GPT-6.1 Sol\" real hands on coding review December November 2026 tests code frontend Python"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "The dated eesel AI support-tool exercise is available for workflow advice. Earlier undated anecdotes retain their original observation dates.",
       "evidence_ids": [
         "gpt-6.1-sol-community-01",
         "gpt-6.1-sol-community-02",
-        "gpt-6.1-sol-community-03"
+        "gpt-6.1-sol-community-03",
+        "gpt-6.1-sol-community-04"
       ]
     },
     {
       "id": "gpt-6-luna",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"GPT-6 Luna\" AB tested repo",
-        "\"GPT-6 Luna\" OpenClaw context firsthand"
+        "\"GPT-6 Luna\" OpenClaw context firsthand",
+        "\"GPT-6 Luna\" side by side tested daily task coding tests December November 2026 review"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "The author’s dated write-up confirms the ten-worktree comparison. It replaces the summary link within the original assessment to keep one origin.",
       "evidence_ids": [
         "gpt-6-luna-community-01",
         "gpt-6-luna-community-02"
@@ -36,46 +39,54 @@
     },
     {
       "id": "claude-opus-5-5",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Claude Opus 5.5\" review coding Reddit",
         "\"Claude Opus 5.5\" firsthand code review",
-        "\"Sonnet 5.5\" \"review\" -opus"
+        "\"Sonnet 5.5\" \"review\" -opus",
+        "Claude Opus 5.5 user test code bugs reproduction December coding worked tests"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Reviewed a four-file scheduling repair and a synthetic text-invoice trial. Marketing briefs exposed claims beyond the supplied facts.",
       "evidence_ids": [
         "claude-opus-5-5-community-01",
         "claude-opus-5-5-community-02",
-        "claude-opus-5-5-community-03"
+        "claude-opus-5-5-community-03",
+        "claude-opus-5-5-community-ranthis-invoices",
+        "claude-opus-5-5-community-aiwiz-promises",
+        "claude-opus-5-5-community-copes-scheduler"
       ]
     },
     {
       "id": "claude-sonnet-5-5",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Claude Sonnet 5.5\" experience frontend reddit",
         "\"Sonnet 5.5\" \"I\" \"tested\"",
         "\"Sonnet 5.5\" site:reddit.com",
-        "\"Sonnet 5.5\" -opus -grok"
+        "\"Sonnet 5.5\" -opus -grok",
+        "Claude Sonnet 5.5 hands on tests code front end coding task passes github examples blog December"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Reviewed a clean text-invoice test and repeated marketing copy trials. The latter included unsupported product claims.",
       "evidence_ids": [
         "claude-sonnet-5-5-community-01",
         "claude-sonnet-5-5-community-02",
-        "claude-sonnet-5-5-community-03"
+        "claude-sonnet-5-5-community-03",
+        "claude-sonnet-5-5-community-ranthis-invoices",
+        "claude-sonnet-5-5-community-aiwiz-promises"
       ]
     },
     {
       "id": "gemini-3.8-flash",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Gemini 3.8 Flash\" experience review",
-        "\"Gemini 3.8 Flash\" hands-on video app tests"
+        "\"Gemini 3.8 Flash\" hands-on video app tests",
+        "Gemini 3.8 Flash multimodal OCR video tested benchmark hands on community December"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Rechecked screenshot extraction, webpage implementation and recorded-video alignment. Limited interaction checks and game logic failures constrain the positive reports.",
       "evidence_ids": [
         "gemini-3.8-flash-community-01",
         "gemini-3.8-flash-community-02",
@@ -85,64 +96,77 @@
     },
     {
       "id": "deepseek-v4.1-flash",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"DeepSeek V4.1 Flash\" review Reddit coding",
-        "\"DeepSeek-V4.1-Flash\" \"surprised\" \"UI bug\""
+        "\"DeepSeek-V4.1-Flash\" \"surprised\" \"UI bug\"",
+        "\"DeepSeek-V4.1-Flash-1214\" coding test terminal site:reddit.com OR site:github.com",
+        "\"DeepSeek V4.1 Flash\" \"1214\" I tested real performance December 2026"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "The 1214 revision is documented separately. A community coding trial named that revision and both efforts. A gateway comparison could not verify the exact build behind its two routes, so its results were excluded.",
       "evidence_ids": [
         "deepseek-v4.1-flash-community-01",
         "deepseek-v4.1-flash-community-02",
-        "deepseek-v4.1-flash-community-03"
+        "deepseek-v4.1-flash-community-03",
+        "deepseek-1214-community-coding"
       ]
     },
     {
       "id": "qwen3.8-27b",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Qwen3.8-27B\" review Reddit",
         "\"Qwen3.8-27B\" \"Trial Report\"",
         "\"Qwen3.8-27B\" \"Ninfer\"",
-        "\"Qwen3.8 27B\" \"Amazon\""
+        "\"Qwen3.8 27B\" \"Amazon\"",
+        "\"Qwen3.8-27B\" agent local model trial test November December 2026 code quant agent",
+        "\"Qwen3.8-27B\" tested agent browser November 2026 site:reddit.com"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Two public local-agent studies include runnable fixtures and individual results. They cover coding, retrieval and a repeated cleanup failure. Hardware, quantization and host differ across the studies.",
       "evidence_ids": [
         "qwen3.8-27b-community-01",
         "qwen3.8-27b-community-02",
-        "qwen3.8-27b-community-03"
+        "qwen3.8-27b-community-03",
+        "qwen3.8-27b-community-local-agent",
+        "qwen3.8-27b-community-michelin"
       ]
     },
     {
       "id": "kimi-k3",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Kimi K3\" coding review Reddit",
         "\"Kimi K3\" \"Context Tree\" reviewer agent",
         "\"Kimi K3\" \"backend\" \"reddit.com\" review",
-        "\"Kimi K3\" \"math\" \"review\" reddit"
+        "\"Kimi K3\" \"math\" \"review\" reddit",
+        "\"Kimi K3\" Kimi K3 frontend built website tests September October November 2026 site:reddit.com/r/kimi",
+        "\"Kimi K3\" coding test own website setup blog hands on after:2026-08-17 before:2026-10-23",
+        "\"Kimi K3\" \"website\" \"September\" 2026 AI frontend design hands on generated game model Kimi studio -3.1"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Better Stack favored K3 on a developer landing page. A separate repository repair trial reported failures and interruptions. These tasks are scored separately.",
       "evidence_ids": [
         "kimi-community-websites",
         "kimi-community-ui-usage",
         "kimi-community-ui-counterpoint",
         "kimi-k3-community-01",
-        "kimi-k3-community-02"
+        "kimi-k3-community-02",
+        "kimi-k3-community-kingy-repairs",
+        "kimi-k3-community-conveyor"
       ]
     },
     {
       "id": "grok-4.7",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Grok 4.7\" review coding experience",
-        "\"Grok 4.7\" site:reddit.com"
+        "\"Grok 4.7\" site:reddit.com",
+        "\"Grok 4.7\" hands on frontend code review tests 2026 results browser app"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "The four visual builds from BitsMinds are dated and scoped to Grok Build at xhigh. Earlier undated reports remain available for audit.",
       "evidence_ids": [
         "grok-4.7-community-01",
         "grok-4.7-community-02",
@@ -151,7 +175,7 @@
     },
     {
       "id": "mimo-v2.6-pro",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "MiMo Xiaomi models official September2026 MiMoV2 modelcard",
         "site:github.com XiaomiMiMo MiMoV2ProFlash",
@@ -164,21 +188,24 @@
         "\"mimo-v2.6-pro-ultraspeed\" reviewreddit",
         "site:mimo.mi.com \"mimo-v2.6-pro-ultraspeed\" \"1M\"",
         "\"mimo\" \"2.6 flash\" \"fixed\" reddit",
-        "site:mimo.xiaomi.com \"tool-call\" \"repetition\""
+        "site:mimo.xiaomi.com \"tool-call\" \"repetition\"",
+        "\"MiMo-V2.6-Pro\" hands on coding review agent MOPD November December real work feedback"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "DataLLM Lab executed short Python functions on the named Pro endpoint. OmniaKey found a strict JSON failure in one of two short tool scenarios.",
       "evidence_ids": [
         "mimo-v2.6-pro-community-01",
         "mimo-v2.6-pro-community-02",
         "mimo-v2.6-pro-community-03",
         "mimo-v2.6-pro-community-04",
-        "mimo-v2.6-pro-community-05"
+        "mimo-v2.6-pro-community-05",
+        "mimo-v2.6-pro-community-06",
+        "mimo-v2.6-pro-community-07"
       ]
     },
     {
       "id": "mimo-v2.6-flash",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "MiMo Xiaomi models official September2026 MiMoV2 modelcard",
         "site:github.com XiaomiMiMo MiMoV2ProFlash",
@@ -191,22 +218,25 @@
         "\"mimo-v2.6-pro-ultraspeed\" reviewreddit",
         "site:mimo.mi.com \"mimo-v2.6-pro-ultraspeed\" \"1M\"",
         "\"mimo\" \"2.6 flash\" \"fixed\" reddit",
-        "site:mimo.xiaomi.com \"tool-call\" \"repetition\""
+        "site:mimo.xiaomi.com \"tool-call\" \"repetition\"",
+        "\"MiMo-V2.6-Flash\" hands-on coding tools agent December review"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Two later studies checked Python functions and tool formats. The September 22 loop report predates Xiaomi’s endpoint update and keeps reduced relevance.",
       "evidence_ids": [
         "mimo-v2.6-flash-community-01",
         "mimo-v2.6-flash-community-02",
         "mimo-v2.6-flash-community-03",
         "mimo-v2.6-flash-community-04",
         "mimo-v2.6-flash-community-05",
-        "mimo-v2.6-flash-community-06"
+        "mimo-v2.6-flash-community-06",
+        "mimo-v2.6-flash-community-07",
+        "mimo-v2.6-flash-community-08"
       ]
     },
     {
       "id": "mimo-v2.6-pro-ultraspeed",
-      "searched_on": "2026-09-30",
+      "searched_on": "2026-12-15",
       "queries": [
         "MiMo Xiaomi models official September2026 MiMoV2 modelcard",
         "site:github.com XiaomiMiMo MiMoV2ProFlash",
@@ -219,25 +249,29 @@
         "\"mimo-v2.6-pro-ultraspeed\" reviewreddit",
         "site:mimo.mi.com \"mimo-v2.6-pro-ultraspeed\" \"1M\"",
         "\"mimo\" \"2.6 flash\" \"fixed\" reddit",
-        "site:mimo.xiaomi.com \"tool-call\" \"repetition\""
+        "site:mimo.xiaomi.com \"tool-call\" \"repetition\"",
+        "\"MiMo-V2.6-Pro-UltraSpeed\" actual review results December single comparison coding hands on 2026"
       ],
       "status": "reviewed",
-      "summary": "Original task reports reviewed; task-specific editorial ratings preserve outcomes, deployment conditions, negative feedback and uncertainty.",
+      "summary": "Confirmed the date of the HN design-fidelity report via the item API. A distinct DataLLM Lab run tested the exact UltraSpeed endpoint on short Python functions.",
       "evidence_ids": [
-        "mimo-v2.6-pro-ultraspeed-community-01"
+        "mimo-v2.6-pro-ultraspeed-community-01",
+        "mimo-v2.6-pro-ultraspeed-community-02"
       ]
     },
     {
       "id": "glm-5.3",
-      "searched_on": "2026-10-08",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"GLM 5.3\" \"I tested\" coding",
         "\"GLM 5.3\" daily driver debugging frontend",
         "\"GLM 5.3\" long roleplay voice drift",
-        "\"GLM 5.3\" coding failed review"
+        "\"GLM 5.3\" coding failed review",
+        "\"GLM-5.3\" Python hidden tests review site:datallmlab.com",
+        "\"GLM-5.3\" coding review November 2026 site:reddit.com/r/ZaiGLM"
       ],
       "status": "reviewed",
-      "summary": "Exact-version task reports reviewed, including bounded outputs, adverse reports and deployment limits; editorial ratings are not universal capability scores.",
+      "summary": "Rechecked a dated nine-function Python test. Recent general user impressions lacked reproducible fixtures or a specified task outcome.",
       "evidence_ids": [
         "glm-5.3-community-01",
         "glm-5.3-community-02",
@@ -246,26 +280,28 @@
     },
     {
       "id": "glm-5.3-flash",
-      "searched_on": "2026-10-08",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"GLM 5.3 Flash\" review Reddit",
         "\"GLM 5.3 Flash\" backend debugging refactoring",
         "\"glm-5.3-flash\" tool-call loop issue",
         "\"GLM 5.3 Flash\" OCR",
         "\"GLM 5.3 Flash\" frontend benchmark",
-        "\"GLM 5.3 Flash\" roleplay"
+        "\"GLM 5.3 Flash\" roleplay",
+        "\"GLM-5.3-Flash\" accessibility frontend site:samihedhli.com OR site:reddit.com"
       ],
       "status": "reviewed",
-      "summary": "Exact-version task reports reviewed, including bounded outputs, adverse reports and deployment limits; editorial ratings are not universal capability scores.",
+      "summary": "Rechecked the dashboard accessibility contrast and an adverse Java tool-loop report. The short Python study adds a separate check of bounded function generation.",
       "evidence_ids": [
         "glm-5.3-flash-community-02",
         "glm-5.3-flash-community-03",
-        "glm-5.3-flash-community-07"
+        "glm-5.3-flash-community-07",
+        "glm-5.3-flash-community-python"
       ]
     },
     {
       "id": "claude-haiku-5-5",
-      "searched_on": "2026-10-08",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Haiku 5.5\" experience coding benchmark",
         "\"Haiku 5.5\" reddit coding",
@@ -273,27 +309,30 @@
         "\"Haiku 5.5\" \"frontend\" \"tested\"",
         "\"Haiku 5.5\" \"classification\" \"I\" site:reddit.com",
         "\"Haiku 5.5\" \"tested\" \"code\" \"Oct 7\"",
-        "\"Haiku 5.5\" \"I\" \"built\" frontend"
+        "\"Haiku 5.5\" \"I\" \"built\" frontend",
+        "Claude Haiku 5.5 tested invoice extraction JSON data community real workflow examples December"
       ],
       "status": "reviewed",
-      "summary": "Release-day original task reports reviewed: bounded extraction positives, challenge-case mistakes, batch truncation and attribution failure. Launch announcements and unsupported global rankings excluded.",
+      "summary": "A text-only invoice test and a batch support-chat study cover two extraction settings. Their data formats and grading differ.",
       "evidence_ids": [
         "claude-haiku-5-5-community-01",
         "claude-haiku-5-5-community-02",
-        "claude-haiku-5-5-community-03"
+        "claude-haiku-5-5-community-03",
+        "claude-haiku-5-5-community-ranthis-invoices"
       ]
     },
     {
       "id": "gemini-4-argon",
-      "searched_on": "2026-10-14",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Gemini 4 Argon\" firsthand tested review coding",
         "\"Gemini 4 Argon\" \"Tiny World\" same prompt",
         "\"Gemini 4 Argon\" production backend planning review",
-        "\"Gemini 4 Argon\" \"DevOps\" manifests backup"
+        "\"Gemini 4 Argon\" \"DevOps\" manifests backup",
+        "Gemini 4 Argon website frontend testing demo example hands on test December"
       ],
       "status": "reviewed",
-      "summary": "Four original task reports reviewed, covering sustained workflows, runtime deployment failures, a public visual prototype and effort-sensitive analysis; recycled launch benchmarks and artifact-free model-judged scores excluded.",
+      "summary": "Google now routes Argon API requests to Carbon. The original Argon reports are retained for historical queries.",
       "evidence_ids": [
         "gemini-4-argon-community-01",
         "gemini-4-argon-community-02",
@@ -303,15 +342,16 @@
     },
     {
       "id": "kimi-k3.1-pro",
-      "searched_on": "2026-10-27",
+      "searched_on": "2026-12-15",
       "queries": [
         "Kimi K3.1 official model pricing benchmark October 2026",
         "\"Kimi K3.1\" tested review frontend coding",
         "\"Kimi K3.1 Pro\" \"I tested\" coding original",
-        "\"Kimi K3.1 Pro\" \"3D\" \"failed\" reviewer"
+        "\"Kimi K3.1 Pro\" \"3D\" \"failed\" reviewer",
+        "\"Kimi K3.1 Pro\" frontend hands-on interactivity test site:codelynx.dev OR site:michaelleung.info"
       ],
       "status": "reviewed",
-      "summary": "Five original task-report origins reviewed: selected repository repairs, fixed extraction/algorithm tasks, mixed 3D frontend work, adverse reference-heavy builds and feedback-driven frontend fixes. Reposted benchmarks and global popularity claims excluded.",
+      "summary": "Rechecked the original repair, extraction, 3D web, heavy-build and interactive feedback reports. The coding harness stopped four passing repairs before submission. Visual tasks had mixed outcomes, including defects corrected after screenshot feedback.",
       "evidence_ids": [
         "kimi-k3-1-pro-community-01",
         "kimi-k3-1-pro-community-02",
@@ -322,49 +362,54 @@
     },
     {
       "id": "gemini-4-carbon",
-      "searched_on": "2026-11-13",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Gemini 4 Carbon\" tested review November 2026",
         "\"Gemini 4 Carbon\" \"I\" \"tested\"",
         "site:simonwillison.net \"Gemini 4 Carbon\"",
-        "site:frontierswe.com \"Gemini 4 Carbon\""
+        "site:frontierswe.com \"Gemini 4 Carbon\"",
+        "Gemini 4 Carbon frontend hands on testing December examples"
       ],
       "status": "reviewed",
-      "summary": "Three original task-report origins reviewed: inspectable visual prototypes, adverse reference-heavy builds and mixed public-API security response behavior. Reposts, launch hype and paywalled detail were not admitted.",
+      "summary": "Rechecked prototype and visual-reference reports and added a chess-page delivery test. Two of three attempts ran into the synchronous output cap.",
       "evidence_ids": [
         "gemini-4-carbon-community-01",
         "gemini-4-carbon-community-02",
-        "gemini-4-carbon-community-03"
+        "gemini-4-carbon-community-03",
+        "gemini-4-carbon-community-chess"
       ]
     },
     {
       "id": "gemini-4-hydrogen",
-      "searched_on": "2026-11-13",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Gemini 4 Hydrogen\" \"I tested\" review",
         "\"Gemini 4 Hydrogen\" \"thinking\" \"Terminal\"",
         "\"Gemini 4 Hydrogen\" \"cflewis\"",
         "\"Gemini 4 Hydrogen\" \"data-ottawa\"",
-        "\"Gemini 4 Hydrogen\" benchmark model card"
+        "\"Gemini 4 Hydrogen\" benchmark model card",
+        "Gemini 4 Hydrogen hands on design frontend site December test"
       ],
       "status": "reviewed",
-      "summary": "Original release-day task reports reviewed: one public image-to-HTML artifact and supervised code-worker use. Reposted launch claims, unspecified latency workloads and joint-model complaints without an isolatable task were not scored.",
+      "summary": "Reviewed an image-to-HTML demo, supervised coding work and a December website trial with specific mobile and motion defects.",
       "evidence_ids": [
         "gemini-4-hydrogen-community-01",
-        "gemini-4-hydrogen-community-02"
+        "gemini-4-hydrogen-community-02",
+        "gemini-4-hydrogen-community-olivares-sites"
       ]
     },
     {
       "id": "claude-fable-5-2",
-      "searched_on": "2026-11-13",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Fable 5.2\" \"tested\" review -site:anthropic.com",
         "\"Fable 5.2\" \"I\" \"test\" coding review",
         "\"Fable 5.2\" site:reddit.com/r/ClaudeAI",
-        "\"Fable 5.2\" \"MineBench\""
+        "\"Fable 5.2\" \"MineBench\"",
+        "Claude Fable 5.2 tests implementation frontend December coding hands on"
       ],
       "status": "reviewed",
-      "summary": "Three original task-report origins reviewed: detailed browser tests, blind visual builds and adverse architecture adherence. Bug Hunt is counted once as independent evaluation, not again as community feedback. Speculative prerelease Reddit claims and copied launch summaries excluded.",
+      "summary": "Rechecked a browser desktop after revisions, blind visual builds, and a prompt-driven architecture that needed repeated correction.",
       "evidence_ids": [
         "claude-fable-5-2-community-01",
         "claude-fable-5-2-community-02",
@@ -373,32 +418,35 @@
     },
     {
       "id": "gemini-4-neon",
-      "searched_on": "2026-11-20",
+      "searched_on": "2026-12-15",
       "queries": [
         "\"Gemini 4 Neon\" tested review",
         "\"Gemini 4 Neon\" \"I tried\" coding",
-        "\"Gemini 4 Neon\" site:news.ycombinator.com OR site:reddit.com"
+        "\"Gemini 4 Neon\" site:news.ycombinator.com OR site:reddit.com",
+        "Gemini 4 Neon did this build coding tests firsthand blog December"
       ],
       "status": "reviewed",
-      "summary": "Four firsthand origins reviewed for chess-page delivery, parser tests and long-input retrieval, fixed-budget coding failures, and seeded manuscript proofreading. Informal popularity claims and third-party recaps were excluded.",
+      "summary": "Rechecked chess pages, budget-constrained code problems and seeded proofreading. Added a December scheduling repair with hidden checks. Two older Copes reports now redirect to revised testing.",
       "evidence_ids": [
         "gemini-4-neon-community-01",
         "gemini-4-neon-community-02",
         "gemini-4-neon-community-03",
         "gemini-4-neon-community-04",
-        "gemini-4-neon-community-05"
+        "gemini-4-neon-community-05",
+        "gemini-4-neon-community-copes-scheduler"
       ]
     },
     {
       "id": "gpt-6.2-sol",
-      "searched_on": "2026-11-20",
+      "searched_on": "2026-12-15",
       "queries": [
         "GPT-6.2 Sol hands-on tested coding code tests independent",
         "GPT-6.2 Sol support tool grounding hands-on repeated trials",
-        "GPT-6.2 Sol vs Claude Opus 5.5 hands-on shader"
+        "GPT-6.2 Sol vs Claude Opus 5.5 hands-on shader",
+        "\"GPT-6.2 Sol\" review coding tested patches 15"
       ],
       "status": "reviewed",
-      "summary": "Four firsthand reports cover small Python rule changes, tool-grounded support replies, a browser shader and two-view Blender reconstruction. Private-repository A/B summaries were excluded because grading was model-assisted and underlying materials were unavailable.",
+      "summary": "Rechecked Python requirement changes, tool-grounded support answers, browser shader behavior and the two-view Blender task.",
       "evidence_ids": [
         "gpt-6.2-sol-community-01",
         "gpt-6.2-sol-community-02",
@@ -408,14 +456,15 @@
     },
     {
       "id": "gpt-6.2-astra",
-      "searched_on": "2026-11-20",
+      "searched_on": "2026-12-15",
       "queries": [
         "GPT-6.2 Astra hands-on website dashboard November 2026",
         "GPT-6.2 Astra hands-on Blender reconstruction testing",
-        "GPT-6.2 Astra long agent firsthand Offloop review"
+        "GPT-6.2 Astra long agent firsthand Offloop review",
+        "\"GPT-6.2 Astra\" hands on results website tests independent blender"
       ],
       "status": "reviewed",
-      "summary": "Three firsthand sources cover an interactive website, a two-view Blender reconstruction, and reported drift on longer tasks. A formal analytics benchmark and general popularity reports are outside this community review.",
+      "summary": "Rechecked the household dashboard, Blender reconstruction artifacts and the critical long-run account from Offloop.",
       "evidence_ids": [
         "gpt-6.2-astra-community-01",
         "gpt-6.2-astra-community-02",

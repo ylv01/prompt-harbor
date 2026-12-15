@@ -1,0 +1,8 @@
+{
+  "prompt": "我在用 Gemini 4 Neon，也能用 GPT-6.3 Astra 和 Claude Opus 5.5。想用 React 做一个图书详情页，手机上能打星、写书评，提交后立刻更新平均分。该用哪个？",
+  "classification_method": "host_semantic",
+  "tasks": ["software.frontend"],
+  "available_models": ["gemini-4-neon", "gpt-6.3-astra", "claude-opus-5-5"],
+  "current_model": "gemini-4-neon",
+  "context_tokens": 30000
+}

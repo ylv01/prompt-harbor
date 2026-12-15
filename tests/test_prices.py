@@ -35,7 +35,7 @@ def top_rows(markdown):
 
 class PriceTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
         self.sources = {s['id']: s for s in self.data['sources']['sources']}
         self.model = copy.deepcopy(next(m for m in self.data['models']['models'] if m['id'] == 'gpt-6.1-sol'))
         self.model['price_reference'] = {

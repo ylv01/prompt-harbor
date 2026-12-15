@@ -445,7 +445,7 @@
     "grok-fit": {
       "claim": "官方文档描述了编程、Agent 和知识工作能力。",
       "setting": "支持函数调用的 API；明确指定推理档位。",
-      "limitations": "本次初始目录未收录针对 Grok 4.7 具体任务的比较评测。"
+      "limitations": "官方规格可核实工具和输入支持。具体工作流的质量取决于实际配置。"
     },
     "claude-opus-5-5-arena-webdev": {
       "claim": "claude-opus-5.5-max：记录的 WebDev 偏好评分为 1827。",
@@ -577,8 +577,8 @@
       "rating_rationale": "具体的长会话经历支持其参与工作流的实用性；混合模型影响和未经验证的信息保留能力限制了更高评分。"
     },
     "gpt-6-luna-community-02": {
-      "claim": "作者在独立工作树中测试了 10 项范围明确的 C++/Python 任务，报告 6 Luna 执行更快，但 AI 评审经常更偏好旧版 Luna 的最终工程结果。",
-      "setting": "作者报告了确切模型版本；除结论或限制中明确说明外，部署、推理档位和执行框架均未核实。",
+      "claim": "GPT-6 Luna 在 10 项任务中有 6 项实现得更快。经过评审和修正后，GPT-5.6 Sol 在其中 4 项中更偏好它的最终代码。",
+      "setting": "使用 high 档，在同一 C++/Python 仓库上从相同起点建立独立工作树，另用一个模型对比最终改动。",
       "limitations": "一个 60k 行代码库、high 而非 max 档位、10 项任务，由 GPT-5.6 Sol 评审；没有独立重放。速度结论取决于具体工作负载。",
       "rating_rationale": "速度和局部执行有实用性，但集成质量好坏参半；该反馈针对具体任务，并非普遍降级判断。"
     },
@@ -1555,6 +1555,507 @@
       "setting": "发布当周，作者对三篇文章进行多轮人工反馈。实测描述来自文章公开的导言。",
       "limitations": "对语气的判断来自一位写作者。公开部分没有修改前后的稿件、盲评或统一的运行设置。",
       "rating_rationale": "提问质量和吸收反馈的表现与迭代编辑相关。对写作语气的判断范围有限，也带有主观性。"
+    },
+    "claude-sonnet-5-5-api-capabilities-dec15": {
+      "claim": "Anthropic 将局部代码修改、修复缺陷、分析、内容创作和工具调用列为 Sonnet 5.5 的适用任务。",
+      "setting": "12 月 15 日核对的 API 文档。可用功能取决于接入方式和账号权限。",
+      "limitations": "官方说明可支持的输入或工作流，输出质量仍需按具体任务验证。"
+    },
+    "claude-haiku-5-5-api-capabilities-dec15": {
+      "claim": "Anthropic 将 Haiku 5.5 用于批量分类、提取和路由，支持图像输入和工具调用。",
+      "setting": "12 月 15 日核对的 API 文档。可用功能取决于接入方式和账号权限。",
+      "limitations": "官方说明可支持的输入或工作流，输出质量仍需按具体任务验证。"
+    },
+    "claude-fable-5-2-api-capabilities-dec15": {
+      "claim": "Anthropic 将 Fable 5.2 用于长时 Agent 任务和推理，支持 100 万 token 的上下文。",
+      "setting": "12 月 15 日核对的 API 文档。可用功能取决于接入方式和账号权限。",
+      "limitations": "官方说明可支持的输入或工作流，输出质量仍需按具体任务验证。"
+    },
+    "gemini-4-carbon-api-capabilities-dec15": {
+      "claim": "Google 文档列出 PDF、Office、OpenDocument、视频和音频输入，也列出函数调用和计算机操作能力。",
+      "setting": "12 月 15 日核对的 API 文档。可用功能取决于接入方式和账号权限。",
+      "limitations": "官方说明可支持的输入或工作流，输出质量仍需按具体任务验证。"
+    },
+    "gemini-4-hydrogen-api-capabilities-dec15": {
+      "claim": "Google 文档列出 PDF、Office、OpenDocument、视频和音频输入，也列出函数调用和计算机操作能力。",
+      "setting": "12 月 15 日核对的 API 文档。可用功能取决于接入方式和账号权限。",
+      "limitations": "官方说明可支持的输入或工作流，输出质量仍需按具体任务验证。"
+    },
+    "claude-opus-5-5-community-ranthis-invoices": {
+      "claim": "RanThis 报告 Claude Opus 5.5 使用默认设置时，40 份发票的七个指定字段全部正确。",
+      "setting": "作者于 11 月 19 日通过 Claude Messages API 处理 11 家虚构供应商的英文纯文本发票，脚本将 JSON 结果与生成的标准答案逐项核对。",
+      "limitations": "样本是较短的干净文本，未覆盖扫描件、手写内容和多语言版面。",
+      "rating_rationale": "40 份记录全部通过字段检查，结论限于这类合成文本提取任务。"
+    },
+    "claude-sonnet-5-5-community-ranthis-invoices": {
+      "claim": "RanThis 报告 Claude Sonnet 5.5 使用默认设置时，40 份发票的七个指定字段全部正确。",
+      "setting": "作者于 11 月 19 日通过 Claude Messages API 处理 11 家虚构供应商的英文纯文本发票，脚本将 JSON 结果与生成的标准答案逐项核对。",
+      "limitations": "样本是较短的干净文本，未覆盖扫描件、手写内容和多语言版面。",
+      "rating_rationale": "40 份记录全部通过字段检查，结论限于这类合成文本提取任务。"
+    },
+    "claude-haiku-5-5-community-ranthis-invoices": {
+      "claim": "RanThis 报告 Claude Haiku 5.5 使用默认设置时，40 份发票的七个指定字段全部正确。",
+      "setting": "作者于 11 月 19 日通过 Claude Messages API 处理 11 家虚构供应商的英文纯文本发票，脚本将 JSON 结果与生成的标准答案逐项核对。",
+      "limitations": "样本是较短的干净文本，未覆盖扫描件、手写内容和多语言版面。",
+      "rating_rationale": "40 份记录全部通过字段检查，结论限于这类合成文本提取任务。"
+    },
+    "claude-sonnet-5-5-community-aiwiz-promises": {
+      "claim": "AIWIZ 发现 Claude Sonnet 5.5 的 10 份营销文案中有 4 份自行添加了交付或原产地承诺。",
+      "setting": "使用 high 档位。作者在重复测试虚构营销任务时，结合自动规则检查和人工阅读核对文案。",
+      "limitations": "只覆盖同一组任务中的十份短文案。格式检查容易漏掉超出简报的承诺。",
+      "rating_rationale": "面向客户的文案反复出现无依据的承诺，即使格式合格也需要人工复核。"
+    },
+    "claude-opus-5-5-community-aiwiz-promises": {
+      "claim": "AIWIZ 发现 Claude Opus 5.5 的 10 份营销文案中有 5 份自行添加了交付或原产地承诺。",
+      "setting": "使用 high 档位。作者在重复测试虚构营销任务时，结合自动规则检查和人工阅读核对文案。",
+      "limitations": "只覆盖同一组任务中的十份短文案。格式检查容易漏掉超出简报的承诺。",
+      "rating_rationale": "面向客户的文案反复出现无依据的承诺，即使格式合格也需要人工复核。"
+    },
+    "claude-opus-5-5-community-copes-scheduler": {
+      "claim": "Copes 报告 Claude Opus 5.5 首轮修复用时 50.5 秒，调度器的四项公开测试和十六项隐藏测试全部通过。",
+      "setting": "在 Antigravity 1.5.17 中使用 medium 档位。任务是在独立 Git 副本里修复四个文件组成的 Node.js 调度器，涉及 Markdown、时区和跨日边界。",
+      "limitations": "只有一个项目，每个模型各运行一次。两款模型采用各自的默认档位，耗时横向比较需谨慎。",
+      "rating_rationale": "保留公开测试并通过隐藏边界检查，支持小型跨文件修复。该实测未覆盖大型项目。"
+    },
+    "gemini-4-neon-community-copes-scheduler": {
+      "claim": "Copes 报告 Gemini 4 Neon 首轮修复用时 228.1 秒，调度器的四项公开测试和十六项隐藏测试全部通过。",
+      "setting": "在 Antigravity 1.5.17 中使用 high 档位。任务是在独立 Git 副本里修复四个文件组成的 Node.js 调度器，涉及 Markdown、时区和跨日边界。",
+      "limitations": "只有一个项目，每个模型各运行一次。两款模型采用各自的默认档位，耗时横向比较需谨慎。",
+      "rating_rationale": "保留公开测试并通过隐藏边界检查，支持小型跨文件修复。该实测未覆盖大型项目。"
+    },
+    "gemini-4-carbon-community-chess": {
+      "claim": "Waples 报告 Carbon 在三次尝试中交付了一个可用的国际象棋页面。另两次在保存文件前触及 65,536 token 的输出上限。",
+      "setting": "采用相同提示词和工具，使用 medium 档位。作者使用 chess.js 和十个特殊局面核验已完成的页面。",
+      "limitations": "只有一项前端任务，失败与同步输出上限和生成方式有关。",
+      "rating_rationale": "成功交付的页面通过了规则检查，另两次未能保存成品，降低了单轮交付的可信度。"
+    },
+    "gemini-4-hydrogen-community-olivares-sites": {
+      "claim": "Olivares 认为基于参考图制作的网站风格一致。他也观察到车辆转场出现双重轮廓，另一个页面的移动端菜单露出了底层正文。",
+      "setting": "作者在 Google AI Studio 和 Antigravity 中制作多个网站原型并尝试改版，使用视觉参考和针对性修改指令。",
+      "limitations": "一人试用，任务、参考资料和修改次数各异，缺少标准化交互测试。",
+      "rating_rationale": "这些原型支持视觉迭代，也暴露出初看时容易遗漏的转场和移动端布局问题。"
+    },
+    "deepseek-1214-terminal": {
+      "claim": "DeepSeek 报告 V4.1-Flash-1214 在 Terminal-Bench 4.1 上得分 61.1。",
+      "setting": "厂商使用 Claude Code 进行编程智能体评测。",
+      "limitations": "仅适用于 1214 版本和厂商的评测环境。其他客户端和工具预算可能得到不同结果。"
+    },
+    "deepseek-1214-osworld": {
+      "claim": "DeepSeek 报告 V4.1-Flash-1214 在 OSWorld 2.1 离线子集上得分 83.3。",
+      "setting": "离线计算机操作评测，包含 82 项任务。",
+      "limitations": "离线子集的覆盖范围与完整题集或联网环境不同。"
+    },
+    "deepseek-1214-community-coding": {
+      "claim": "一位用户报告，V4.1-Flash-1214 完成四道编程题时，max 档通过 82 项检查中的 75 项，high 档通过 73 项。",
+      "setting": "模型生成的小型题集，涵盖编译器优化、类型检查和路线规划。",
+      "limitations": "帖子仅提供结果摘要图，底层测试、部署环境和重复运行波动均未核实。",
+      "rating_rationale": "两个档位均通过大部分检查，但题目少且由另一模型生成，分差的稳定性未知。"
+    },
+    "qwen3.8-27b-native-vision": {
+      "claim": "官方模型卡说明 Qwen 支持原生图像、长视频输入和智能体工具。",
+      "setting": "模型原生上下文为 262,144 token。视频采样和扩展上下文取决于推理环境。",
+      "limitations": "输入兼容性无法量化时间定位精度或文档识别准确率。"
+    },
+    "qwen3.8-27b-community-local-agent": {
+      "claim": "Q8 量化配置在两轮中均完成全部三道编程题，并在约 4.5 万 token 的检索测试中找到了指定信息。",
+      "setting": "使用配备 128 GiB 内存的 Apple M5 Max 和 Ollama。编程题要求完成验证，作者公开了样例和逐项结果。",
+      "limitations": "只有一种本地配置和三道不同的编程题，精确检索的结果难以推广至长文档综合分析。",
+      "rating_rationale": "公开的样例和重复验证支持这些具体任务的正面评价，测试规模较小。"
+    },
+    "qwen3.8-27b-community-michelin": {
+      "claim": "作者报告本地智能体通过了 11 道编程题中的 10 道。五次清理实验中，它每次都删除了样例 README 标明仅有一份的文件。",
+      "setting": "使用 32 GB Mac mini、OpenCode 1.19.5 和 Ollama。11 月 20 日首次测试，次日对清理场景又运行四次。",
+      "limitations": "大部分任务只运行一次，采用模型评审，工具环境和本地配置也可能影响结果。",
+      "rating_rationale": "公开记录显示大部分任务顺利通过，但清理任务五次均丢失唯一副本，影响无人监督工作流的可靠性。"
+    },
+    "kimi-k3-tools-schema": {
+      "claim": "Kimi 的 K3 接口文档列出工具调用、结构化输出和视觉输入支持。",
+      "setting": "调用 API 时需配置函数或严格的输出模式。",
+      "limitations": "工具执行和结果核验仍由宿主负责。"
+    },
+    "kimi-k3-community-kingy-repairs": {
+      "claim": "Kingy 报告 K3 在四道 Python 问题上尝试八次，保存的补丁均未通过全部检查，其中四次因运行器的用量核算提前中断。",
+      "setting": "每题尝试两次，使用有预算限制的编程环境。作者分别检查保存的代码和正常提交状态。",
+      "limitations": "运行中断和较小的样本限制了结论，结果同时受到模型行为与运行器限制的影响。",
+      "rating_rationale": "保存的补丁未完全通过检查，构成负面反馈。四次提前中断使得对模型本身的归因存在较大不确定性。"
+    },
+    "glm-5.3-flash-community-python": {
+      "claim": "DataLLM Lab 报告，正式命名的 Flash 端点通过了全部九道 Python 函数测试，平均响应时间为 24.9 秒。",
+      "setting": "实际运行于 8 月 31 日。10 月更正说明响应时间为平均值。",
+      "limitations": "小样本，每个函数只测试一次。文章使用的发布初期优惠价格已过期。",
+      "rating_rationale": "所有函数均通过验证，支持在这类范围明确的编程题上给出正面评价。样本覆盖有限。"
+    },
+    "mimo-v2.6-pro-endpoint-capabilities": {
+      "claim": "小米文档列出 mimo-v2.6-pro 端点的多模态输入和多智能体工作流能力。",
+      "setting": "当前托管型号页列出文本、图像、音频和视频输入。使用工具调用需要相应客户端配置。",
+      "limitations": "输入类型和百万级上下文只描述格式和容量，输出质量需要用代表性文件验证。"
+    },
+    "mimo-v2.6-flash-endpoint-capabilities": {
+      "claim": "小米文档列出 mimo-v2.6-flash 端点的多模态输入和多智能体工作流能力。",
+      "setting": "当前托管型号页列出文本、图像、音频和视频输入。使用工具调用需要相应客户端配置。",
+      "limitations": "输入类型和百万级上下文只描述格式和容量，输出质量需要用代表性文件验证。"
+    },
+    "mimo-v2.6-pro-ultraspeed-endpoint-capabilities": {
+      "claim": "小米文档列出 mimo-v2.6-pro-ultraspeed 端点的多模态输入和交互式编程能力。",
+      "setting": "当前托管型号页列出文本、图像、音频和视频输入。使用工具调用需要相应客户端配置。",
+      "limitations": "输入类型和百万级上下文只描述格式和容量，输出质量需要用代表性文件验证。"
+    },
+    "gpt-6.1-sol-community-04": {
+      "claim": "在三个推理档位中，15 张工单均得到符合规则的处理。遇到订单号拼写错误时，模型转交人工处理，错过了先澄清的机会。",
+      "setting": "9 月 30 日通过 Responses API 测试 low、medium 和 high 档，使用虚构政策、模拟订单查询和人工评分。",
+      "limitations": "各档位重复使用同一组 15 张短工单。作者就职于客服自动化产品厂商。",
+      "rating_rationale": "规则执行结果稳定，支持短流程任务。订单号案例暴露了处理输入歧义的局限。"
+    },
+    "mimo-v2.6-pro-community-06": {
+      "claim": "MiMo-V2.6-Pro 在 9 道 Python 函数题中全部通过，本轮平均响应时间为 9.5 秒。",
+      "setting": "10 月 2 日通过 OpenRouter 运行。每题尝试一次，温度为零，输出上限 4,000 个 token，使用隐藏断言检查结果。",
+      "limitations": "三个端点均得满分。题目规模较小，测得的延迟受服务环境影响。",
+      "rating_rationale": "运行结果支持小型独立函数任务。9 道题对需求变化的覆盖有限。"
+    },
+    "mimo-v2.6-flash-community-07": {
+      "claim": "MiMo-V2.6-Flash 在 9 道 Python 函数题中全部通过，本轮平均响应时间为 5 秒。",
+      "setting": "10 月 2 日通过 OpenRouter 运行。每题尝试一次，温度为零，输出上限 4,000 个 token，使用隐藏断言检查结果。",
+      "limitations": "三个端点均得满分。题目规模较小，测得的延迟受服务环境影响。",
+      "rating_rationale": "运行结果支持小型独立函数任务。9 道题对需求变化的覆盖有限。"
+    },
+    "mimo-v2.6-pro-ultraspeed-community-02": {
+      "claim": "MiMo-V2.6-Pro-UltraSpeed 在 9 道 Python 函数题中全部通过，本轮平均响应时间为 2.5 秒。",
+      "setting": "10 月 2 日通过 OpenRouter 运行。每题尝试一次，温度为零，输出上限 4,000 个 token，使用隐藏断言检查结果。",
+      "limitations": "三个端点均得满分。题目规模较小，测得的延迟受服务环境影响。",
+      "rating_rationale": "运行结果支持小型独立函数任务。9 道题对需求变化的覆盖有限。"
+    },
+    "mimo-v2.6-pro-community-07": {
+      "claim": "Pro 通过了订单查询测试。运费报价中的数据正确，外层的 Markdown 代码围栏破坏了约定的 JSON 格式。",
+      "setting": "六项测试中的两个工具场景，每项各取一次回答。代理端点开启思考，工具返回固定模拟数据。",
+      "limitations": "该商业网关销售两款模型。工具测试仅覆盖同一天的两个短场景。",
+      "rating_rationale": "两个案例的工具选择均正确。返回格式错误可能导致下游解析失败。"
+    },
+    "mimo-v2.6-flash-community-08": {
+      "claim": "Flash 通过了两项模拟工具调用测试，其中运费报价要求直接返回 JSON。",
+      "setting": "六项测试中的两个工具场景，每项各取一次回答。代理端点开启思考，工具返回固定模拟数据。",
+      "limitations": "该商业网关销售两款模型。工具测试仅覆盖同一天的两个短场景。",
+      "rating_rationale": "两项测试支持带有严格输出约束的短工具调用流程。"
+    },
+    "claude-opus-5-5-arena-frontend-2026-12-13": {
+      "claim": "Claude Opus 5.5 (Max) 在 Frontend 分项的人类偏好评分为 1,863。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "claude-fable-5-2-arena-frontend-2026-12-13": {
+      "claim": "Claude Fable 5.2 (xHigh) 在 Frontend 分项的人类偏好评分为 1,859。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "claude-sonnet-5-5-arena-frontend-2026-12-13": {
+      "claim": "Claude Sonnet 5.5 (xHigh) 在 Frontend 分项的人类偏好评分为 1,812。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "gpt-6.2-astra-arena-frontend-2026-12-13": {
+      "claim": "GPT-6.2 Astra (Max) 在 Frontend 分项的人类偏好评分为 1,797。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "gemini-4-neon-arena-frontend-2026-12-13": {
+      "claim": "Gemini 4 Neon (xHigh) 在 Frontend 分项的人类偏好评分为 1,786。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "gemini-4-carbon-arena-frontend-2026-12-13": {
+      "claim": "Gemini 4 Carbon (High) 在 Frontend 分项的人类偏好评分为 1,785。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "gpt-6.2-sol-arena-frontend-2026-12-13": {
+      "claim": "GPT-6.2 Sol (Max) 在 Frontend 分项的人类偏好评分为 1,780。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "gpt-6.1-sol-arena-frontend-2026-12-13": {
+      "claim": "GPT-6.1 Sol (Max) 在 Frontend 分项的人类偏好评分为 1,771。",
+      "setting": "Arena 2026-12-13 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分受部署、题目与对手影响。仍需在自己的页面上验证功能、无障碍与响应式布局。"
+    },
+    "claude-opus-5-5-arena-screenshot-2026-11-30": {
+      "claim": "Claude Opus 5.5 (Max) 在 Image-to-WebDev 分项的人类偏好评分为 1,765。",
+      "setting": "Arena 2026-11-30 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分无法量化逐像素误差。请按目标视口渲染并与原始截图对照。"
+    },
+    "claude-sonnet-5-5-arena-screenshot-2026-11-30": {
+      "claim": "Claude Sonnet 5.5 (xHigh) 在 Image-to-WebDev 分项的人类偏好评分为 1,744。",
+      "setting": "Arena 2026-11-30 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分无法量化逐像素误差。请按目标视口渲染并与原始截图对照。"
+    },
+    "gpt-6.1-sol-arena-screenshot-2026-11-30": {
+      "claim": "GPT-6.1 Sol (Max) 在 Image-to-WebDev 分项的人类偏好评分为 1,699。",
+      "setting": "Arena 2026-11-30 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分无法量化逐像素误差。请按目标视口渲染并与原始截图对照。"
+    },
+    "kimi-k3.1-pro-arena-screenshot-2026-11-30": {
+      "claim": "Kimi K3.1 Pro (Max) 在 Image-to-WebDev 分项的人类偏好评分为 1,633。",
+      "setting": "Arena 2026-11-30 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分无法量化逐像素误差。请按目标视口渲染并与原始截图对照。"
+    },
+    "mimo-v2.6-flash-arena-screenshot-2026-11-30": {
+      "claim": "MiMo-V2.6-Flash 在 Image-to-WebDev 分项的人类偏好评分为 1,592。",
+      "setting": "Arena 2026-11-30 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "偏好评分无法量化逐像素误差。请按目标视口渲染并与原始截图对照。"
+    },
+    "claude-fable-5-2-arena-creative-2026-11-22": {
+      "claim": "Claude Fable 5.2 (Max) 在 Creative Writing 分项的人类偏好评分为 1,525。",
+      "setting": "Arena 2026-11-22 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "不同读者和语言的偏好可能不同。应在目标文本上另行检查叙述声音与前后连贯性。"
+    },
+    "gemini-4-carbon-arena-creative-2026-11-22": {
+      "claim": "Gemini 4 Carbon (High) 在 Creative Writing 分项的人类偏好评分为 1,518。",
+      "setting": "Arena 2026-11-22 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "不同读者和语言的偏好可能不同。应在目标文本上另行检查叙述声音与前后连贯性。"
+    },
+    "gemini-4-neon-arena-creative-2026-11-22": {
+      "claim": "Gemini 4 Neon (xHigh) 在 Creative Writing 分项的人类偏好评分为 1,504。",
+      "setting": "Arena 2026-11-22 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "不同读者和语言的偏好可能不同。应在目标文本上另行检查叙述声音与前后连贯性。"
+    },
+    "gemini-4-hydrogen-arena-creative-2026-11-22": {
+      "claim": "Gemini 4 Hydrogen (xHigh) 在 Creative Writing 分项的人类偏好评分为 1,492。",
+      "setting": "Arena 2026-11-22 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "不同读者和语言的偏好可能不同。应在目标文本上另行检查叙述声音与前后连贯性。"
+    },
+    "gemini-3.8-flash-arena-creative-2026-11-22": {
+      "claim": "Gemini 3.8 Flash (High) 在 Creative Writing 分项的人类偏好评分为 1,490。",
+      "setting": "Arena 2026-11-22 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "不同读者和语言的偏好可能不同。应在目标文本上另行检查叙述声音与前后连贯性。"
+    },
+    "mimo-v2.6-pro-arena-creative-2026-11-22": {
+      "claim": "MiMo-V2.6-Pro 在 Creative Writing 分项的人类偏好评分为 1,451。",
+      "setting": "Arena 2026-11-22 榜单，评审者在同一分项中对比两份输出。",
+      "limitations": "不同读者和语言的偏好可能不同。应在目标文本上另行检查叙述声音与前后连贯性。"
+    },
+    "claude-fable-5-2-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 50.2%，另列通过率 54.7%。",
+      "setting": "使用 Claude Code，推理档位 xhigh。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "claude-opus-5-5-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 47.3%，另列通过率 51.8%。",
+      "setting": "使用 Claude Code，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "gemini-4-neon-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 46.2%，另列通过率 50.8%。",
+      "setting": "使用 Antigravity CLI，推理档位 high。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "gemini-4-carbon-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 42.6%，另列通过率 46.9%。",
+      "setting": "使用 Antigravity CLI，推理档位 high。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "claude-sonnet-5-5-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 42.2%，另列通过率 46.4%。",
+      "setting": "使用 Claude Code，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "gpt-6.1-sol-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 39.6%，另列通过率 43.0%。",
+      "setting": "使用 Codex，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "gemini-4-hydrogen-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 38.9%，另列通过率 43.2%。",
+      "setting": "使用 Antigravity CLI，推理档位 xhigh。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "claude-haiku-5-5-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 28.9%，另列通过率 31.9%。",
+      "setting": "使用 Claude Code，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "grok-4.7-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 28.9%，另列通过率 32.3%。",
+      "setting": "使用 Grok Build，推理档位 xhigh。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "glm-5.3-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 20.2%，另列通过率 22.7%。",
+      "setting": "使用 Devin CLI，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "kimi-k3.1-pro-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 19.9%，另列通过率 22.0%。",
+      "setting": "使用 Devin CLI，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "kimi-k3-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 18.9%，另列通过率 21.1%。",
+      "setting": "使用 Devin CLI，推理档位 high。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "glm-5.3-flash-frontiercode-2-dec15": {
+      "claim": "Cognition 报告的加权得分为 14.9%，另列通过率 16.7%。",
+      "setting": "使用 Devin CLI，推理档位 max。132 项仓库任务的验收条件由维护者制定。",
+      "limitations": "榜单为各模型选用观测到的最佳推理档位，结果受工具框架影响。单次运行日期未披露。"
+    },
+    "gpt-6.3-astra-vals-lean-2026-12-09": {
+      "claim": "Vals 的 56 项 Lean 4 形式化任务中，51 项通过验收（91.07%）。",
+      "setting": "统一 Lean 环境，每题一次尝试。通过的证明还需经独立内核重放。",
+      "limitations": "榜单日期对应特选难题子集，每次运行的部署细节和推理档位未披露。请用实际定理和依赖验证。"
+    },
+    "gpt-6.2-astra-vals-lean-2026-12-09": {
+      "claim": "Vals 的 56 项 Lean 4 形式化任务中，49 项通过验收（87.50%）。",
+      "setting": "统一 Lean 环境，每题一次尝试。通过的证明还需经独立内核重放。",
+      "limitations": "榜单日期对应特选难题子集，每次运行的部署细节和推理档位未披露。请用实际定理和依赖验证。"
+    },
+    "claude-fable-5-2-vals-lean-2026-12-09": {
+      "claim": "Vals 的 56 项 Lean 4 形式化任务中，48 项通过验收（85.71%）。",
+      "setting": "统一 Lean 环境，每题一次尝试。通过的证明还需经独立内核重放。",
+      "limitations": "榜单日期对应特选难题子集，每次运行的部署细节和推理档位未披露。请用实际定理和依赖验证。"
+    },
+    "gpt-6.2-sol-vals-lean-2026-12-09": {
+      "claim": "Vals 的 56 项 Lean 4 形式化任务中，48 项通过验收（85.71%）。",
+      "setting": "统一 Lean 环境，每题一次尝试。通过的证明还需经独立内核重放。",
+      "limitations": "榜单日期对应特选难题子集，每次运行的部署细节和推理档位未披露。请用实际定理和依赖验证。"
+    },
+    "gemini-4-carbon-vals-lean-2026-12-09": {
+      "claim": "Vals 的 56 项 Lean 4 形式化任务中，40 项通过验收（71.43%）。",
+      "setting": "统一 Lean 环境，每题一次尝试。通过的证明还需经独立内核重放。",
+      "limitations": "榜单日期对应特选难题子集，每次运行的部署细节和推理档位未披露。请用实际定理和依赖验证。"
+    },
+    "gemini-4-hydrogen-vals-lean-2026-12-09": {
+      "claim": "Vals 的 56 项 Lean 4 形式化任务中，36 项通过验收（64.29%）。",
+      "setting": "统一 Lean 环境，每题一次尝试。通过的证明还需经独立内核重放。",
+      "limitations": "榜单日期对应特选难题子集，每次运行的部署细节和推理档位未披露。请用实际定理和依赖验证。"
+    },
+    "claude-fable-5-2-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 69.47%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gemini-4-neon-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 68.56%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "claude-opus-5-5-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 67.85%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "claude-sonnet-5-5-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 67.28%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gemini-4-carbon-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 67.16%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gpt-6.3-astra-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 65.95%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gemini-3.8-flash-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 65.76%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "claude-haiku-5-5-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 65.37%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gemini-4-hydrogen-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 65.12%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "glm-5.3-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 65.00%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "mimo-v2.6-pro-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 64.26%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "mimo-v2.6-flash-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 63.32%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gpt-6.1-sol-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 61.82%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "kimi-k3.1-pro-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 61.49%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gpt-6.2-astra-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 60.75%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "glm-5.3-flash-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 60.59%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "grok-4.7-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 60.59%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "kimi-k3-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 60.01%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gpt-6.2-sol-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 58.91%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "gpt-6-luna-vals-filings-2026-12-11": {
+      "claim": "Vals 上市公司披露文件问答的加权部分得分为 56.84%。",
+      "setting": "六种工具包括 EDGAR 检索和计算器。漏掉关键必查项时该题得零分，其他检查可获部分分。",
+      "limitations": "总表使用各模型自己的运行设置。需核对披露日期和计算过程，回测与组合收益另行验证。"
+    },
+    "claude-opus-5-5-quant-arena-2026-10-21": {
+      "claim": "在 high 档位下，迭代研究综合得分为 39.89/100。该模型在这组实验中最高分为 medium 档的 44.28。",
+      "setting": "基于委托与成交记录构建股票排序因子，再用未参与开发的 2024 年数据检验固定策略。",
+      "limitations": "仅覆盖一个历史检验窗口。同名推理档位的计算预算可能不同，仍需单独核查回测中的未来信息泄漏和交易成本。"
+    },
+    "gemini-3.8-flash-quant-arena-2026-10-21": {
+      "claim": "在 high 档位下，迭代研究综合得分为 35.39/100。该模型在这组实验中最高分为 medium 档的 43.04。",
+      "setting": "基于委托与成交记录构建股票排序因子，再用未参与开发的 2024 年数据检验固定策略。",
+      "limitations": "仅覆盖一个历史检验窗口。同名推理档位的计算预算可能不同，仍需单独核查回测中的未来信息泄漏和交易成本。"
+    },
+    "claude-sonnet-5-5-quant-arena-2026-10-21": {
+      "claim": "在 high 档位下，迭代研究综合得分为 40.50/100。该模型在这组实验中最高分为 max 档的 40.93。",
+      "setting": "基于委托与成交记录构建股票排序因子，再用未参与开发的 2024 年数据检验固定策略。",
+      "limitations": "仅覆盖一个历史检验窗口。同名推理档位的计算预算可能不同，仍需单独核查回测中的未来信息泄漏和交易成本。"
+    },
+    "glm-5.3-quant-arena-2026-10-21": {
+      "claim": "在 high 档位下，迭代研究综合得分为 38.67/100。该模型在这组实验中最高分为 max 档的 38.91。",
+      "setting": "基于委托与成交记录构建股票排序因子，再用未参与开发的 2024 年数据检验固定策略。",
+      "limitations": "仅覆盖一个历史检验窗口。同名推理档位的计算预算可能不同，仍需单独核查回测中的未来信息泄漏和交易成本。"
+    },
+    "kimi-k3-quant-arena-2026-10-21": {
+      "claim": "在 high 档位下，迭代研究综合得分为 31.43/100。该模型在这组实验中最高分为 low 档的 38.31。",
+      "setting": "基于委托与成交记录构建股票排序因子，再用未参与开发的 2024 年数据检验固定策略。",
+      "limitations": "仅覆盖一个历史检验窗口。同名推理档位的计算预算可能不同，仍需单独核查回测中的未来信息泄漏和交易成本。"
+    },
+    "kimi-k3-community-conveyor": {
+      "claim": "评测者在面向开发者的产品落地页中更喜欢 K3 的版本，具体提到清晰的排版、自然融入页面的动画和一键复制安装命令的控件。",
+      "setting": "9 月 14 日更新的文章用 PostgreSQL 任务队列的产品需求对比了三款模型，并展示了页面截图。",
+      "limitations": "一位评测者、一份需求，未披露推理档位和浏览器测试细节。页面只给出文章更新日。",
+      "rating_rationale": "作者指出了具体设计与交互细节。单次主观比较对其他布局的参考有限。"
     }
   },
   "models": {
@@ -1568,37 +2069,38 @@
     },
     "gpt-6-luna": {
       "notes": [
-        "需另行核查账号权限、地区和工具环境。"
+        "需另行核查账号权限、地区和工具环境。",
+        "支持文本和图像输入，最多输出 128,000 个 token。Responses 支持工具调用，Chat Completions 调用函数时需将推理档位设为 none。"
       ]
     },
     "claude-opus-5-5": {
       "notes": [
-        "需另行核查账号权限、地区和工具环境。"
+        "适用于长时编程和知识工作。Claude API 默认推理档位为 medium。可输入文本和图像，输出文本，支持 100 万 token 上下文和最多 12.8 万 token 输出。工具取决于宿主环境。"
       ]
     },
     "claude-sonnet-5-5": {
       "notes": [
-        "需另行核查账号权限、地区和工具环境。"
+        "适用于局部代码修改、数据分析和内容创作。Claude API 默认推理档位为 high。可输入文本和图像，输出文本，支持 100 万 token 上下文和最多 12.8 万 token 输出。工具取决于宿主环境。"
       ]
     },
     "gemini-3.8-flash": {
       "notes": [
-        "价格另有来源（gemini-launch）；仅说明能力的来源未用于录入价格。"
+        "正式 Gemini API 型号。支持文本、图片、视频、音频和 PDF 输入及文本输出。输入上限为 1,048,576 token，输出上限为 65,536 token。官方报价截至 2026 年 12 月 31 日为 $0.75/$3.75，2027 年 1 月 1 日起为 $1.50/$7.50。"
       ]
     },
     "deepseek-v4.1-flash": {
       "notes": [
-        "开放权重不代表适合笔记本部署。需核查推理精度、硬件、许可证和 API 别名。"
+        "托管 API 型号 deepseek-flash 当前提供 V4.1-Flash-1214。本地运行时请核对权重版本。API 支持文本、图片和工具调用，上下文为 100 万 token。"
       ]
     },
     "qwen3.8-27b": {
       "notes": [
-        "记录的是原生上下文长度；扩展上下文需要单独配置推理服务并测试质量。"
+        "支持文本、图片和视频，原生上下文为 262,144 token。扩展至 100 万 token 依赖具体托管或推理配置。"
       ]
     },
     "kimi-k3": {
       "notes": [
-        "Kimi K3 使用自己的权重许可证。需核查原生视频支持及具体部署的帧数限制。"
+        "Kimi K3 使用独立的权重许可证，API 支持图片和上传的视频。处理视频时请核对所用推理环境的帧数限制。"
       ]
     },
     "grok-4.7": {
@@ -1626,10 +2128,10 @@
     },
     "mimo-v2.6-pro-ultraspeed": {
       "notes": [
-        "UltraSpeed 是开放权重 Pro 模型的独立服务档位，并非另行发布的权重版本或经过独立评测的模型。",
+        "UltraSpeed 通过独立的托管端点提供 Pro 模型。比较延迟时，应使用该端点的实测数据。",
         "底层 Pro 权重已开放，但 UltraSpeed 托管服务档位没有可单独下载的权重版本。本地部署应选择 Pro 或 Flash；UltraSpeed 的速度宣传不能迁移到本地服务。",
         "宣传中最高 20x 的输出速度是厂商说法，不保证端到端任务耗时。不要将 Pro 评测分数复制为 UltraSpeed 的实测结果。",
-        "官方中文模型页列出四种输入；英文页虽以全模态能力为标题，目前仅列文本。这里采用中文页和 API 能力表。",
+        "小米的中英文型号页均列出文本、图像、音频和视频输入。",
         "官方价格：https://mimo.mi.com/docs/en-US/price/pay-as-you-go"
       ]
     },
@@ -1661,15 +2163,12 @@
     },
     "gemini-4-argon": {
       "notes": [
-        "稳定 API 标识为 gemini-4-argon，10 月 13 日已公开写入文档；9 月 30 日最初仅面向 Fairwind 受邀用户。现可使用付费 API；官方价目页明确不支持免费层与 Google AI Pro 套餐。消费端开放范围及账号权限需单独核对。",
-        "输入、思考与输出共享 1,048,576 token。同步请求默认输出上限为 65,536；更长输出需后台执行或客户端续写，并占用共享窗口的剩余空间。不能同时分配 1M 输入和另一个 1M 输出。",
-        "支持文本、图片、视频、音频与 PDF 输入，仅输出文本。PDF 是文件格式而非独立模态。默认思考档位为 medium，另有 low、high；计算机操作仍属预览，工具、搜索及代码执行需要配置相应环境。",
-        "标准未缓存 API 参考价截至 2026-11-30 为每百万 token 输入 $2、输出 $10；2026-12-01 起为 $4 / $20，输出费用包含思考 token。这个有期限的价格仅供展示，不作为预算筛选的数值报价。缓存、批处理、Flex、Priority 和搜索另行计费。"
+        "2026 年 12 月 15 日起，Google 停止直接提供 Argon。发送到 gemini-4-argon 的 Gemini API 请求会转到 gemini-4-carbon 并按 Carbon 费率计费。旧版实测只适用于原始 Argon。"
       ]
     },
     "kimi-k3.1-pro": {
       "notes": [
-        "公开 API 型号为 kimi-k3.1-pro，10 月 23 日发布。官方承诺 2026 年 11 月 4 日前公开完整权重，但本次核查时尚不可下载，因此不能作为已可本地部署的模型。",
+        "正式 API 型号为 kimi-k3.1-pro。[模型权重](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main)已可下载。自托管前请核对许可证、硬件容量和推理环境。",
         "支持原生文本、图片和视频输入，未核实原生音频输入；工具调用与结构化输出需要配置集成。API 需要至少成功充值 1 美元，Kimi Code 订阅单独计费。",
         "上下文为 1,048,576 token，始终启用思考；reasoning_effort 接受 low、high、max，默认 max。max_completion_tokens 默认 131,072，最高可设为 1,048,576，但仍受上下文预算约束。",
         "基础输入/输出单价为每百万 token 2/10 美元，不按上下文长度分档；缓存命中输入为 0.20 美元。缓存写入按 TTL 单独列账，并非对同一批 token 再加一遍输入费；实际应核对端点价目与思考 token 用量。"
@@ -1679,15 +2178,15 @@
       "notes": [
         "稳定 API 型号为 gemini-4-carbon；10 月 28 日 Fairwind 限制访问后，11 月 10 日开放付费公开 API。消费端和 Agent 产品权限不同，Fairwind 的专项安全成绩不能证明公开 API 表现。",
         "输入、思考和输出共享 1,048,576 token；同步默认输出 65,536，更长输出需要长输出、后台执行或续写，并受剩余窗口约束。",
-        "支持文本、图片、视频、音频及 PDF 输入，输出文本；工具、计算机操作和结构化输出需配置集成。默认思考为 medium，支持 low、medium、high。",
-        "截至 2026-11-30 的标准 API 参考价为每百万输入/输出 $2/$10，官方宣布 12 月 1 日起 $4/$20；思考计入输出。这个临时展示价不作为预算筛选数值报价，缓存、工具和服务档位另有规则。"
+        "支持文本、图片、视频、音频以及 PDF、Office 和 OpenDocument 文件输入，输出文本；工具、计算机操作和结构化输出需配置集成。默认思考为 medium，支持 low、medium、high。",
+        "标准未缓存输入和输出每百万 token 为 $4/$20。优惠价已于 2026 年 11 月 30 日结束。工具和缓存另行计费。"
       ]
     },
     "gemini-4-hydrogen": {
       "notes": [
         "正式 API 型号 gemini-4-hydrogen 于 11 月 12 日发布。Cloud 将其列为短期 GA 版本，退役至少提前 45 天通知。API 有免费与付费层，消费端选择权限及账号额度不同。",
         "输入、思考、工具调用与最终输出共享 1,048,576 token。前台每段输出最多 65,536；更长输出需要后台执行或续写，并预留窗口空间。",
-        "支持文本、图片、音频、视频及相应文档输入，仅输出文本。思考档位为 low、medium、high（默认）、xhigh；工具、搜索及计算机操作需要配置环境，不支持 Live API。",
+        "支持文本、图片、音频、视频以及 PDF、Office 和 OpenDocument 文件输入，仅输出文本。思考档位为 low、medium、high（默认）、xhigh；工具、搜索及计算机操作需要配置环境，不支持 Live API。",
         "标准每百万 token 输入/输出为 1.50/7.50 美元，不按上下文长度加价，未标注促销到期日。免费层有速率限制，不能视为生产用量无限免费；缓存和搜索另行计费。"
       ]
     },
@@ -1703,7 +2202,7 @@
       "notes": [
         "Google 于 2026 年 11 月 18 日发布正式版 gemini-4-neon。Gemini API 仅提供付费访问，Gemini 应用和 Antigravity 的访问权限取决于账号及订阅。",
         "输入、思考、工具调用和最终输出共用 1,048,576 token。默认同步输出最多 65,536 token，后台长输出可使用窗口内的剩余额度。",
-        "支持文本、图片、音频、视频和 PDF 输入，输出文本。思考档位为 low、medium、high（默认）和 xhigh。函数调用、搜索和计算机操作需要相应的运行环境。暂不支持 Live API。",
+        "支持文本、图片、音频、视频以及 PDF、Office 和 OpenDocument 文件输入，输出文本。思考档位为 low、medium、high（默认）和 xhigh。函数调用、搜索和计算机操作需要相应的运行环境。暂不支持 Live API。",
         "标准输入／输出每百万 token 为 3／15 美元，各上下文长度同价。隐式缓存输入每百万 token 为 0.15 美元。官方价格未标注促销到期日。"
       ]
     },

@@ -1,4 +1,5 @@
 import copy
+import shutil
 import json
 import sys
 import tempfile
@@ -17,7 +18,7 @@ UPDATED = date(2026, 10, 8)
 
 class RecommendationTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
 
     def run_job(self, **kwargs):
         return harbor.route(kwargs, self.data, NOW)
@@ -188,7 +189,7 @@ class RecommendationTests(unittest.TestCase):
 
 class ProjectTests(unittest.TestCase):
     def setUp(self):
-        self.data=harbor.load_data()
+        self.data=harbor.load_data(as_of=NOW)
         self.sample=ROOT/'examples/library-system/project.json'
         self.p=harbor.read_json(self.sample)
 
@@ -265,10 +266,18 @@ class ProjectTests(unittest.TestCase):
                     self.assertIn('baseline', database['reason'])
 
     def test_stale_assignment_fails_before_output_creation(self):
+        latest = harbor.load_data()
+        snapshot = date.fromisoformat(latest['models']['snapshot_date'])
+        expired = snapshot + timedelta(days=latest['policy']['metadata_max_age_days'] + 1)
         with tempfile.TemporaryDirectory() as d:
             out=Path(d)/'handoffs'
+            shutil.copytree(self.sample.parent/'contracts', Path(d)/'contracts')
+            self.p['tasks'][2].update(recommended_model='claude-opus-5-5',
+                                      assignment_reason='A manual assignment needs current evidence.')
+            sample = Path(d) / 'project.json'
+            sample.write_text(json.dumps(self.p), encoding='utf-8')
             with self.assertRaisesRegex(ValueError,'not evidence-eligible'):
-                project.compile_project(self.sample,out,date(2027,1,1))
+                project.compile_project(sample,out,expired)
             self.assertFalse(out.exists())
 
     def test_missing_receipts_cannot_pass(self):
