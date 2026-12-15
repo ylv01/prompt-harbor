@@ -7,7 +7,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "publisher": "OpenAI",
       "published_on": null,
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -16,7 +16,7 @@
       "url": "https://platform.claude.com/docs/en/models/overview",
       "publisher": "Anthropic",
       "published_on": null,
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -40,10 +40,10 @@
     {
       "id": "gemini-docs",
       "title": "Gemini 3.8 Flash documentation",
-      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash",
       "publisher": "Google",
       "published_on": "2026-09-02",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "publisher": "Qwen",
       "published_on": null,
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -88,16 +88,16 @@
       "url": "https://huggingface.co/moonshotai/Kimi-K3",
       "publisher": "Moonshot AI",
       "published_on": null,
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
       "id": "grok-docs",
       "title": "Grok 4.7 model documentation",
-      "url": "https://docs.x.ai/developers/models/grok-4.7",
-      "publisher": "SpaceXAI",
+      "url": "https://docs.grok.com/developers/models/grok-4.7",
+      "publisher": "SpaceXSI",
       "published_on": null,
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -178,7 +178,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "publisher": "OpenAI",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -232,7 +232,7 @@
       "url": "https://mimo.xiaomi.com/blog/mimo-v2-6-tool-call-repetition",
       "publisher": "Xiaomi",
       "published_on": "2026-09-27",
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -259,7 +259,7 @@
       "url": "https://mimo.mi.com/models/zh-CN/mimo-v2.6-pro",
       "publisher": "Xiaomi",
       "published_on": null,
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -268,7 +268,7 @@
       "url": "https://mimo.mi.com/models/zh-CN/mimo-v2.6-flash",
       "publisher": "Xiaomi",
       "published_on": null,
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -277,7 +277,7 @@
       "url": "https://mimo.mi.com/models/zh-CN/mimo-v2.6-pro-ultraspeed",
       "publisher": "Xiaomi",
       "published_on": null,
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -322,7 +322,7 @@
       "url": "https://www.reddit.com/r/codex/comments/1wp7ckc/i_ab_tested_gpt56_luna_and_gpt6_luna_on_the_same/",
       "publisher": "rundef",
       "published_on": null,
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -385,7 +385,7 @@
       "url": "https://promptslove.com/blog/gemini-3-8-flash-review/",
       "publisher": "Ramanpal Singh",
       "published_on": "2026-09-03",
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -394,7 +394,7 @@
       "url": "https://rutinelabo.com/gemini-38-flash-review/",
       "publisher": "せなお / Routine Labo",
       "published_on": "2026-09-08",
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -412,7 +412,7 @@
       "url": "https://www.bitsminds.com/reviews/grok-4-7-review",
       "publisher": "BitsMinds hands-on reviewers",
       "published_on": "2026-09-22",
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -574,7 +574,7 @@
       "url": "https://github.com/anomalyco/opencode/issues/50678",
       "publisher": "omani",
       "published_on": "2026-09-22",
-      "checked_on": "2026-09-30",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -582,8 +582,8 @@
       "title": "MiMo 2.6 Pro UltraSpeed image-to-HTML comparison",
       "url": "https://news.ycombinator.com/item?id=49794584",
       "publisher": "jjcm",
-      "published_on": null,
-      "checked_on": "2026-09-30",
+      "published_on": "2026-09-21",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -601,7 +601,7 @@
       "url": "https://docs.z.ai/guides/llm/glm-5.3",
       "publisher": "Z.ai",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -610,7 +610,7 @@
       "url": "https://docs.z.ai/guides/vlm/glm-5.3-flash",
       "publisher": "Z.ai",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -619,7 +619,7 @@
       "url": "https://docs.z.ai/guides/overview/pricing",
       "publisher": "Z.ai",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -628,7 +628,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.3",
       "publisher": "Z.ai",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -637,7 +637,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
       "publisher": "Z.ai",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -655,7 +655,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.3/raw/main/LICENSE",
       "publisher": "Z.ai",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -673,7 +673,7 @@
       "url": "https://www.datallmlab.com/blog/glm-5-3-review.html",
       "publisher": "Kevin Fan / DataLLM Lab",
       "published_on": "2026-08-22",
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -709,7 +709,7 @@
       "url": "https://www.reddit.com/r/CognitionLabs/comments/1whs4oj/bug_report_glm53_flash_model_gets_stuck_in_a/",
       "publisher": "Sensitive-Bottle4165",
       "published_on": "2026-09-16",
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -718,7 +718,7 @@
       "url": "https://samihedhli.com/articles/glm-5-3-flash-frontend-benchmark/",
       "publisher": "Sami Hedhli",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -727,7 +727,7 @@
       "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
       "publisher": "Anthropic",
       "published_on": "2026-10-07",
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -763,7 +763,7 @@
       "url": "https://github.com/kotwal-itpro/steadybatch",
       "publisher": "Ankur Kotwal",
       "published_on": "2026-10-07",
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -781,7 +781,7 @@
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "publisher": "Anthropic",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -790,7 +790,7 @@
       "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
       "publisher": "Xiaomi",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -799,16 +799,16 @@
       "url": "https://platform.kimi.ai/",
       "publisher": "Moonshot AI",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
       "id": "gemini-pricing",
-      "title": "Gemini Developer API official pricing",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "title": "Gemini 3.8 Flash standard tariff and scheduled rate change",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash#pricing",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -817,16 +817,16 @@
       "url": "https://api-docs.deepseek.com/quick_start/pricing/",
       "publisher": "DeepSeek",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
       "id": "grok-pricing",
       "title": "Grok 4.7 release and long-context pricing",
-      "url": "https://docs.x.ai/developers/release-notes",
-      "publisher": "SpaceXAI",
+      "url": "https://docs.grok.com/developers/release-notes",
+      "publisher": "SpaceXSI",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -835,7 +835,7 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
       "publisher": "OpenAI",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -844,16 +844,16 @@
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
       "publisher": "OpenAI",
       "published_on": null,
-      "checked_on": "2026-10-08",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
       "id": "gemini-4-argon-docs",
-      "title": "Gemini 4 Argon API model documentation",
-      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
+      "title": "Gemini 4 Argon deprecation and routing to Carbon",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-argon",
       "publisher": "Google",
       "published_on": "2026-10-13",
-      "checked_on": "2026-10-14",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -867,11 +867,11 @@
     },
     {
       "id": "gemini-4-argon-pricing",
-      "title": "Gemini API pricing: Argon standard tier and introductory dates",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "title": "Google Gemini API deprecations and billing for Argon requests",
+      "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-10-14",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -970,7 +970,7 @@
       "url": "https://aiwiz.uk/blog/gemini-4-argon/",
       "publisher": "AIWIZ",
       "published_on": "2026-10-13",
-      "checked_on": "2026-10-14",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -979,7 +979,7 @@
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart",
       "publisher": "Moonshot AI",
       "published_on": null,
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -988,7 +988,7 @@
       "url": "https://platform.kimi.ai/",
       "publisher": "Moonshot AI",
       "published_on": null,
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -997,7 +997,7 @@
       "url": "https://platform.kimi.ai/docs/pricing/chat",
       "publisher": "Moonshot AI",
       "published_on": null,
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1024,7 +1024,7 @@
       "url": "https://kingy.ai/blog/kimi-k3-1-pro-five-model-coding-research-test/",
       "publisher": "Kingy AI / Curtis Pyke",
       "published_on": "2026-10-23",
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1033,7 +1033,7 @@
       "url": "https://www.tokrace.com/en/guides/kimi-k3-1-pro",
       "publisher": "TOKRACE",
       "published_on": "2026-10-24",
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1042,7 +1042,7 @@
       "url": "https://www.codelynx.dev/posts/kimi-k3-1-pro-test-verdict",
       "publisher": "Codelynx / Melvynx",
       "published_on": "2026-10-25",
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1051,7 +1051,7 @@
       "url": "https://www.aiformortals.co/blog/kimi-k3-1-pro-review",
       "publisher": "AI for Mortals / Pat Simmons",
       "published_on": "2026-10-26",
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1060,7 +1060,7 @@
       "url": "https://www.michaelleung.info/latest-news/kimi-k3-1-pro-opencode-3d-ark-test",
       "publisher": "Michael Leung",
       "published_on": "2026-10-26",
-      "checked_on": "2026-10-27",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1069,7 +1069,7 @@
       "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1083,11 +1083,11 @@
     },
     {
       "id": "gemini-4-carbon-pricing",
-      "title": "Gemini API standard Carbon pricing and introductory deadline",
+      "title": "Gemini 4 Carbon standard API tariff",
       "url": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1141,7 +1141,7 @@
       "url": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
       "publisher": "Simon Willison",
       "published_on": "2026-11-10",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1150,7 +1150,7 @@
       "url": "https://www.aiformortals.co/blog/gemini-4-carbon-review",
       "publisher": "AI for Mortals / Pat Simmons",
       "published_on": "2026-11-11",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1164,11 +1164,11 @@
     },
     {
       "id": "gemini-4-hydrogen-docs",
-      "title": "Gemini 4 Hydrogen Cloud model specifications",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-hydrogen",
-      "publisher": "Google Cloud",
+      "title": "Gemini 4 Hydrogen API model documentation",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+      "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1183,10 +1183,10 @@
     {
       "id": "gemini-4-hydrogen-pricing",
       "title": "Gemini API standard Hydrogen pricing",
-      "url": "https://aistudio.google.com/docs/pricing",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen#pricing",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1231,7 +1231,7 @@
       "url": "https://news.ycombinator.com/item?id=50474893",
       "publisher": "Hacker News / jjcm",
       "published_on": "2026-11-12",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1240,7 +1240,7 @@
       "url": "https://news.ycombinator.com/item?id=50471670",
       "publisher": "Hacker News / cflewis",
       "published_on": "2026-11-12",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1258,7 +1258,7 @@
       "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
       "publisher": "Anthropic",
       "published_on": "2026-11-09",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1267,7 +1267,7 @@
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "publisher": "Anthropic",
       "published_on": null,
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1312,7 +1312,7 @@
       "url": "https://www.gekkode.com/en/intelligence-artificielle/claude-fable-5-2-review/",
       "publisher": "Gekkode / Damien Flandrin",
       "published_on": "2026-11-11",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1321,7 +1321,7 @@
       "url": "https://www.aiformortals.co/blog/fable-5-2",
       "publisher": "AI for Mortals / Pat Simmons",
       "published_on": "2026-11-09",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1330,7 +1330,7 @@
       "url": "https://somethingbig.ai/fable-5-2-review",
       "publisher": "Matt Shumer / Something Big",
       "published_on": "2026-11-09",
-      "checked_on": "2026-11-13",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1348,7 +1348,7 @@
       "url": "https://aistudio.google.com/docs/models/gemini-4-neon",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1366,7 +1366,7 @@
       "url": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
       "publisher": "Google",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1384,7 +1384,7 @@
       "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
       "publisher": "Google DeepMind",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1393,7 +1393,7 @@
       "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf",
       "publisher": "Google DeepMind",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1402,7 +1402,7 @@
       "url": "https://zapier.com/benchmarks/gemini-neon-4-report",
       "publisher": "Zapier",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1411,7 +1411,7 @@
       "url": "https://plotly.com/blog/gemini-4-neon-plotly-data-analytics-bench/",
       "publisher": "Plotly",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1420,7 +1420,7 @@
       "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
       "publisher": "Artificial Analysis",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1429,7 +1429,7 @@
       "url": "https://artificialanalysis.ai/evaluations/gdp-pdf",
       "publisher": "Artificial Analysis",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1438,7 +1438,7 @@
       "url": "https://www.datacamp.com/blog/gemini-4-neon",
       "publisher": "DataCamp / Josef Waples",
       "published_on": "2026-11-19",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1456,7 +1456,7 @@
       "url": "https://www.smfclearinghouse.com/blog/2026-11-19-gemini-4-neon-cold-iron/",
       "publisher": "SMF Works / Nemo",
       "published_on": "2026-11-19",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1465,7 +1465,7 @@
       "url": "https://icanwrite.app/ai-editing-benchmark/gemini-4-neon",
       "publisher": "icanwrite / maxthescribbler",
       "published_on": "2026-11-19",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1474,7 +1474,7 @@
       "publisher": "OpenAI",
       "url": "https://developers.openai.com/api/docs/pricing",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1492,7 +1492,7 @@
       "publisher": "Cognition",
       "url": "https://cognition.com/frontiercode",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1528,7 +1528,7 @@
       "publisher": "OpenAI",
       "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1546,7 +1546,7 @@
       "publisher": "OpenAI",
       "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
       "published_on": null,
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1564,7 +1564,7 @@
       "url": "https://kingy.ai/blog/gpt-6-2-sol-prompt-history-coding-test/",
       "publisher": "Kingy AI / Curtis Pyke",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1573,7 +1573,7 @@
       "url": "https://www.eesel.ai/blog/gpt-6-2-sol-review",
       "publisher": "eesel AI / Rama Adi",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1582,7 +1582,7 @@
       "url": "https://www.datacamp.com/blog/gpt-6-2-sol-vs-claude-opus-5-5",
       "publisher": "DataCamp / Tom Farnschläder",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1591,7 +1591,7 @@
       "url": "https://www.tomsguide.com/ai/chatgpt/i-tested-chatgpts-new-gpt-6-2-astra-with-one-prompt-and-built-a-website-id-actually-use",
       "publisher": "Tom's Guide / Amanda Caswell",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1600,7 +1600,7 @@
       "url": "https://kingy.ai/blog/gpt-6-2-astra-sol-blender-studio-test/",
       "publisher": "Kingy AI / Curtis Pyke",
       "published_on": "2026-11-17",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1609,7 +1609,7 @@
       "url": "https://offloop.org/learn/gpt-6-2-sol-and-astra-review",
       "publisher": "Offloop / Yifei",
       "published_on": "2026-11-18",
-      "checked_on": "2026-11-20",
+      "checked_on": "2026-12-15",
       "review_days": 14
     },
     {
@@ -1745,6 +1745,222 @@
       "publisher": "OpenAI",
       "published_on": null,
       "checked_on": "2026-12-14",
+      "review_days": 14
+    },
+    {
+      "id": "claude-sonnet-5-5-api-specs",
+      "title": "Claude Sonnet 5.5 workload examples and specifications",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
+      "publisher": "Anthropic",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "ranthis-claude-invoice-2026-11",
+      "title": "RanThis checks seven fields on 40 synthetic text invoices",
+      "url": "https://ranthis.com/guides/claude-api-cost-invoice-extraction",
+      "publisher": "RanThis / Duy Lam Le",
+      "published_on": "2026-11-26",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "copes-neon-opus-scheduler-dec06",
+      "title": "Flavio Copes tests a four-file scheduling repair in Antigravity",
+      "url": "https://flaviocopes.com/gemini-4-neon-vs-opus-5-5/",
+      "publisher": "Flavio Copes",
+      "published_on": "2026-12-06",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "hydrogen-web-olivares-dec01",
+      "title": "Rodrigo Olivares tests Hydrogen websites and responsive states",
+      "url": "https://rodrigoolivares.com/gemini-4-hydrogen-crear-webs-pruebas/",
+      "publisher": "Rodrigo Olivares",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "deepseek-1214-card",
+      "title": "DeepSeek-V4.1-Flash-1214 model card and evaluation notes",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "publisher": "DeepSeek",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "deepseek-1214-community-programming",
+      "title": "Comparing 1214 at high and max effort on four coding exercises",
+      "url": "https://www.reddit.com/r/DeepSeek/comments/1yku7aq/told_neon_to_put_1214_to_the_test_shocked/",
+      "publisher": "Reddit / Dry-Special2437",
+      "published_on": "2026-12-14",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "qwen3.8-27b-model-studio",
+      "title": "Qwen3.8-27B on Alibaba Cloud Model Studio, international rates",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-27b",
+      "publisher": "Alibaba Cloud",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "qwen3.8-27b-community-local-agent",
+      "title": "Local agent tests with recorded Q8 coding and retrieval results",
+      "url": "https://github.com/jimliddle/local-agent-model-tests",
+      "publisher": "Jim Liddle",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "qwen3.8-27b-community-michelin",
+      "title": "Qwen3.8-27B as a local coding agent with OpenCode and Ollama",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/discussions/256",
+      "publisher": "Hugging Face / krishanjarvis",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-k3.1-pro-weights",
+      "title": "Kimi K3.1 Pro downloadable weight shards and configuration",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main",
+      "publisher": "Moonshot AI",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-k3-api",
+      "title": "Kimi K3 API guide for tools, video and schema-constrained replies",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-quickstart",
+      "publisher": "Moonshot AI",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "glm-5.3-flash-community-datallm",
+      "title": "GLM-5.3-Flash on nine executed Python tasks",
+      "url": "https://www.datallmlab.com/blog/glm-5-3-flash.html",
+      "publisher": "Kevin Fan / DataLLM Lab",
+      "published_on": "2026-08-31",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "luna-worktree-original",
+      "title": "Ten worktree comparisons of GPT-6 Luna and GPT-5.6 Luna",
+      "url": "https://quant.engineering/gpt-5-6-luna-vs-gpt-6-luna-time-to-correctness.html",
+      "publisher": "quant.engineering / rundef",
+      "published_on": "2026-09-24",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "eesel-gpt61-tickets",
+      "title": "GPT-6.1 Sol on simulated support tickets with an order tool",
+      "url": "https://www.eesel.ai/blog/gpt-6-1-sol-review",
+      "publisher": "eesel AI / Kira",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "mimo-datallmlab-three-endpoints",
+      "title": "Three MiMo endpoints on nine executed Python functions",
+      "url": "https://www.datallmlab.com/blog/mimo-v2-6.html",
+      "publisher": "DataLLM Lab / Kevin Fan",
+      "published_on": "2026-10-03",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "mimo-omniakey-nov9",
+      "title": "MiMo V2.6 Pro and Flash on six fixed programming and tool tasks",
+      "url": "https://omniakey.com/blog/mimo-v2-6-pro-review",
+      "publisher": "OmniaKey",
+      "published_on": "2026-11-09",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "arena-frontend-2026-12-13",
+      "title": "WebDev Arena · Frontend, December 13",
+      "url": "https://arena.ai/leaderboard/code/webdev/frontend",
+      "publisher": "Arena",
+      "published_on": "2026-12-13",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "arena-screenshot-2026-11-30",
+      "title": "Image-to-WebDev Arena, November 30",
+      "url": "https://arena.ai/leaderboard/code/image-to-webdev",
+      "publisher": "Arena",
+      "published_on": "2026-11-30",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "arena-creative-2026-11-22",
+      "title": "Text Arena · Creative Writing, November 22",
+      "url": "https://arena.ai/leaderboard/chat/text/creative-writing",
+      "publisher": "Arena",
+      "published_on": "2026-11-22",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "frontiercode-2-dec15",
+      "title": "FrontierCode 2.0 · repository changes by model and harness",
+      "url": "https://cognition.com/frontiercode",
+      "publisher": "Cognition",
+      "published_on": null,
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "vals-lean-2026-12-09",
+      "title": "Autoform-Hard · Lean 4 proof acceptance",
+      "url": "https://www.vals.ai/benchmarks/autoform_hard",
+      "publisher": "Vals AI",
+      "published_on": "2026-12-09",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "vals-filings-2026-12-11",
+      "title": "Finance Agent v2.1 · company filing research",
+      "url": "https://www.vals.ai/benchmarks/fabv2-1",
+      "publisher": "Vals AI",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "quant-arena-2026-10-21",
+      "title": "Quant-Arena · iterative signal research, Table 2",
+      "url": "https://arxiv.org/html/2610.30113v1",
+      "publisher": "Qian et al. / arXiv",
+      "published_on": "2026-10-21",
+      "checked_on": "2026-12-15",
+      "review_days": 14
+    },
+    {
+      "id": "betterstack-kimi-k3-ui",
+      "title": "Better Stack tests Kimi K3 on a developer landing page",
+      "url": "https://betterstack.com/community/guides/ai/kimi-claude-astra-design/",
+      "publisher": "Better Stack / Stanley Ulili",
+      "published_on": null,
+      "checked_on": "2026-12-15",
       "review_days": 14
     }
   ]

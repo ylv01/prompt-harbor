@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "goal": "制作一个本地图书管理系统：浏览和新增图书、查看详情、提交评分与书评。此示例不包含账号、借阅或公开部署。",
-  "as_of": "2026-10-08",
+  "as_of": "2026-12-15",
   "language": "zh-CN",
   "integration_owner": "current_window",
   "batches": [
@@ -32,51 +32,52 @@
       "recommendations": [
         {
           "rank": 1,
-          "model_id": "gpt-6-astra",
-          "name": "GPT-6 Astra",
-          "reason": "有匹配该任务的独立评测，对应任务：前端实现；已计入社区评价，可查看评分及来源",
+          "model_id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "reason": "Arena 为 GPT-6.3 Astra（Max）记录的前端偏好分为 1,993，页面显示区间为 ±25，有 1,314 票。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) · 社区 8.0/10（置信度低）",
           "resources": {
             "access": "verify_account_access",
             "input_modalities": [
               "text",
-              "image"
+              "image",
+              "audio"
             ],
-            "context_tokens": 1050000,
+            "context_tokens": 922000,
             "tool_calling": true,
             "open_weights": false,
             "price_applies": true
           },
           "price": {
-            "input": 10,
-            "output": 50,
+            "input": 8,
+            "output": 40,
             "max_input_tokens": 272000,
-            "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
+            "scope": "OpenAI Standard uncached text API USD per million tokens. Excludes audio billing multipliers, tools, and processing tiers."
           },
           "price_reference": {
             "status": "available",
-            "text": "$10 / $50 (输入长度 ≤272,000 tokens); $20 / $75 (输入长度 >272,000–≤1,050,000 tokens)",
+            "text": "$8 / $40 (输入长度 ≤272,000 tokens); $16 / $60 (输入长度 >272,000–≤922,000 tokens) · 标准文本 Token 未缓存价。输入超过 27.2 万 Token 时，整次请求按长上下文费率计费。音频每分钟约计费 1,200 个输入 Token。视频处理、工具和服务档位会影响费用。",
             "currency": "USD",
             "unit": "per_million_tokens",
             "tiers": [
               {
                 "max_input_tokens": 272000,
-                "input": 10,
-                "output": 50
+                "input": 8,
+                "output": 40
               },
               {
-                "max_input_tokens": 1050000,
-                "input": 20,
-                "output": 75.0
+                "max_input_tokens": 922000,
+                "input": 16,
+                "output": 60
               }
             ],
             "source": {
-              "id": "openai-astra-pricing",
-              "title": "GPT-6 Astra model documentation — API pricing",
-              "url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
-              "verified_on": "2026-10-08"
+              "id": "openai-gpt-6-3-astra-pricing",
+              "title": "OpenAI API text, audio and tool pricing",
+              "url": "https://developers.openai.com/api/docs/pricing",
+              "verified_on": "2026-12-14"
             },
             "context_tokens": null,
-            "note": null,
+            "note": "标准文本 Token 未缓存价。输入超过 27.2 万 Token 时，整次请求按长上下文费率计费。音频每分钟约计费 1,200 个输入 Token。视频处理、工具和服务档位会影响费用。",
             "valid_until": null
           }
         },
@@ -84,7 +85,7 @@
           "rank": 2,
           "model_id": "claude-opus-5-5",
           "name": "Claude Opus 5.5",
-          "reason": "有匹配该任务的独立评测，对应任务：前端实现",
+          "reason": "Claude Opus 5.5 (Max) 在 Frontend 分项的人类偏好评分为 1,863。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend)",
           "resources": {
             "access": "verify_account_access",
             "input_modalities": [
@@ -118,7 +119,7 @@
               "id": "claude-pricing",
               "title": "Claude API official pricing",
               "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-              "verified_on": "2026-10-08"
+              "verified_on": "2026-12-15"
             },
             "context_tokens": null,
             "note": null,
@@ -127,9 +128,9 @@
         },
         {
           "rank": 3,
-          "model_id": "claude-sonnet-5-5",
-          "name": "Claude Sonnet 5.5",
-          "reason": "有匹配该任务的独立评测，对应任务：前端实现",
+          "model_id": "claude-fable-5-2",
+          "name": "Claude Fable 5.2",
+          "reason": "Claude Fable 5.2 (xHigh) 在 Frontend 分项的人类偏好评分为 1,859。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) · 社区 7.5/10（置信度低）",
           "resources": {
             "access": "verify_account_access",
             "input_modalities": [
@@ -142,31 +143,31 @@
             "price_applies": true
           },
           "price": {
-            "input": 2,
-            "output": 10,
-            "max_input_tokens": 200000,
-            "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
+            "input": 8,
+            "output": 40,
+            "max_input_tokens": 1000000,
+            "scope": "Standard uncached global Claude API USD per million text tokens; excludes cache, Fast mode, tools, regional modifiers and subscriptions."
           },
           "price_reference": {
             "status": "available",
-            "text": "$2 / $10 (输入长度 ≤1,000,000 tokens)",
+            "text": "$8 / $40 (输入长度 ≤1,000,000 tokens) · 标准 API 单价；Fast 模式为 $16/$80，缓存、批处理、工具及区域计价另有规则。",
             "currency": "USD",
             "unit": "per_million_tokens",
             "tiers": [
               {
                 "max_input_tokens": 1000000,
-                "input": 2,
-                "output": 10
+                "input": 8,
+                "output": 40
               }
             ],
             "source": {
-              "id": "claude-pricing",
-              "title": "Claude API official pricing",
+              "id": "fable-5-2-pricing",
+              "title": "Claude API official pricing for Fable 5.2",
               "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-              "verified_on": "2026-10-08"
+              "verified_on": "2026-12-15"
             },
             "context_tokens": null,
-            "note": null,
+            "note": "标准 API 单价；Fast 模式为 $16/$80，缓存、批处理、工具及区域计价另有规则。",
             "valid_until": null
           }
         }
@@ -200,148 +201,151 @@
     },
     {
       "task_id": "backend",
-      "model": "claude-opus-5-5",
-      "reason": "仓库实现有供应商测评可参考；数据库与本项目业务规则仍需独立验收，不声称它是数据库领域冠军。",
+      "model": "gpt-6.1-sol",
+      "reason": "继续以当前可用模型作为计划默认，Top 3 仍可自由选择。尚无针对同一任务的实测证明切换值得，建议先试做再决定。",
       "selection": "user_choice",
       "recommendations": [
         {
           "rank": 1,
-          "model_id": "claude-haiku-5-5",
-          "name": "Claude Haiku 5.5",
-          "reason": "有匹配该任务的独立评测，对应任务：SQL 生成；有官方能力说明或相邻任务证据，对应任务：代码库功能实现",
-          "resources": {
-            "access": "verify_account_access",
-            "input_modalities": [
-              "text",
-              "image"
-            ],
-            "context_tokens": 1000000,
-            "tool_calling": true,
-            "open_weights": false,
-            "price_applies": true
-          },
-          "price": {
-            "input": 0.1,
-            "output": 0.5,
-            "max_input_tokens": 100000,
-            "scope": "Standard uncached Claude API USD per million text tokens; prompts up to 100k; excludes caching, tools, discounts and regional tiers."
-          },
-          "price_reference": {
-            "status": "available",
-            "text": "$0.1 / $0.5 (输入长度 ≤100,000 tokens); $0.5 / $2.5 (输入长度 >100,000–≤1,000,000 tokens)",
-            "currency": "USD",
-            "unit": "per_million_tokens",
-            "tiers": [
-              {
-                "max_input_tokens": 100000,
-                "input": 0.1,
-                "output": 0.5
-              },
-              {
-                "max_input_tokens": 1000000,
-                "input": 0.5,
-                "output": 2.5
-              }
-            ],
-            "source": {
-              "id": "claude-pricing",
-              "title": "Claude API official pricing",
-              "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-              "verified_on": "2026-10-08"
-            },
-            "context_tokens": null,
-            "note": null,
-            "valid_until": null
-          }
-        },
-        {
-          "rank": 2,
-          "model_id": "claude-opus-5-5",
-          "name": "Claude Opus 5.5",
-          "reason": "有匹配该任务的厂商评测，对应任务：代码库功能实现；已计入社区评价，可查看评分及来源；仅覆盖部分任务",
-          "resources": {
-            "access": "verify_account_access",
-            "input_modalities": [
-              "text",
-              "image"
-            ],
-            "context_tokens": 1000000,
-            "tool_calling": true,
-            "open_weights": false,
-            "price_applies": true
-          },
-          "price": {
-            "input": 4,
-            "output": 20,
-            "max_input_tokens": 200000,
-            "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
-          },
-          "price_reference": {
-            "status": "available",
-            "text": "$4 / $20 (输入长度 ≤1,000,000 tokens)",
-            "currency": "USD",
-            "unit": "per_million_tokens",
-            "tiers": [
-              {
-                "max_input_tokens": 1000000,
-                "input": 4,
-                "output": 20
-              }
-            ],
-            "source": {
-              "id": "claude-pricing",
-              "title": "Claude API official pricing",
-              "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-              "verified_on": "2026-10-08"
-            },
-            "context_tokens": null,
-            "note": null,
-            "valid_until": null
-          }
-        },
-        {
-          "rank": 3,
-          "model_id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "reason": "有匹配该任务的厂商评测，对应任务：代码库功能实现；已计入社区评价，可查看评分及来源；仅覆盖部分任务",
+          "model_id": "gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "reason": "有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现；已计入社区评价，可查看评分及来源",
           "resources": {
             "access": "verify_account_access",
             "input_modalities": [
               "text",
               "image",
-              "video"
+              "video",
+              "audio"
             ],
-            "context_tokens": 1000000,
+            "context_tokens": 1048576,
             "tool_calling": true,
-            "open_weights": true,
+            "open_weights": false,
             "price_applies": true
           },
           "price": {
-            "input": 0.15,
-            "output": 0.5,
-            "max_input_tokens": 1000000,
-            "scope": "Official Z.ai uncached API token prices in USD per million; excludes cached input, storage, web-search fees and Coding Plan subscriptions."
+            "input": 3,
+            "output": 15,
+            "max_input_tokens": 1048576,
+            "scope": "Standard uncached paid Gemini API USD per million text tokens. Output includes thinking. Cache, tool fees and taxes are separate."
           },
           "price_reference": {
             "status": "available",
-            "text": "$0.15 / $0.5 (输入长度 ≤1,000,000 tokens)",
+            "text": "$3 / $15 (输入长度 ≤1,048,576 tokens) · 标准付费 API 参考价，各上下文长度同价。输出包含思考 token。缓存费用、工具费用和订阅额度另计。",
             "currency": "USD",
             "unit": "per_million_tokens",
             "tiers": [
               {
-                "max_input_tokens": 1000000,
-                "input": 0.15,
-                "output": 0.5
+                "max_input_tokens": 1048576,
+                "input": 3,
+                "output": 15
               }
             ],
             "source": {
-              "id": "glm-pricing",
-              "title": "Z.ai official USD API pricing",
-              "url": "https://docs.z.ai/guides/overview/pricing",
-              "verified_on": "2026-10-08"
+              "id": "gemini-4-neon-pricing",
+              "title": "Gemini API pricing for Gemini 4 Neon",
+              "url": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
+              "verified_on": "2026-12-15"
             },
             "context_tokens": null,
-            "note": null,
+            "note": "标准付费 API 参考价，各上下文长度同价。输出包含思考 token。缓存费用、工具费用和订阅额度另计。",
+            "valid_until": null
+          }
+        },
+        {
+          "rank": 2,
+          "model_id": "gemini-4-hydrogen",
+          "name": "Gemini 4 Hydrogen",
+          "reason": "有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现；已计入社区评价，可查看评分及来源",
+          "resources": {
+            "access": "verify_account_access",
+            "input_modalities": [
+              "text",
+              "image",
+              "video",
+              "audio"
+            ],
+            "context_tokens": 1048576,
+            "tool_calling": true,
+            "open_weights": false,
+            "price_applies": true
+          },
+          "price": {
+            "input": 1.5,
+            "output": 7.5,
+            "max_input_tokens": 1048576,
+            "scope": "Standard uncached paid Gemini API USD per million text tokens; output includes thinking, separate tools/cache/tax charges excluded."
+          },
+          "price_reference": {
+            "status": "available",
+            "text": "$1.5 / $7.5 (输入长度 ≤1,048,576 tokens) · 标准付费 API 参考价，不按上下文长度加价；输出包含思考 token。免费层额度与工具费用需单独确认。",
+            "currency": "USD",
+            "unit": "per_million_tokens",
+            "tiers": [
+              {
+                "max_input_tokens": 1048576,
+                "input": 1.5,
+                "output": 7.5
+              }
+            ],
+            "source": {
+              "id": "gemini-4-hydrogen-pricing",
+              "title": "Gemini API standard Hydrogen pricing",
+              "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen#pricing",
+              "verified_on": "2026-12-15"
+            },
+            "context_tokens": null,
+            "note": "标准付费 API 参考价，不按上下文长度加价；输出包含思考 token。免费层额度与工具费用需单独确认。",
+            "valid_until": null
+          }
+        },
+        {
+          "rank": 3,
+          "model_id": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "reason": "有匹配该任务的独立评测，对应任务：SQL 生成, 代码库功能实现",
+          "resources": {
+            "access": "verify_account_access",
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "context_tokens": 922000,
+            "tool_calling": true,
+            "open_weights": false,
+            "price_applies": true
+          },
+          "price": {
+            "input": 8,
+            "output": 40,
+            "max_input_tokens": 272000,
+            "scope": "Standard uncached OpenAI API USD per million tokens; excludes tool fees and service-tier adjustments."
+          },
+          "price_reference": {
+            "status": "available",
+            "text": "$8 / $40 (输入长度 ≤272,000 tokens); $16 / $60 (输入长度 >272,000–≤922,000 tokens) · 标准 API 未缓存价。输入超过 27.2 万 Token 时，整次请求按长上下文价格计费。缓存、工具和处理档位另计。",
+            "currency": "USD",
+            "unit": "per_million_tokens",
+            "tiers": [
+              {
+                "max_input_tokens": 272000,
+                "input": 8,
+                "output": 40
+              },
+              {
+                "max_input_tokens": 922000,
+                "input": 16,
+                "output": 60
+              }
+            ],
+            "source": {
+              "id": "openai-gpt-6-2-pricing",
+              "title": "OpenAI API Standard, Batch, Fast and Ultrafast pricing",
+              "url": "https://developers.openai.com/api/docs/pricing",
+              "verified_on": "2026-12-15"
+            },
+            "context_tokens": null,
+            "note": "标准 API 未缓存价。输入超过 27.2 万 Token 时，整次请求按长上下文价格计费。缓存、工具和处理档位另计。",
             "valid_until": null
           }
         }
@@ -402,98 +406,7 @@
               "id": "glm-pricing",
               "title": "Z.ai official USD API pricing",
               "url": "https://docs.z.ai/guides/overview/pricing",
-              "verified_on": "2026-10-08"
-            },
-            "context_tokens": null,
-            "note": null,
-            "valid_until": null
-          }
-        },
-        {
-          "rank": 2,
-          "model_id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "reason": "有官方能力说明或相邻任务证据，对应任务：测试设计",
-          "resources": {
-            "access": "verify_account_access",
-            "input_modalities": [
-              "text",
-              "image",
-              "video"
-            ],
-            "context_tokens": 1000000,
-            "tool_calling": true,
-            "open_weights": true,
-            "price_applies": true
-          },
-          "price": {
-            "input": 0.15,
-            "output": 0.5,
-            "max_input_tokens": 1000000,
-            "scope": "Official Z.ai uncached API token prices in USD per million; excludes cached input, storage, web-search fees and Coding Plan subscriptions."
-          },
-          "price_reference": {
-            "status": "available",
-            "text": "$0.15 / $0.5 (输入长度 ≤1,000,000 tokens)",
-            "currency": "USD",
-            "unit": "per_million_tokens",
-            "tiers": [
-              {
-                "max_input_tokens": 1000000,
-                "input": 0.15,
-                "output": 0.5
-              }
-            ],
-            "source": {
-              "id": "glm-pricing",
-              "title": "Z.ai official USD API pricing",
-              "url": "https://docs.z.ai/guides/overview/pricing",
-              "verified_on": "2026-10-08"
-            },
-            "context_tokens": null,
-            "note": null,
-            "valid_until": null
-          }
-        },
-        {
-          "rank": 3,
-          "model_id": "claude-opus-5-5",
-          "name": "Claude Opus 5.5",
-          "reason": "有官方能力说明或相邻任务证据，对应任务：测试设计；已计入社区评价，可查看评分及来源",
-          "resources": {
-            "access": "verify_account_access",
-            "input_modalities": [
-              "text",
-              "image"
-            ],
-            "context_tokens": 1000000,
-            "tool_calling": true,
-            "open_weights": false,
-            "price_applies": true
-          },
-          "price": {
-            "input": 4,
-            "output": 20,
-            "max_input_tokens": 200000,
-            "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
-          },
-          "price_reference": {
-            "status": "available",
-            "text": "$4 / $20 (输入长度 ≤1,000,000 tokens)",
-            "currency": "USD",
-            "unit": "per_million_tokens",
-            "tiers": [
-              {
-                "max_input_tokens": 1000000,
-                "input": 4,
-                "output": 20
-              }
-            ],
-            "source": {
-              "id": "claude-pricing",
-              "title": "Claude API official pricing",
-              "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-              "verified_on": "2026-10-08"
+              "verified_on": "2026-12-15"
             },
             "context_tokens": null,
             "note": null,

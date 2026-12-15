@@ -79,7 +79,7 @@ def compile_project(project_path, output, today=None, language=None):
     today = today or date.today()
     project_path, output = Path(project_path).resolve(), Path(output).resolve()
     project = read_json(project_path)
-    data = load_data()
+    data = load_data(as_of=today)
     batches = validate_project(project, data)
     preference = language if language is not None else project.get('language', project.get('constraints', {}).get('language'))
     language = resolve_language(preference, project['goal'],

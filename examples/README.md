@@ -1,13 +1,17 @@
 # Worked examples
 
-These examples describe recommendation behavior, not paid cross-model evaluations.
-The current model in fixtures is a declared hypothetical value, not inferred
-from the assistant running the skill. Use `--as-of 2026-10-08` for the historical examples, and
-`--as-of 2026-10-14` for Argon, `--as-of 2026-10-27` for Kimi K3.1 and
-`--as-of 2026-11-13` for Carbon, Hydrogen and Fable 5.2. The Neon example uses
-`--as-of 2026-11-20` and the Astra audio example uses `--as-of 2026-12-14`.
-Omit the date for current advice. Reproduce the original
-October outputs, including the saved handoffs, from the [previous snapshot](https://github.com/ylv01/prompt-harbor/tree/4851e016b37f11b6c427835fec20792e00ea0307).
+Start with the [book page](book-page.json) from the README. The user has three
+models and is already working in Gemini 4 Neon. Check how the highest-ranked
+candidate relates to the separate advice about switching.
+
+```sh
+python skills/promptharbor/scripts/harbor.py recommend --job examples/book-page.json --as-of 2026-12-15
+```
+
+Use `--language en` for English output or omit `--as-of` for a current query.
+For older examples, use the date shown in each saved output. October examples
+that reference previously removed models can be reproduced from the
+[October catalog archive](https://github.com/ylv01/prompt-harbor/tree/4851e016b37f11b6c427835fec20792e00ea0307).
 
 ## One question
 
@@ -65,8 +69,8 @@ running costs are separate.
 GPT-6.1 Sol and Claude Opus 5.5. Its [saved Chinese output](argon-output.zh-CN.md)
 uses the 2026-10-14 snapshot and includes task-specific evidence, community scores,
 price references and switching advice. Run with `--as-of 2026-10-14` to reproduce
-it. The older frontend and library handoff outputs retain their dated October 8
-examples; their results have not been relabeled as new evaluations.
+it. On December 15, Google started routing Argon requests to Carbon. The current
+catalog excludes Argon as a separate candidate. [Google's notice](https://aistudio.google.com/docs/models/gemini-4-argon)
 
 `kimi31.json` compares a visual design/reference-reproduction brief using
 Kimi K3.1 Pro, Kimi K3 and Gemini 4 Argon. The [saved Chinese output](kimi31-output.zh-CN.md)
@@ -93,8 +97,7 @@ accept audio input. [Chinese audio output](gpt63-astra-audio-output.zh-CN.md)
 ## A whole engineering project
 
 ```sh
-python skills/promptharbor/scripts/project.py compile \
-  --project examples/library-system/project.json --out out/library-handoffs
+python skills/promptharbor/scripts/project.py compile --project examples/library-system/project.json --out out/library-handoffs --as-of 2026-12-15
 ```
 
 Open `out/library-handoffs/PLAN.md`. Copy each complete prompt in `prompts/` into

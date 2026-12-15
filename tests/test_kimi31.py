@@ -33,7 +33,7 @@ def selection(result):
 
 class Kimi31Tests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
         self.model = next(m for m in self.data['models']['models'] if m['id'] == MODEL)
         self.sources = {s['id']: s for s in self.data['sources']['sources']}
         self.rows = [e for e in self.data['evidence']['evidence'] if e['model_id'] == MODEL]

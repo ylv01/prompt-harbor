@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "coverage": "Task-specific curated catalog with community research for every listed model. Feature support and editorial report scores are separate from benchmark measurements.",
   "models": [
     {
@@ -9,7 +9,7 @@
       "provider": "OpenAI",
       "source_id": "openai-sol-6-1",
       "status": "available",
-      "verified_on": "2026-10-08",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -33,7 +33,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "openai-sol-6-1-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 272000,
@@ -54,7 +54,7 @@
       "provider": "OpenAI",
       "source_id": "openai-luna",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -69,13 +69,14 @@
         "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
       },
       "notes": [
-        "Account access, region and tool environment must be checked separately."
+        "Account access, region and tool environment must be checked separately.",
+        "Text and image input with up to 128,000 output tokens. Responses supports tools. Chat Completions function calling requires reasoning effort set to none."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "openai-luna-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 272000,
@@ -96,7 +97,7 @@
       "provider": "Anthropic",
       "source_id": "claude-models",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -111,13 +112,13 @@
         "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
       },
       "notes": [
-        "Account access, region and tool environment must be checked separately."
+        "Long-running coding and knowledge work. Claude API default effort is medium. Text and image input, text output, 1M context and up to 128K output tokens. Tools depend on the host."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "claude-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -133,7 +134,7 @@
       "provider": "Anthropic",
       "source_id": "claude-models",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -148,13 +149,13 @@
         "scope": "Standard uncached API text tokens; excludes reasoning volume, tool fees, discounts and regional tiers."
       },
       "notes": [
-        "Account access, region and tool environment must be checked separately."
+        "Focused code changes, analysis and content creation. Claude API default effort is high. Text and image input, text output, 1M context and up to 128K output tokens. Tools depend on the host."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "claude-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -170,7 +171,7 @@
       "provider": "Google",
       "source_id": "gemini-docs",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -182,16 +183,16 @@
       "open_weights": false,
       "price_usd_per_million": null,
       "notes": [
-        "Price source is separate (gemini-launch); no price admitted from the capability-only source."
+        "The stable Gemini API model supports text, image, video, audio and PDF input with text output. Input is limited to 1,048,576 tokens, output to 65,536. Google lists $0.75/$3.75 through December 31, 2026 and $1.50/$7.50 from January 1, 2027."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "gemini-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
-            "max_input_tokens": 1000000,
+            "max_input_tokens": 1048576,
             "input": 0.75,
             "output": 3.75
           }
@@ -207,9 +208,9 @@
       "id": "deepseek-v4.1-flash",
       "name": "DeepSeek-V4.1-Flash",
       "provider": "DeepSeek",
-      "source_id": "deepseek-card",
+      "source_id": "deepseek-1214-card",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -219,13 +220,13 @@
       "open_weights": true,
       "price_usd_per_million": null,
       "notes": [
-        "Open weights do not imply laptop suitability. Verify serving precision, hardware, license and API alias."
+        "The hosted model deepseek-flash now serves V4.1-Flash-1214. Check the revision when running local weights. The API supports text, images and tool calls in a 1M-token window."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "deepseek-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -245,27 +246,34 @@
       "provider": "Qwen",
       "source_id": "qwen-card",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "context_tokens": 262144,
       "tool_calling": true,
       "open_weights": true,
       "price_usd_per_million": null,
       "notes": [
-        "Native context recorded; extended context needs a separate serving configuration and quality test."
+        "The model accepts text, images and video. Native context is 262,144 tokens. Extended or hosted 1M context depends on the deployment."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
-        "source_id": "qwen-card",
-        "verified_on": "2026-09-29",
-        "tiers": [],
+        "source_id": "qwen3.8-27b-model-studio",
+        "verified_on": "2026-12-15",
+        "tiers": [
+          {
+            "max_input_tokens": 262144,
+            "input": 0.5,
+            "output": 3
+          }
+        ],
         "notes": {
-          "en": "Hosting provider or local running cost varies; open weights do not mean free inference.",
-          "zh-CN": "价格取决于托管平台或本地运行成本；开放权重不等于免费推理。"
+          "en": "Alibaba Cloud Model Studio international list price (Singapore), shown through the native context limit. Beijing and self-hosting costs differ.",
+          "zh-CN": "阿里云百炼国际部署（新加坡）目录价，展示范围截至模型原生上下文上限。北京地域和本地运行成本另计。"
         }
       }
     },
@@ -275,7 +283,7 @@
       "provider": "Moonshot AI",
       "source_id": "kimi-card",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -286,16 +294,16 @@
       "open_weights": true,
       "price_usd_per_million": null,
       "notes": [
-        "Kimi K3 has its own weights license. Native video support and deployment-specific frame limits require verification."
+        "Kimi K3 has downloadable weights under its own license. The API accepts images and uploaded video. Check the frame limits of the selected runtime."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "kimi-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
-            "max_input_tokens": 1000000,
+            "max_input_tokens": 1048576,
             "input": 3,
             "output": 15
           }
@@ -305,10 +313,10 @@
     {
       "id": "grok-4.7",
       "name": "Grok 4.7",
-      "provider": "SpaceXAI",
+      "provider": "SpaceXSI",
       "source_id": "grok-docs",
       "status": "available",
-      "verified_on": "2026-09-29",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -329,7 +337,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "grok-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 200000,
@@ -354,7 +362,7 @@
       "provider": "Xiaomi",
       "source_id": "mimo-v2.6-pro-official",
       "status": "available",
-      "verified_on": "2026-09-30",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -381,7 +389,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "mimo-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -401,7 +409,7 @@
       "provider": "Xiaomi",
       "source_id": "mimo-v2.6-flash-official",
       "status": "available",
-      "verified_on": "2026-09-30",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -428,7 +436,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "mimo-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -448,7 +456,7 @@
       "provider": "Xiaomi",
       "source_id": "mimo-v2.6-pro-ultraspeed-official",
       "status": "available",
-      "verified_on": "2026-09-30",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -465,17 +473,17 @@
         "scope": "Official overseas pay-as-you-go uncached API tokens; USD per million. Excludes search fees, cache, reasoning volume. This tier does not support batch API."
       },
       "notes": [
-        "UltraSpeed is a separate serving tier of the open-weight Pro checkpoint, not a separate released checkpoint or independently measured benchmark model.",
+        "UltraSpeed serves the Pro checkpoint at a distinct hosted endpoint. Use results measured on this endpoint for latency comparisons.",
         "The underlying Pro weights are open, but the exact UltraSpeed hosted serving tier has no separately downloadable checkpoint. For local deployment choose Pro or Flash; UltraSpeed speed claims do not transfer to local serving.",
         "Its advertised up-to-20x output speed is a vendor claim, not an end-to-end task latency guarantee. Do not copy Pro benchmark scores into an UltraSpeed measured-result row.",
-        "Official Chinese model page lists all four inputs; English page currently shows only text despite its omni-modal capability heading. Chinese page and API capability table are used here.",
+        "Xiaomi lists text, image, audio and video input on the Chinese and English model pages.",
         "Official pricing: https://mimo.mi.com/docs/en-US/price/pay-as-you-go"
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "mimo-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -495,7 +503,7 @@
       "provider": "Z.ai",
       "source_id": "glm-5.3-docs",
       "status": "available",
-      "verified_on": "2026-10-08",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text"
       ],
@@ -520,7 +528,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "glm-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -536,7 +544,7 @@
       "provider": "Z.ai",
       "source_id": "glm-5.3-flash-docs",
       "status": "available",
-      "verified_on": "2026-10-08",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -562,7 +570,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "glm-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -578,7 +586,7 @@
       "provider": "Anthropic",
       "source_id": "haiku-5-5-docs",
       "status": "available",
-      "verified_on": "2026-10-08",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -601,7 +609,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "claude-pricing",
-        "verified_on": "2026-10-08",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 100000,
@@ -621,8 +629,8 @@
       "name": "Gemini 4 Argon",
       "provider": "Google",
       "source_id": "gemini-4-argon-docs",
-      "status": "available",
-      "verified_on": "2026-10-14",
+      "status": "retired",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -634,27 +642,17 @@
       "open_weights": false,
       "price_usd_per_million": null,
       "notes": [
-        "Stable API id gemini-4-argon is publicly documented from October 13; the September 30 announcement initially covered restricted Fairwind access. Paid API access is available; Google's pricing page excludes the Free tier and Google AI Pro plan. Consumer rollout and account availability need separate checking.",
-        "Input, thinking and output share 1048576 tokens. Default synchronous output is capped at 65536; larger outputs require background execution or client-side continuation and consume the remaining shared window. This is not 1M input plus a separate 1M output.",
-        "Text, image, video, audio and PDF inputs; text output only. PDF is a file input format rather than a separate modality. Default thinking is medium, with low and high available. Computer use is Preview; tools, grounding and code execution need a configured environment.",
-        "Standard uncached API reference is $2 input / $10 output per million tokens through 2026-11-30, then $4 / $20 from 2026-12-01. Output charges include thinking. This dated display-only price does not supply a numeric budget-filter quote. Cache, batch, flex, priority and search charges differ."
+        "Google discontinued direct Argon serving on December 15, 2026. Gemini API requests to gemini-4-argon route to gemini-4-carbon and are billed at Carbon rates. Historical Argon tests apply to the original model only."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "gemini-4-argon-pricing",
-        "verified_on": "2026-10-14",
-        "tiers": [
-          {
-            "max_input_tokens": 1048576,
-            "input": 2,
-            "output": 10
-          }
-        ],
-        "valid_until": "2026-11-30",
+        "verified_on": "2026-12-15",
+        "tiers": [],
         "notes": {
-          "en": "Introductory standard API tariff through 2026-11-30; $4 / $20 from 2026-12-01. Output includes thinking; input, thinking and output share one context window.",
-          "zh-CN": "标准 API 优惠价截至 2026-11-30；2026-12-01 起为 $4 / $20。输出含思考 token，输入、思考与输出共享一个上下文窗口。"
+          "en": "Requests to this retired ID are billed at Carbon rates.",
+          "zh-CN": "原型号已停止服务，转发请求按 Carbon 费率计费。"
         }
       }
     },
@@ -664,7 +662,7 @@
       "provider": "Moonshot AI",
       "source_id": "kimi-k3.1-pro-docs",
       "status": "available",
-      "verified_on": "2026-10-27",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -672,7 +670,7 @@
       ],
       "context_tokens": 1048576,
       "tool_calling": true,
-      "open_weights": false,
+      "open_weights": true,
       "price_usd_per_million": {
         "input": 2,
         "output": 10,
@@ -680,7 +678,7 @@
         "scope": "Official standard uncached Kimi API USD per million tokens; separate cache write/read, tool and tax charges excluded."
       },
       "notes": [
-        "Public API id kimi-k3.1-pro; launched October 23. Full weights are promised by November 4, 2026, but were not downloadable at this check; local-only routing must exclude it.",
+        "Public API ID kimi-k3.1-pro. [Model weights](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main) are available for self-hosting. Check licensing, hardware capacity and the chosen runtime.",
         "Native text, image and video input; no verified native audio input. Tools and structured output require configured integrations. API access needs a successful top-up of at least $1; Kimi Code subscriptions are separate.",
         "Context is 1048576 tokens. Thinking is always enabled; reasoning_effort accepts low, high and max (default max). max_completion_tokens defaults to 131072 and supports up to 1048576, subject to the context budget.",
         "Base input/output is $2/$10 per million tokens across context lengths; cached input is $0.20. Cache writes are a separate TTL-dependent billing category, not an extra input charge on the same tokens. Recheck endpoint pricing and actual reasoning-token usage."
@@ -689,7 +687,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "kimi-k3.1-pro-pricing",
-        "verified_on": "2026-10-27",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1048576,
@@ -709,7 +707,7 @@
       "provider": "Google",
       "source_id": "gemini-4-carbon-docs",
       "status": "available",
-      "verified_on": "2026-11-13",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -719,29 +717,33 @@
       "context_tokens": 1048576,
       "tool_calling": true,
       "open_weights": false,
-      "price_usd_per_million": null,
+      "price_usd_per_million": {
+        "input": 4,
+        "output": 20,
+        "max_input_tokens": 1048576,
+        "scope": "Standard paid Gemini API, uncached USD per million tokens. Output includes thinking. Cache, tools and special tiers are billed separately."
+      },
       "notes": [
         "Stable API id gemini-4-carbon; paid public API access opened November 10 after restricted October 28 Fairwind access. Consumer and agent-product entitlements differ; specialized Fairwind cyber results do not establish public-API behavior.",
         "Input, thinking and output share 1048576 tokens. Default synchronous output is 65536; larger outputs require long decode/background execution or continuation and remaining context space.",
-        "Text, image, video, audio and PDF inputs; text output. Tools, computer use and structured output require configured integrations. Thinking defaults to medium and supports low, medium and high.",
-        "Standard API input/output reference is $2/$10 per million tokens through 2026-11-30, then announced $4/$20 from December 1. Thinking is billed as output. This temporary display reference is not a numeric budget-filter quote; caching, tools and service tiers differ."
+        "Text, image, video, audio, PDF, Office and OpenDocument inputs; text output. Tools, computer use and structured output require configured integrations. Thinking defaults to medium and supports low, medium and high.",
+        "Standard uncached input/output is $4/$20 per million tokens. The introductory rate ended on November 30, 2026. Tool and cache charges are separate."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "gemini-4-carbon-pricing",
-        "verified_on": "2026-11-13",
-        "valid_until": "2026-11-30",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1048576,
-            "input": 2,
-            "output": 10
+            "input": 4,
+            "output": 20
           }
         ],
         "notes": {
-          "en": "Introductory standard API price through 2026-11-30; announced $4/$20 from December 1. Output includes thinking; all tokens share one context window.",
-          "zh-CN": "标准 API 优惠价截至 2026-11-30；官方宣布 12 月 1 日起为 $4/$20。输出含思考，输入、思考和输出共享窗口。"
+          "en": "Standard paid API. Thinking counts toward billed output.",
+          "zh-CN": "标准付费 API，思考 token 计入输出。"
         }
       }
     },
@@ -751,7 +753,7 @@
       "provider": "Google",
       "source_id": "gemini-4-hydrogen-docs",
       "status": "available",
-      "verified_on": "2026-11-13",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -770,14 +772,14 @@
       "notes": [
         "GA API model gemini-4-hydrogen released November 12. Cloud classifies it as a short-term GA release with at least 45 days retirement notice. Free and paid API access exist; consumer selection and account quotas differ.",
         "Input, thinking, tool calls and final output share 1048576 tokens. Foreground output is limited to 65536 per segment; longer decode requires background execution or continuation and remaining window space.",
-        "Text, image, audio, video and supported document inputs; text output only. Thinking levels are low, medium, high (default) and xhigh. Tools, grounding and computer use require a configured environment; Live API is not supported.",
+        "Text, image, audio, video and document inputs (PDF, Office and OpenDocument); text output only. Thinking levels are low, medium, high (default) and xhigh. Tools, grounding and computer use require a configured environment; Live API is not supported.",
         "Standard input/output is $1.50/$7.50 per million tokens, flat across context lengths; no introductory expiry is stated. A free tier is rate-limited, not a guarantee of free production capacity. Cache and search charges differ."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "gemini-4-hydrogen-pricing",
-        "verified_on": "2026-11-13",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1048576,
@@ -797,7 +799,7 @@
       "provider": "Anthropic",
       "source_id": "fable-5-2-docs",
       "status": "available",
-      "verified_on": "2026-11-13",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -821,7 +823,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "fable-5-2-pricing",
-        "verified_on": "2026-11-13",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1000000,
@@ -841,7 +843,7 @@
       "provider": "Google",
       "source_id": "gemini-4-neon-docs",
       "status": "available",
-      "verified_on": "2026-11-20",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image",
@@ -860,14 +862,14 @@
       "notes": [
         "Google released the stable gemini-4-neon on November 18, 2026. The Gemini API has paid access only. Gemini app and Antigravity access depends on account and subscription.",
         "The 1,048,576-token window is shared by input, thinking, tool calls and final output. Default synchronous output is limited to 65,536 tokens. Background long decode can use the remaining window.",
-        "Accepts text, images, audio, video and PDF, with text output. Thinking levels are low, medium, high (default) and xhigh. Function calling, search and computer use require the appropriate environment. Live API is unavailable.",
+        "Accepts text, images, audio, video, PDF, Office and OpenDocument, with text output. Thinking levels are low, medium, high (default) and xhigh. Function calling, search and computer use require the appropriate environment. Live API is unavailable.",
         "Standard input/output pricing is $3/$15 per million tokens at all context lengths. Implicit cached input is $0.15 per million. The listed rates have no stated promotion expiry."
       ],
       "price_reference": {
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "gemini-4-neon-pricing",
-        "verified_on": "2026-11-20",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 1048576,
@@ -887,7 +889,7 @@
       "provider": "OpenAI",
       "source_id": "openai-gpt-6-2-sol",
       "status": "available",
-      "verified_on": "2026-11-20",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -910,7 +912,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "openai-gpt-6-2-pricing",
-        "verified_on": "2026-11-20",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 272000,
@@ -935,7 +937,7 @@
       "provider": "OpenAI",
       "source_id": "openai-gpt-6-2-astra",
       "status": "available",
-      "verified_on": "2026-11-20",
+      "verified_on": "2026-12-15",
       "input_modalities": [
         "text",
         "image"
@@ -958,7 +960,7 @@
         "currency": "USD",
         "unit": "per_million_tokens",
         "source_id": "openai-gpt-6-2-pricing",
-        "verified_on": "2026-11-20",
+        "verified_on": "2026-12-15",
         "tiers": [
           {
             "max_input_tokens": 272000,

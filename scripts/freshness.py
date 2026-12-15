@@ -7,10 +7,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'skills/promptharbor/scripts'))
-from harbor import audit, load_data, validate
+from harbor import audit, catalog_at, load_data, validate
 
 
 def generate_report(data, today):
+    data = catalog_at(data, today)
     validate(data)
     report = audit(data, today)
     report['sources_due'] = [
@@ -49,6 +50,7 @@ def evidence_reason(evidence, data, today):
 
 def markdown_summary(report, data):
     today = date.fromisoformat(report['as_of'])
+    data = catalog_at(data, today)
     sources = {s['id']: s for s in data['sources']['sources']}
     evidence = {e['id']: e for e in data['evidence']['evidence']}
     groups = [
@@ -96,7 +98,7 @@ def main(argv=None):
     parser.add_argument('--github-actions', action='store_true', help='Emit a workflow warning for a nonempty queue.')
     args = parser.parse_args(argv)
     try:
-        data = load_data()
+        data = load_data(as_of=args.as_of)
         report = generate_report(data, args.as_of)
         text = json.dumps(report, ensure_ascii=True, indent=2) + '\n'
         if args.output:

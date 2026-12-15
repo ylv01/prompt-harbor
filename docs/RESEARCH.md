@@ -1,4 +1,32 @@
-# Research log · 2026-09-29
+# Research log
+
+## December 15, 2026 review
+
+The latest [coverage matrix](COVERAGE.md) separates original frontend design,
+reference-based implementation and repository work. Arena uses pairwise
+preferences. For a reference image, inspect the generated page against the
+requested viewport. For repository work, check the tool harness before
+interpreting the weighted score or pass rate.
+[Frontend](https://arena.ai/leaderboard/code/webdev/frontend) ·
+[Image-to-WebDev](https://arena.ai/leaderboard/code/image-to-webdev) ·
+[FrontierCode 2.0](https://cognition.com/frontiercode)
+
+Two reports illustrate why community scores belong to a task. Better Stack
+favored Kimi K3 on a developer landing page. Kingy's separate K3 patch trial
+had interruptions and failed checks. Both observations remain visible in the
+[Kimi K3 report](COMMUNITY.md#kimi-k3).
+
+New data includes preference ratings for creative writing, kernel-checked
+Lean proofs, and weighted partial credit for company filing research.
+Quant-Arena contributes direct factor research evidence and adjacent support
+for backtest implementation. Its sealed 2024 evaluation leaves leakage review
+and replication on a different market to the user’s own test.
+[Writing](https://arena.ai/leaderboard/chat/text/creative-writing) ·
+[Autoform-Hard](https://www.vals.ai/benchmarks/autoform_hard) ·
+[Finance Agent v2.1](https://www.vals.ai/benchmarks/fabv2-1) ·
+[Quant-Arena](https://arxiv.org/html/2610.30113v1)
+
+## Project origins · September 29, 2026
 
 The design began with ordinary-prompt model advice and was extended to
 user-mediated project handoffs with a persistent main-window integrator.

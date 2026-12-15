@@ -23,7 +23,7 @@ HAS_CHINESE = re.compile(r'[\u3400-\u9fff]')
 
 class LanguageTests(unittest.TestCase):
     def setUp(self):
-        self.data = harbor.load_data()
+        self.data = harbor.load_data(as_of=NOW)
         self.sample = ROOT / 'examples/library-system/project.json'
         self.project = harbor.read_json(self.sample)
 

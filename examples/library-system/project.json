@@ -74,8 +74,6 @@
         "classification_method": "host_semantic",
         "tools_required": true
       },
-      "recommended_model": "claude-opus-5-5",
-      "assignment_reason": "仓库实现有供应商测评可参考；数据库与本项目业务规则仍需独立验收，不声称它是数据库领域冠军。",
       "depends_on": [
         "database"
       ],

@@ -8,23 +8,23 @@
 
 | 排名 | 模型 | 适合本任务的依据 | 价格参考 |
 |---|---|---|---|
-| 1 | **GPT-6 Astra** (`gpt-6-astra`) | 有匹配该任务的独立评测，对应任务：前端实现；已计入社区评价，可查看评分及来源 | $10 / $50 (输入长度 ≤272,000 tokens); $20 / $75 (输入长度 >272,000–≤1,050,000 tokens)<br>[价格来源](https://developers.openai.com/api/docs/models/gpt-6-astra) · 2026-10-08 |
-| 2 | **Claude Opus 5.5** (`claude-opus-5-5`) | 有匹配该任务的独立评测，对应任务：前端实现 | $4 / $20 (输入长度 ≤1,000,000 tokens)<br>[价格来源](https://platform.claude.com/docs/en/about-claude/pricing) · 2026-10-08 |
-| 3 | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | 有匹配该任务的独立评测，对应任务：前端实现 | $2 / $10 (输入长度 ≤1,000,000 tokens)<br>[价格来源](https://platform.claude.com/docs/en/about-claude/pricing) · 2026-10-08 |
+| 1 | **GPT-6.3 Astra** (`gpt-6.3-astra`) | Arena 为 GPT-6.3 Astra（Max）记录的前端偏好分为 1,993，页面显示区间为 ±25，有 1,314 票。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) · 社区 8.0/10（置信度低） | $8 / $40 (输入长度 ≤272,000 tokens); $16 / $60 (输入长度 >272,000–≤922,000 tokens) · 标准文本 Token 未缓存价。输入超过 27.2 万 Token 时，整次请求按长上下文费率计费。音频每分钟约计费 1,200 个输入 Token。视频处理、工具和服务档位会影响费用。<br>[价格来源](https://developers.openai.com/api/docs/pricing) · 2026-12-14 |
+| 2 | **Claude Opus 5.5** (`claude-opus-5-5`) | Claude Opus 5.5 (Max) 在 Frontend 分项的人类偏好评分为 1,863。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) | $4 / $20 (输入长度 ≤1,000,000 tokens)<br>[价格来源](https://platform.claude.com/docs/en/about-claude/pricing) · 2026-12-15 |
+| 3 | **Claude Fable 5.2** (`claude-fable-5-2`) | Claude Fable 5.2 (xHigh) 在 Frontend 分项的人类偏好评分为 1,859。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) · 社区 7.5/10（置信度低） | $8 / $40 (输入长度 ≤1,000,000 tokens) · 标准 API 单价；Fast 模式为 $16/$80，缓存、批处理、工具及区域计价另有规则。<br>[价格来源](https://platform.claude.com/docs/en/about-claude/pricing) · 2026-12-15 |
 
 价格参考：标准文本 API 非缓存输入 / 输出单价，单位为美元 / 百万 tokens。仅供对比，不改变推荐权重；订阅、本地部署、音频、图像、工具及缓存费用需单独确认。
 
-- 1. **GPT-6 Astra** (`gpt-6-astra`): 有匹配该任务的独立评测，对应任务：前端实现；已计入社区评价，可查看评分及来源. 来源: [Arena WebDev overall snapshot](https://arena.ai/leaderboard/code), [Astra built the author’s portfolio](https://www.najam.pk/blog/gpt-6-astra-review), [Arena WebDev Overall — October 7, 2026](https://arena.ai/leaderboard/code/webdev)
-- 2. **Claude Opus 5.5** (`claude-opus-5-5`): 有匹配该任务的独立评测，对应任务：前端实现. 来源: [Arena WebDev overall snapshot](https://arena.ai/leaderboard/code), [Arena WebDev Overall — October 7, 2026](https://arena.ai/leaderboard/code/webdev)
-- 3. **Claude Sonnet 5.5** (`claude-sonnet-5-5`): 有匹配该任务的独立评测，对应任务：前端实现. 来源: [Claude Sonnet 5.5 release evaluation](https://www.anthropic.com/claude-sonnet-5-5), [Arena WebDev Overall — October 7, 2026](https://arena.ai/leaderboard/code/webdev)
+- 1. **GPT-6.3 Astra** (`gpt-6.3-astra`): Arena 为 GPT-6.3 Astra（Max）记录的前端偏好分为 1,993，页面显示区间为 ±25，有 1,314 票。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) · 社区 8.0/10（置信度低）. 来源: [WebDev Arena · Frontend, December 13](https://arena.ai/leaderboard/code/webdev/frontend), [Kingy audits the files behind 30 Astra completion claims](https://kingy.ai/blog/gpt-6-3-astra-30-job-completion-test/)
+- 2. **Claude Opus 5.5** (`claude-opus-5-5`): Claude Opus 5.5 (Max) 在 Frontend 分项的人类偏好评分为 1,863。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend). 来源: [WebDev Arena · Frontend, December 13](https://arena.ai/leaderboard/code/webdev/frontend)
+- 3. **Claude Fable 5.2** (`claude-fable-5-2`): Claude Fable 5.2 (xHigh) 在 Frontend 分项的人类偏好评分为 1,859。 [独立评测](https://arena.ai/leaderboard/code/webdev/frontend) · 社区 7.5/10（置信度低）. 来源: [Claude Fable 5.2: five coding tests with internet blocked](https://www.gekkode.com/en/intelligence-artificielle/claude-fable-5-2-review/), [WebDev Arena · Frontend, December 13](https://arena.ai/leaderboard/code/webdev/frontend)
 
 实际使用的模型由用户选择。无论选择哪个候选，都应遵循同一份接口契约和验收标准。
 
 ## 各模型的适用限制
 
-- **GPT-6 Astra** (`gpt-6-astra`): 需另行核查账号权限、地区和工具环境。
-- **Claude Opus 5.5** (`claude-opus-5-5`): 需另行核查账号权限、地区和工具环境。
-- **Claude Sonnet 5.5** (`claude-sonnet-5-5`): 需另行核查账号权限、地区和工具环境。
+- **GPT-6.3 Astra** (`gpt-6.3-astra`): 2026 年 12 月 11 日发布。支持文本、图像和音频输入，输出文本。原生音频可通过 Responses API 使用。视频分析需要在支持的集成中启用 Responses API 的视频理解工具。 总上下文为 105 万 Token，最多输入 92.2 万 Token、输出 12.8 万 Token。OpenAI 公布的知识截止日期为 2026 年 5 月 18 日。 固定推理档位为 low、medium、high、xhigh 和 max。持久推理是 Responses API 的独立模式。支持函数调用，具体工具取决于集成环境。Fast 模式单独计费。 短上下文的标准缓存输入价为每百万 Token 0.40 美元。原生音频每分钟占约 600 个上下文 Token，计费约 1,200 个输入 Token。视频费用取决于工具实际读取的画面和音频。 在 ChatGPT Work 和 Codex 使用 Standard 速度时，Plus、Pro 和含 Work/Codex 用量的 Business 席位，其 GPT-6.3 Astra 套餐内可用量约为同套餐 GPT-6.2 Astra 的 3 倍。实际可完成的任务数随工作量而变。[套餐用量说明](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)。
+- **Claude Opus 5.5** (`claude-opus-5-5`): 适用于长时编程和知识工作。Claude API 默认推理档位为 medium。可输入文本和图像，输出文本，支持 100 万 token 上下文和最多 12.8 万 token 输出。工具取决于宿主环境。
+- **Claude Fable 5.2** (`claude-fable-5-2`): 11 月 9 日开放，正式型号为 claude-fable-5-2；Fable 面向一般客户，与需要验证资格的 Mythos 5.2 分开记录。支持文本与图片输入，仅输出文本；工具需要宿主配置。 上下文为 1M token，最大输出 128K；自适应思考始终开启。API 默认 high，Claude 应用和 Claude Code 默认 medium；支持 low、medium、high、xhigh、max。 标准 API 在 1M 上下文内每百万输入/输出为 $8/$40；Fast 模式为 $16/$80。缓存、批处理、工具和区域规则另计；API 单价不能代表订阅额度或整项任务成本。 部分公布评测包含回退模型；关闭保护机制的 Mythos 专属结果不能归于 Fable。提高推理档位不保证分数提高，也可能显著增加耗时和成本。
 
 ## 项目目标
 
