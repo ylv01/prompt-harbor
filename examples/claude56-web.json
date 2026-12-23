@@ -1,0 +1,14 @@
+{
+  "prompt": "我能用 Claude Sonnet 5.6 和 Opus 5.6。给图书详情页做一个能打星、提交书评、刷新后还能看到结果的网页。先用哪个模型实现？",
+  "language": "zh-CN",
+  "tasks": [
+    "software.frontend"
+  ],
+  "classification_method": "host_semantic",
+  "available_models": [
+    "claude-sonnet-5-6",
+    "claude-opus-5-6"
+  ],
+  "tools_required": true,
+  "context_tokens": 30000
+}

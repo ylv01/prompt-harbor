@@ -1,6 +1,6 @@
 # Community task ratings
 
-Snapshot **2026-12-15**. The table counts current reports for eligible models. Each model section lists its search date and original sources.
+Snapshot **2026-12-23**. The table counts current reports for eligible models. Each model section lists its search date and original sources.
 
 A score out of 10 describes how well the model handled a specific reported task. A **proxy** draws only on reports about related tasks. Each independent origin gets one vote. Reports outside their review window remain visible below with a historical label.
 See the [rating rubric and weighting rules](../skills/promptharbor/references/community.md).
@@ -19,7 +19,7 @@ See the [rating rubric and weighting rules](../skills/promptharbor/references/co
 | MiMo-V2.6-Pro | `agent.workflow` **5.5** · `software.algorithm` **7.0** | 2 |
 | MiMo-V2.6-Flash | `agent.long` **2.5** (proxy) · `agent.workflow` **7.0** · `software.algorithm` **7.0** · `software.terminal` **2.5** | 3 |
 | MiMo-V2.6-Pro-UltraSpeed | `software.algorithm` **7.0** · `software.frontend` **4.5** · `software.frontend.fidelity` **4.5** | 2 |
-| GLM-5.3 | `software.algorithm` **7.5** · `software.debug` **7.5** (proxy) | 1 |
+| GLM-5.3 | No current reports | 0 |
 | GLM-5.3-Flash | `agent.long` **3.0** · `software.algorithm` **7.5** · `software.debug` **7.5** (proxy) · `software.frontend` **6.5** · `software.frontend.design` **6.5** (proxy) · `software.repo` **3.0** (proxy) · `software.terminal` **3.0** | 3 |
 | Claude Haiku 5.5 | `data.extract` **6.9** | 2 |
 | Gemini 4 Argon | Outside the current candidate pool | 0 |
@@ -31,6 +31,8 @@ See the [rating rubric and weighting rules](../skills/promptharbor/references/co
 | GPT-6.2 Sol | `agent.workflow` **6.5** · `software.algorithm` **7.5** · `software.frontend` **7.0** · `software.frontend.design` **7.0** · `vision.spatial` **7.5** | 4 |
 | GPT-6.2 Astra | `agent.long` **4.5** · `software.frontend` **7.5** · `software.frontend.design` **7.5** (proxy) · `vision.spatial` **7.5** | 3 |
 | GPT-6.3 Astra | `agent.long` **5.5** · `audio.understand` **7.5** · `data.spreadsheet` **8.0** · `software.frontend` **8.0** · `writing.edit` **6.5** | 4 |
+| Claude Sonnet 5.6 | `context.retrieve` **8.0** · `data.analysis` **4.5** · `software.algorithm` **8.0** · `software.frontend` **8.0** · `software.frontend.design` **7.0** · `writing.professional` **7.5** | 4 |
+| Claude Opus 5.6 | `context.retrieve` **8.0** · `data.analysis` **8.0** · `software.algorithm` **8.0** · `software.frontend` **6.5** · `software.frontend.design` **8.0** · `writing.professional` **7.5** | 4 |
 
 ## GPT-6.1 Sol
 
@@ -900,10 +902,8 @@ Rechecked a dated nine-function Python test. Recent general user impressions lac
 
 Queries: `"GLM 5.3" "I tested" coding`; `"GLM 5.3" daily driver debugging frontend`; `"GLM 5.3" long roleplay voice drift`; `"GLM 5.3" coding failed review`; `"GLM-5.3" Python hidden tests review site:datallmlab.com`; `"GLM-5.3" coding review November 2026 site:reddit.com/r/ZaiGLM`
 
-- `software.algorithm`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
-- `software.debug`: **7.5/10**, low confidence, proxy mapping, 1 origin(s).
 
-### [GLM-5.3: nine executed Python functions, retained run aggregates](https://www.datallmlab.com/blog/glm-5-3-review.html)
+### [GLM-5.3: nine executed Python functions, retained run aggregates](https://www.datallmlab.com/blog/glm-5-3-review.html) · historical
 
 **7.5/10** · positive · artifact_report · low confidence. Author: Kevin Fan.
 Reported: 2026-08-22 · first seen: 2026-10-08 · assessed: 2026-10-08.
@@ -1675,3 +1675,197 @@ Parrott reports that Astra asked useful questions during three essay collaborati
 **Rating reason:** Useful questions and responsiveness to feedback are relevant to iterative editing. The report offers a narrow, subjective voice assessment.
 
 **Limits:** One writer’s perception of voice, without published before-and-after drafts, a blinded grader or standardized settings in the public account.
+
+## Claude Sonnet 5.6
+
+Search: 2026-12-23 · status: reviewed
+
+Four sources covered interactive pages, programming exercises and office work. Six web builds ran immediately. One CSV output lost a contact and overstated the row count.
+
+Queries: `"Sonnet 5.6" "Opus 5.6" Claude hands-on tested code reddit December 2026`; `"Sonnet 5.6" "Opus 5.6" 我用 测试 实测 代码 结果 前端 评测 中文 12月`; `"Sonnet 5.6" "Opus 5.6" 试了 文档 实测 报告 亲测 2026 年 12 月`; `"Sonnet 5.6" Anthropic 实测 编程 Claude 代码 体验`
+
+- `context.retrieve`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `data.analysis`: **4.5/10**, low confidence, direct mapping, 1 origin(s).
+- `software.algorithm`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend.design`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
+- `writing.professional`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Six single-prompt web builds at low effort](https://ruocco.it/news/claude-opus-5-6-vs-sonnet-5-6-six-jobs-real-bill/)
+
+**8/10** · positive · artifact_report · low confidence. Author: Vito Ruocco.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend`. Proxy tasks: None.
+
+All six interactive builds ran on the first submission, including the sequencer and driving demo.
+
+**Rating reason:** All six worked without a repair, which supports first-pass implementation on this small sample.
+
+**Limits:** Six selected creative briefs, one attempt each. The author published the outputs. We did not rerun them.
+
+Artifacts: [artifact 1](https://ruocco.it/ai-demos/opus-5-6-vs-sonnet-5-6-vs-opus-5-5-real-bill/).
+
+### [Four SVG and Canvas prototypes in Claude Code](https://jishuzhan.net/article/2135215264387665921)
+
+**7/10** · mixed · artifact_report · low confidence. Author: ZzT.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend.design`. Proxy tasks: None.
+
+The watch layout and interactive prototypes worked, although the illustrated coffee cup clipped through the beak.
+
+**Rating reason:** The prototypes were usable. A visible overlap reduced confidence in the final polish.
+
+**Limits:** The article shows screenshots. A single reviewer judged visual detail without a reference-matching rubric.
+
+Artifacts: [artifact 1](https://jishuzhan.net/article/2135215264387665921).
+
+### [Parser and cache checks at different API effort levels](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback)
+
+**8/10** · positive · firsthand · low confidence. Author: Aleksei Aleinikov.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.algorithm`. Proxy tasks: None.
+
+The expression parser passed 35 hidden checks and the TTL cache passed 22 in both runs at each tested effort.
+
+**Rating reason:** Repeated checks support reliable handling of these bounded programming exercises.
+
+**Limits:** Two small problems. The hidden checks are private. Separate counting puzzles are outside this assessment.
+
+### [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+
+**4.5/10** · mixed · artifact_report · low confidence. Author: AI for Mortals Staff.
+Reported: 2026-12-21 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `data.analysis`. Proxy tasks: None.
+
+The first CSV omitted a contact and reported 158 rows while returning 145. The second matched all 146 expected rows.
+
+**Rating reason:** The omission and incorrect total make a separate count essential despite a successful second attempt.
+
+**Limits:** One contact list with email-based deduplication. The full input and answer key were unavailable for replication.
+
+Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).
+
+### [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+
+**8/10** · positive · artifact_report · low confidence. Author: AI for Mortals Staff.
+Reported: 2026-12-21 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `context.retrieve`. Proxy tasks: None.
+
+Both runs answered all five questions about the 48-page NIST AI Risk Management Framework and correctly identified the absence of penalties.
+
+**Rating reason:** The reviewer checked quotations against the document and found no invented text.
+
+**Limits:** One public document with five questions. This does not test recall throughout a million-token context.
+
+Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).
+
+### [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+
+**7.5/10** · positive · artifact_report · low confidence. Author: AI for Mortals Staff.
+Reported: 2026-12-21 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `writing.professional`. Proxy tasks: None.
+
+Both replies reconciled the rescheduled workshop, gave the correct weekday and answered practical questions from the six-message thread.
+
+**Rating reason:** The drafts resolved the calendar inconsistency and retained the requested logistics.
+
+**Limits:** One workshop thread. Review recipients and commitments before sending any draft.
+
+Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).
+
+## Claude Opus 5.6
+
+Search: 2026-12-23 · status: reviewed
+
+Four sources covered interactive pages, programming exercises and office work. A browser build required repair. Both CSV outputs reconciled.
+
+Queries: `"Sonnet 5.6" "Opus 5.6" Claude hands-on tested code reddit December 2026`; `"Sonnet 5.6" "Opus 5.6" 我用 测试 实测 代码 结果 前端 评测 中文 12月`; `"Sonnet 5.6" "Opus 5.6" 试了 文档 实测 报告 亲测 2026 年 12 月`; `"Opus 5.6" Claude coding review tested new model reddit`
+
+- `context.retrieve`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `data.analysis`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.algorithm`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend`: **6.5/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend.design`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `writing.professional`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Six single-prompt web builds at low effort](https://ruocco.it/news/claude-opus-5-6-vs-sonnet-5-6-six-jobs-real-bill/)
+
+**6.5/10** · mixed · artifact_report · low confidence. Author: Vito Ruocco.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend`. Proxy tasks: None.
+
+Five of six web builds ran as delivered. The author repaired a black screen in the castle scene and published both versions.
+
+**Rating reason:** Most builds worked, but the blank screen required a manual fix before the scene could be used.
+
+**Limits:** Six selected creative briefs, one attempt each. The author published the outputs. We did not rerun them.
+
+Artifacts: [artifact 1](https://ruocco.it/ai-demos/opus-5-6-vs-sonnet-5-6-vs-opus-5-5-real-bill/).
+
+### [Four SVG and Canvas prototypes in Claude Code](https://jishuzhan.net/article/2135215264387665921)
+
+**8/10** · positive · artifact_report · low confidence. Author: ZzT.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend.design`. Proxy tasks: None.
+
+The author found the illustrated props well placed and highlighted the watch face, gear train and motion details.
+
+**Rating reason:** The reported layering and coordinated motion support visual prototyping across several elements.
+
+**Limits:** The article shows screenshots. A single reviewer judged visual detail without a reference-matching rubric.
+
+Artifacts: [artifact 1](https://jishuzhan.net/article/2135215264387665921).
+
+### [Parser and cache checks at different API effort levels](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback)
+
+**8/10** · positive · firsthand · low confidence. Author: Aleksei Aleinikov.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.algorithm`. Proxy tasks: None.
+
+The expression parser passed 35 hidden checks and the TTL cache passed 22 in both runs at each tested effort.
+
+**Rating reason:** Repeated checks support reliable handling of these bounded programming exercises.
+
+**Limits:** Two small problems. The hidden checks are private. Separate counting puzzles are outside this assessment.
+
+### [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+
+**8/10** · positive · artifact_report · low confidence. Author: AI for Mortals Staff.
+Reported: 2026-12-21 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `data.analysis`. Proxy tasks: None.
+
+Both runs returned all 146 unique contacts from 172 rows and matched the answer key cell by cell.
+
+**Rating reason:** Both cleaned files passed the cell checks and the row totals reconciled.
+
+**Limits:** One contact list with email-based deduplication. The full input and answer key were unavailable for replication.
+
+Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).
+
+### [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+
+**8/10** · positive · artifact_report · low confidence. Author: AI for Mortals Staff.
+Reported: 2026-12-21 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `context.retrieve`. Proxy tasks: None.
+
+Both runs answered all five questions about the 48-page NIST AI Risk Management Framework and correctly identified the absence of penalties.
+
+**Rating reason:** The reviewer checked quotations against the document and found no invented text.
+
+**Limits:** One public document with five questions. This does not test recall throughout a million-token context.
+
+Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).
+
+### [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+
+**7.5/10** · positive · artifact_report · low confidence. Author: AI for Mortals Staff.
+Reported: 2026-12-21 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `writing.professional`. Proxy tasks: None.
+
+Both replies reconciled the rescheduled workshop, gave the correct weekday and answered practical questions from the six-message thread.
+
+**Rating reason:** The drafts resolved the calendar inconsistency and retained the requested logistics.
+
+**Limits:** One workshop thread. Review recipients and commitments before sending any draft.
+
+Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).

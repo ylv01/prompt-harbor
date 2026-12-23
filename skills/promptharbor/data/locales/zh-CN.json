@@ -2056,6 +2056,248 @@
       "setting": "9 月 14 日更新的文章用 PostgreSQL 任务队列的产品需求对比了三款模型，并展示了页面截图。",
       "limitations": "一位评测者、一份需求，未披露推理档位和浏览器测试细节。页面只给出文章更新日。",
       "rating_rationale": "作者指出了具体设计与交互细节。单次主观比较对其他布局的参考有限。"
+    },
+    "claude-sonnet-5-6-api": {
+      "claim": "Anthropic 将目标明确的数据分析、内容起草和工具使用列为典型场景。",
+      "setting": "Claude API，任务范围明确，工具由宿主提供。",
+      "limitations": "请依据原始记录、事实或工具状态逐项复核。官方未给出成功率。"
+    },
+    "claude-sonnet-5-6-frontiercode": {
+      "claim": "在 Claude Code 的 xhigh 档位下，FrontierCode 2.0 的合并就绪度加权得分为 52.1%。",
+      "setting": "Cognition 评估了全部 132 道题。单独统计的通过率为 56.5%。",
+      "limitations": "榜单展示各型号观测到的最佳档位，记录日期早于公开发布一天。未说明回退情况。"
+    },
+    "claude-sonnet-5-6-snorkel-build": {
+      "claim": "Snorkel 的多组件开发子集中，44%（44/99）的尝试同时通过正确性与代码质量检查。",
+      "setting": "使用 high 档位，每题三次。从两款模型均有完整结果的 81 题中选取该类 33 题。",
+      "limitations": "环境错误使 19 题被排除。Snorkel 认为两款总体表现相近，子集的小幅差距不足以下结论。执行框架与回退细节未披露。"
+    },
+    "claude-sonnet-5-6-snorkel-fix": {
+      "claim": "Snorkel 的排查与修复子集中，26%（37/144）的尝试同时通过正确性与代码质量检查。",
+      "setting": "使用 high 档位，每题三次。从两款模型均有完整结果的 81 题中选取该类 48 题。",
+      "limitations": "环境错误使 19 题被排除。Snorkel 认为两款总体表现相近，子集的小幅差距不足以下结论。执行框架与回退细节未披露。"
+    },
+    "claude-sonnet-5-6-multimodal": {
+      "claim": "在带截图的 JavaScript 缺陷修复任务中，50% 的补丁通过了项目测试。",
+      "setting": "使用 max 档位和离线 mini-swe-agent，覆盖 11 个仓库，每题一次，同时提供问题描述和截图。",
+      "limitations": "测试针对截图辅助排错，无法说明新页面的视觉还原度。榜单未列出逐题回退次数。"
+    },
+    "claude-sonnet-5-6-vibe": {
+      "claim": "在 OpenHands 环境中，Vibe Code Bench 网页应用功能测试的平均得分为 83.29%。",
+      "setting": "high 档位，沙箱可联网，每题最多 5 小时或 1,000 轮。流程内每个界面步骤都成功才算通过。",
+      "limitations": "自动化流程检查功能行为。视觉设计和截图还原度需另测。回退频率未知。"
+    },
+    "claude-sonnet-5-6-ioi": {
+      "claim": "IOI v2 三届算法竞赛的平均得分为 89.5%。",
+      "setting": "max 档位，离线 OpenCode 和 C++20。每届 6 题，提交前无法查看隐藏测试。",
+      "limitations": "子任务可获部分分数。旧版执行框架在作答中提供反馈，两版结果不可直接比较。单次回退情况未知。"
+    },
+    "claude-sonnet-5-6-terminal": {
+      "claim": "Terminal-Bench 4.1 平均通过率为 62.63%，允许回退，198 次运行中有 12 次触发拦截。",
+      "setting": "high 档位，Mini-SWE-agent 对 66 题各运行三次。必须通过该题全部验证。",
+      "limitations": "Vals 将旧型号回退后完成的任务也计入成绩。分数反映实际调用链的表现，详见 [Vals 档位与回退分析](https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation)。"
+    },
+    "claude-sonnet-5-6-science": {
+      "claim": "Terminal-Bench-Science 的 70 个科研计算任务中，55.71% 通过了全部检查。",
+      "setting": "max 档位，在 mini-swe-agent 中只使用 bash 工具。每道沙箱任务计一次有效结果。",
+      "limitations": "服务或环境故障允许重试。回退次数未知。更换执行框架或取多次平均可能改变结果。"
+    },
+    "claude-sonnet-5-6-mechanism": {
+      "claim": "在 MysteryMechanism 的隐藏测试中，63.06% 的候选函数通过验证。",
+      "setting": "max 档位，离线终端。给定两个观测值和 d 个变量，最多再做 2d+1 次实验以推断关系式。",
+      "limitations": "恢复已知函数只能间接反映提出新假设的能力。回退次数未知。"
+    },
+    "claude-sonnet-5-6-lean": {
+      "claim": "Autoform-Hard 的 56 道 Lean 证明题中有 43 道获通过（76.79%）。",
+      "setting": "max 档位，使用 Lean 4 和 Mathlib。每题一次，上限 3 小时和 200 美元，由独立内核重放证明。",
+      "limitations": "这是筛选过的高难度子集。榜单日期早于公开发布一天。单次运行日期与回退次数未知。"
+    },
+    "claude-sonnet-5-6-filings": {
+      "claim": "Finance Agent v2.1 财报研究任务的加权得分为 65.01%。",
+      "setting": "high 档位，使用 EDGAR、网页搜索、页面解析、信息检索、计算器和历史价格六种工具，每题两小时。",
+      "limitations": "关键项出错则整题零分，其他项可得部分分数。结果无法证明交易策略有效。回退次数未知。"
+    },
+    "claude-sonnet-5-6-excel": {
+      "claim": "在金融 Excel 工作簿测试中，EMB v1.1 得分为 76%。",
+      "setting": "high 档位。Vals 逐格核对模板，按数值、公式和呈现质量评估从零搭建的模型。",
+      "limitations": "估值假设需单独审核。总分的小幅差距不足以下结论。具体工具配置和回退次数未披露。"
+    },
+    "claude-sonnet-5-6-legal": {
+      "claim": "在 Legal Research Bench v2 美国法律研究任务中，51.92% 的回答满足全部必要条件。",
+      "setting": "high 档位，使用判例、网络和文档检索。由模型按律师编写的标准评分。",
+      "limitations": "范围限于美国法。应由专业人士核实适用辖区、法律依据和引文。回退次数未知。"
+    },
+    "claude-sonnet-5-6-desktop": {
+      "claim": "在 CUA-bench Work 桌面操作测试中，42.1% 的任务完成了全部验收项。",
+      "setting": "max 档位。Valkyrie 在离线 Ubuntu 桌面提供截图和键鼠操作，每题最多 20 小时。",
+      "limitations": "禁用脚本，基础设施故障可重试一次。结果受所选应用影响。回退次数未知。"
+    },
+    "claude-sonnet-5-6-benchcad": {
+      "claim": "Anthropic 报告 BenchCAD 2.1 在启用工具时得分为 82%。",
+      "setting": "厂商发布评测，采用报告中的最高推理档位并开启工具。",
+      "limitations": "发布表未列出逐次工具使用和回退细节。请在自己的图纸上独立核验空间约束。"
+    },
+    "claude-sonnet-5-6-workflows": {
+      "claim": "Anthropic 列出的 AutomationBench 1.5 业务流程得分为 50%。",
+      "setting": "发布时对工具型业务流程的比较，采用报告中的最高推理档位。",
+      "limitations": "表中没有逐次工具或回退记录。请在自己的集成环境核验权限和最终状态。"
+    },
+    "claude-sonnet-5-6-community-web": {
+      "claim": "六个交互网页首次交付均可运行，包括音序器和驾驶演示。",
+      "setting": "Claude Code 的 low 档位，禁用工具和联网。每个网页只发一条需求，由作者在浏览器中检查。",
+      "limitations": "六个精选创意任务，每题一次。作者公开了产物，本项目未独立复跑。",
+      "rating_rationale": "六个网页都无需返工，支持其在这组小样本中的首次实现表现。"
+    },
+    "claude-sonnet-5-6-community-prototype": {
+      "claim": "手表布局和交互原型表现良好，但插画里咖啡杯与鸟喙穿模。",
+      "setting": "Claude Code v2.1.354，medium 档位，禁用工具。四个 SVG 和 Canvas 任务均一次生成，作者用无头浏览器和源码检查结果。",
+      "limitations": "文章提供截图。视觉细节由一位作者判断，没有对照原稿的还原度量表。",
+      "rating_rationale": "原型可用，但明显的重叠问题影响了画面完整性。"
+    },
+    "claude-sonnet-5-6-community-algorithm": {
+      "claim": "在每个受测推理档位的两轮运行中，表达式解析器通过 35 个隐藏测试，带过期时间的缓存通过 22 个。",
+      "setting": "公开 API，测试档位为 medium, high, max，每道编程题各两次。",
+      "limitations": "只有两个小型编程问题，隐藏测试未公开。另测的计数题未计入本项。",
+      "rating_rationale": "多次通过检查，说明在这两道范围明确的编程题上表现稳定。"
+    },
+    "claude-sonnet-5-6-community-csv": {
+      "claim": "第一次遗漏一名联系人，实际给出 145 行却报告 158 行。第二次正确给出全部 146 行。",
+      "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
+      "limitations": "仅测一份按邮箱去重的联系人列表，未提供完整输入和答案供复跑。",
+      "rating_rationale": "虽然第二次正确，但第一次漏行且自报总数不符，必须单独核对数量。"
+    },
+    "claude-sonnet-5-6-community-retrieval": {
+      "claim": "针对 48 页的 NIST 人工智能风险管理框架，两次均答对全部五个问题，并指出文中没有处罚规定。",
+      "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
+      "limitations": "只测了一份公开文档和五个问题，无法推断百万 token 上下文的全段召回率。",
+      "rating_rationale": "作者逐一核对引文，未发现编造内容。"
+    },
+    "claude-sonnet-5-6-community-email": {
+      "claim": "两次回复都理清了培训改期后的日期和星期，并解答了六封邮件中的实际问题。",
+      "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
+      "limitations": "仅测试一个培训邮件串。发送草稿前仍需核对收件人和承诺事项。",
+      "rating_rationale": "草稿解决了日期冲突，保留了必要的会务信息。"
+    },
+    "claude-opus-5-6-api": {
+      "claim": "Anthropic 列举了持续数小时的代码修改、复杂系统工程和知识工作。",
+      "setting": "Claude API，工具和上下文由宿主提供。",
+      "limitations": "上下文上限无法说明检索准确率、交接质量或无人值守的完成率。"
+    },
+    "claude-opus-5-6-frontiercode": {
+      "claim": "在 Claude Code 的 xhigh 档位下，FrontierCode 2.0 的合并就绪度加权得分为 57.6%。",
+      "setting": "Cognition 评估了全部 132 道题。单独统计的通过率为 62.3%。",
+      "limitations": "榜单展示各型号观测到的最佳档位，记录日期早于公开发布一天。未说明回退情况。"
+    },
+    "claude-opus-5-6-snorkel-build": {
+      "claim": "Snorkel 的多组件开发子集中，42%（42/99）的尝试同时通过正确性与代码质量检查。",
+      "setting": "使用 high 档位，每题三次。从两款模型均有完整结果的 81 题中选取该类 33 题。",
+      "limitations": "环境错误使 19 题被排除。Snorkel 认为两款总体表现相近，子集的小幅差距不足以下结论。执行框架与回退细节未披露。"
+    },
+    "claude-opus-5-6-snorkel-fix": {
+      "claim": "Snorkel 的排查与修复子集中，24%（34/144）的尝试同时通过正确性与代码质量检查。",
+      "setting": "使用 high 档位，每题三次。从两款模型均有完整结果的 81 题中选取该类 48 题。",
+      "limitations": "环境错误使 19 题被排除。Snorkel 认为两款总体表现相近，子集的小幅差距不足以下结论。执行框架与回退细节未披露。"
+    },
+    "claude-opus-5-6-multimodal": {
+      "claim": "在带截图的 JavaScript 缺陷修复任务中，61.67% 的补丁通过了项目测试。",
+      "setting": "使用 max 档位和离线 mini-swe-agent，覆盖 11 个仓库，每题一次，同时提供问题描述和截图。",
+      "limitations": "测试针对截图辅助排错，无法说明新页面的视觉还原度。榜单未列出逐题回退次数。"
+    },
+    "claude-opus-5-6-vibe": {
+      "claim": "在 OpenHands 环境中，Vibe Code Bench 网页应用功能测试的平均得分为 80.47%。",
+      "setting": "high 档位，沙箱可联网，每题最多 5 小时或 1,000 轮。流程内每个界面步骤都成功才算通过。",
+      "limitations": "自动化流程检查功能行为。视觉设计和截图还原度需另测。回退频率未知。"
+    },
+    "claude-opus-5-6-ioi": {
+      "claim": "IOI v2 三届算法竞赛的平均得分为 94.44%。",
+      "setting": "max 档位，离线 OpenCode 和 C++20。每届 6 题，提交前无法查看隐藏测试。",
+      "limitations": "子任务可获部分分数。旧版执行框架在作答中提供反馈，两版结果不可直接比较。单次回退情况未知。"
+    },
+    "claude-opus-5-6-terminal": {
+      "claim": "Terminal-Bench 4.1 平均通过率为 67.17%，允许回退，198 次运行中有 26 次触发拦截。",
+      "setting": "high 档位，Mini-SWE-agent 对 66 题各运行三次。必须通过该题全部验证。",
+      "limitations": "Vals 将旧型号回退后完成的任务也计入成绩。分数反映实际调用链的表现，详见 [Vals 档位与回退分析](https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation)。"
+    },
+    "claude-opus-5-6-science": {
+      "claim": "Terminal-Bench-Science 的 70 个科研计算任务中，71.43% 通过了全部检查。",
+      "setting": "max 档位，在 mini-swe-agent 中只使用 bash 工具。每道沙箱任务计一次有效结果。",
+      "limitations": "服务或环境故障允许重试。回退次数未知。更换执行框架或取多次平均可能改变结果。"
+    },
+    "claude-opus-5-6-mechanism": {
+      "claim": "在 MysteryMechanism 的隐藏测试中，59.46% 的候选函数通过验证。",
+      "setting": "max 档位，离线终端。给定两个观测值和 d 个变量，最多再做 2d+1 次实验以推断关系式。",
+      "limitations": "恢复已知函数只能间接反映提出新假设的能力。回退次数未知。"
+    },
+    "claude-opus-5-6-lean": {
+      "claim": "Autoform-Hard 的 56 道 Lean 证明题中有 41 道获通过（73.21%）。",
+      "setting": "max 档位，使用 Lean 4 和 Mathlib。每题一次，上限 3 小时和 200 美元，由独立内核重放证明。",
+      "limitations": "这是筛选过的高难度子集。榜单日期早于公开发布一天。单次运行日期与回退次数未知。"
+    },
+    "claude-opus-5-6-filings": {
+      "claim": "Finance Agent v2.1 财报研究任务的加权得分为 67.9%。",
+      "setting": "high 档位，使用 EDGAR、网页搜索、页面解析、信息检索、计算器和历史价格六种工具，每题两小时。",
+      "limitations": "关键项出错则整题零分，其他项可得部分分数。结果无法证明交易策略有效。回退次数未知。"
+    },
+    "claude-opus-5-6-excel": {
+      "claim": "在金融 Excel 工作簿测试中，EMB v1.1 得分为 76.48%。",
+      "setting": "high 档位。Vals 逐格核对模板，按数值、公式和呈现质量评估从零搭建的模型。",
+      "limitations": "估值假设需单独审核。总分的小幅差距不足以下结论。具体工具配置和回退次数未披露。"
+    },
+    "claude-opus-5-6-legal": {
+      "claim": "在 Legal Research Bench v2 美国法律研究任务中，58.65% 的回答满足全部必要条件。",
+      "setting": "high 档位，使用判例、网络和文档检索。由模型按律师编写的标准评分。",
+      "limitations": "范围限于美国法。应由专业人士核实适用辖区、法律依据和引文。回退次数未知。"
+    },
+    "claude-opus-5-6-desktop": {
+      "claim": "在 CUA-bench Work 桌面操作测试中，45% 的任务完成了全部验收项。",
+      "setting": "max 档位。Valkyrie 在离线 Ubuntu 桌面提供截图和键鼠操作，每题最多 20 小时。",
+      "limitations": "禁用脚本，基础设施故障可重试一次。结果受所选应用影响。回退次数未知。"
+    },
+    "claude-opus-5-6-benchcad": {
+      "claim": "Anthropic 报告 BenchCAD 2.1 在启用工具时得分为 91.4%。",
+      "setting": "厂商发布评测，采用报告中的最高推理档位并开启工具。",
+      "limitations": "发布表未列出逐次工具使用和回退细节。请在自己的图纸上独立核验空间约束。"
+    },
+    "claude-opus-5-6-workflows": {
+      "claim": "Anthropic 列出的 AutomationBench 1.5 业务流程得分为 63%。",
+      "setting": "发布时对工具型业务流程的比较，采用报告中的最高推理档位。",
+      "limitations": "表中没有逐次工具或回退记录。请在自己的集成环境核验权限和最终状态。"
+    },
+    "claude-opus-5-6-community-web": {
+      "claim": "六个网页中有五个交付后即可运行。作者修复了城堡场景的黑屏，并公开了修复前后的两个版本。",
+      "setting": "Claude Code 的 low 档位，禁用工具和联网。每个网页只发一条需求，由作者在浏览器中检查。",
+      "limitations": "六个精选创意任务，每题一次。作者公开了产物，本项目未独立复跑。",
+      "rating_rationale": "多数网页可用，但黑屏场景必须经人工修复才能使用。"
+    },
+    "claude-opus-5-6-community-prototype": {
+      "claim": "作者认为插画道具位置合理，并肯定了表盘、齿轮联动和运动细节。",
+      "setting": "Claude Code v2.1.354，medium 档位，禁用工具。四个 SVG 和 Canvas 任务均一次生成，作者用无头浏览器和源码检查结果。",
+      "limitations": "文章提供截图。视觉细节由一位作者判断，没有对照原稿的还原度量表。",
+      "rating_rationale": "多个元素的分层与运动配合得当，支持视觉原型设计。"
+    },
+    "claude-opus-5-6-community-algorithm": {
+      "claim": "在每个受测推理档位的两轮运行中，表达式解析器通过 35 个隐藏测试，带过期时间的缓存通过 22 个。",
+      "setting": "公开 API，测试档位为 low, medium, high, xhigh, max，每道编程题各两次。",
+      "limitations": "只有两个小型编程问题，隐藏测试未公开。另测的计数题未计入本项。",
+      "rating_rationale": "多次通过检查，说明在这两道范围明确的编程题上表现稳定。"
+    },
+    "claude-opus-5-6-community-csv": {
+      "claim": "两次均从 172 行中整理出 146 位联系人，逐格核对全部正确。",
+      "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
+      "limitations": "仅测一份按邮箱去重的联系人列表，未提供完整输入和答案供复跑。",
+      "rating_rationale": "两次清理结果均通过逐格核对，行数也一致。"
+    },
+    "claude-opus-5-6-community-retrieval": {
+      "claim": "针对 48 页的 NIST 人工智能风险管理框架，两次均答对全部五个问题，并指出文中没有处罚规定。",
+      "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
+      "limitations": "只测了一份公开文档和五个问题，无法推断百万 token 上下文的全段召回率。",
+      "rating_rationale": "作者逐一核对引文，未发现编造内容。"
+    },
+    "claude-opus-5-6-community-email": {
+      "claim": "两次回复都理清了培训改期后的日期和星期，并解答了六封邮件中的实际问题。",
+      "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
+      "limitations": "仅测试一个培训邮件串。发送草稿前仍需核对收件人和承诺事项。",
+      "rating_rationale": "草稿解决了日期冲突，保留了必要的会务信息。"
     }
   },
   "models": {
@@ -2227,6 +2469,20 @@
         "固定推理档位为 low、medium、high、xhigh 和 max。持久推理是 Responses API 的独立模式。支持函数调用，具体工具取决于集成环境。Fast 模式单独计费。",
         "短上下文的标准缓存输入价为每百万 Token 0.40 美元。原生音频每分钟占约 600 个上下文 Token，计费约 1,200 个输入 Token。视频费用取决于工具实际读取的画面和音频。",
         "在 ChatGPT Work 和 Codex 使用 Standard 速度时，Plus、Pro 和含 Work/Codex 用量的 Business 席位，其 GPT-6.3 Astra 套餐内可用量约为同套餐 GPT-6.2 Astra 的 3 倍。实际可完成的任务数随工作量而变。[套餐用量说明](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)。"
+      ]
+    },
+    "claude-sonnet-5-6": {
+      "notes": [
+        "支持文本和图像输入、文本输出。API 上下文为 100 万 token，最多输出 12.8 万 token。自适应思考始终开启，默认档位为 medium。",
+        "Claude 免费版默认使用 Sonnet 5.6。API 权限和用量限制另计。",
+        "部分请求可能回退到较早的 Claude 型号。请核对实际工具权限和任务用量。"
+      ]
+    },
+    "claude-opus-5-6": {
+      "notes": [
+        "支持文本和图像输入、文本输出。API 上下文为 100 万 token，最多输出 12.8 万 token。自适应思考始终开启，默认档位为 medium。",
+        "请核对组织权限。Claude API 默认要求保留数据 30 天，符合零数据保留条件的组织除外。",
+        "部分请求可能回退到较早的 Claude 型号。请核对实际工具权限和任务用量。"
       ]
     }
   }

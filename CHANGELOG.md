@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.1 — 2026-12-23
+
+- Add Claude Sonnet 5.6 and Opus 5.6 with standard API prices, dated
+  task evaluations and community reports. Keep both 5.5 models available.
+- Prefer a shared direct measurement in the single-task explanation when
+  eligible models have one. Ranking and switching rules are unchanged.
+- Add a Chinese web app example restricted to the two new models.
+
 ## 0.5.0 — 2026-12-15
 
 - Rewrite both READMEs around a mobile book review page, then extend the

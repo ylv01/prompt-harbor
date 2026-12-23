@@ -488,6 +488,46 @@
         "gpt-6.3-astra-community-03",
         "gpt-6.3-astra-community-04"
       ]
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"Sonnet 5.6\" \"Opus 5.6\" Claude hands-on tested code reddit December 2026",
+        "\"Sonnet 5.6\" \"Opus 5.6\" 我用 测试 实测 代码 结果 前端 评测 中文 12月",
+        "\"Sonnet 5.6\" \"Opus 5.6\" 试了 文档 实测 报告 亲测 2026 年 12 月",
+        "\"Sonnet 5.6\" Anthropic 实测 编程 Claude 代码 体验"
+      ],
+      "status": "reviewed",
+      "summary": "Four sources covered interactive pages, programming exercises and office work. Six web builds ran immediately. One CSV output lost a contact and overstated the row count.",
+      "evidence_ids": [
+        "claude-sonnet-5-6-community-web",
+        "claude-sonnet-5-6-community-prototype",
+        "claude-sonnet-5-6-community-algorithm",
+        "claude-sonnet-5-6-community-csv",
+        "claude-sonnet-5-6-community-retrieval",
+        "claude-sonnet-5-6-community-email"
+      ]
+    },
+    {
+      "id": "claude-opus-5-6",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"Sonnet 5.6\" \"Opus 5.6\" Claude hands-on tested code reddit December 2026",
+        "\"Sonnet 5.6\" \"Opus 5.6\" 我用 测试 实测 代码 结果 前端 评测 中文 12月",
+        "\"Sonnet 5.6\" \"Opus 5.6\" 试了 文档 实测 报告 亲测 2026 年 12 月",
+        "\"Opus 5.6\" Claude coding review tested new model reddit"
+      ],
+      "status": "reviewed",
+      "summary": "Four sources covered interactive pages, programming exercises and office work. A browser build required repair. Both CSV outputs reconciled.",
+      "evidence_ids": [
+        "claude-opus-5-6-community-web",
+        "claude-opus-5-6-community-prototype",
+        "claude-opus-5-6-community-algorithm",
+        "claude-opus-5-6-community-csv",
+        "claude-opus-5-6-community-retrieval",
+        "claude-opus-5-6-community-email"
+      ]
     }
   ]
 }

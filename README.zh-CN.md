@@ -3,9 +3,9 @@
 <p align="center"><b>把问题发来，看看手里的模型谁更适合接这项任务。</b></p>
 <p align="center">
   <a href="LICENSE"><img src="assets/badges/license.svg" alt="Apache 2.0 许可证"></a>
-  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="版本 0.5.0"></a>
+  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="版本 0.5.1"></a>
   <a href="skills/promptharbor/SKILL.md"><img src="assets/badges/skill.svg" alt="Agent Skill"></a>
-  <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="模型数据 2026-12-15"></a>
+  <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="模型数据 2026-12-23"></a>
 </p>
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
 
@@ -97,12 +97,12 @@ $promptharbor 帮我选模型。我要核对两份年报里同一项收入为什
 
 ### 模型目录
 
-截至 **2026-12-15**，可供筛选的型号有 **23 款**，共识别 **49 种任务**。每种任务的实测覆盖不同。[任务覆盖表](docs/COVERAGE.md) · [社区评分与原始报告](docs/COMMUNITY.md)
+截至 **2026-12-23**，可供筛选的型号有 **25 款**，共识别 **49 种任务**。每种任务的实测覆盖不同。[任务覆盖表](docs/COVERAGE.md) · [社区评分与原始报告](docs/COMMUNITY.md)
 
 | 提供方 | 型号 |
 |---|---|
 | OpenAI | GPT-6.3 Astra、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Sol、GPT-6 Luna |
-| Anthropic | Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 |
+| Anthropic | Claude Fable 5.2、Opus 5.6、Sonnet 5.6、Opus 5.5、Sonnet 5.5、Haiku 5.5 |
 | Google | Gemini 4 Neon、Carbon、Hydrogen、Gemini 3.8 Flash |
 | Moonshot AI | Kimi K3.1 Pro、Kimi K3 |
 | Xiaomi | MiMo-V2.6-Pro、Flash、Pro-UltraSpeed |
@@ -110,6 +110,8 @@ $promptharbor 帮我选模型。我要核对两份年报里同一项收入为什
 | DeepSeek | DeepSeek-V4.1-Flash（1214） |
 | Alibaba | Qwen3.8-27B |
 | SpaceXSI | Grok 4.7 |
+
+**只在两款 Claude 5.6 之间选呢？** 还是上面的图书详情页，先试 Sonnet，它在[网页功能测试](https://www.vals.ai/benchmarks/vibe-code-v1-1-1)中得分更高。如果要跨文件改造现有代码库，Opus 在[仓库变更评测](https://cognition.com/frontiercode)中更占优。[复现这次推荐](examples/README.md#claude-56)
 
 从 12 月 15 日起，Google 将 Argon 的 API 请求转到 Carbon。旧版 Argon 的评测保留在历史记录中。[Google 变更说明](https://aistudio.google.com/docs/models/gemini-4-argon)
 

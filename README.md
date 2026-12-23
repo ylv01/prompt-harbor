@@ -3,9 +3,9 @@
 <p align="center"><b>Which of the models you already have would you trust with this task?</b></p>
 <p align="center">
   <a href="LICENSE"><img src="assets/badges/license.svg" alt="Apache 2.0 license"></a>
-  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="Version 0.5.0"></a>
+  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="Version 0.5.1"></a>
   <a href="skills/promptharbor/SKILL.md"><img src="assets/badges/skill.svg" alt="Agent Skill"></a>
-  <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="Model data 2026-12-15"></a>
+  <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="Model data 2026-12-23"></a>
 </p>
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a></p>
 
@@ -99,12 +99,12 @@ You can change the suggested model for each part or reuse one across parts. Copy
 
 ### Model catalog
 
-The **December 15, 2026** snapshot has **23 active models** and recognizes **49 tasks**. Evidence coverage varies by task. [Coverage matrix](docs/COVERAGE.md) · [Community ratings and original reports](docs/COMMUNITY.md)
+The **December 23, 2026** snapshot has **25 active models** and recognizes **49 tasks**. Evidence coverage varies by task. [Coverage matrix](docs/COVERAGE.md) · [Community ratings and original reports](docs/COMMUNITY.md)
 
 | Provider | Models |
 |---|---|
 | OpenAI | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6 Luna |
-| Anthropic | Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 |
+| Anthropic | Claude Fable 5.2, Opus 5.6, Sonnet 5.6, Opus 5.5, Sonnet 5.5, Haiku 5.5 |
 | Google | Gemini 4 Neon, Carbon, Hydrogen, Gemini 3.8 Flash |
 | Moonshot AI | Kimi K3.1 Pro, Kimi K3 |
 | Xiaomi | MiMo-V2.6-Pro, Flash, Pro-UltraSpeed |
@@ -112,6 +112,8 @@ The **December 15, 2026** snapshot has **23 active models** and recognizes **49 
 | DeepSeek | DeepSeek-V4.1-Flash (1214) |
 | Alibaba | Qwen3.8-27B |
 | SpaceXSI | Grok 4.7 |
+
+**Choosing between the two Claude 5.6 models?** For the [book page example with just these two candidates](examples/claude56-web.json), Sonnet leads on [web app functionality](https://www.vals.ai/benchmarks/vibe-code-v1-1-1). Opus leads on [repository changes](https://cognition.com/frontiercode). [Run the example](examples/README.md#claude-56)
 
 Google began routing Argon API requests to Carbon on December 15. Historical queries retain the original Argon results. [Google’s migration notice](https://aistudio.google.com/docs/models/gemini-4-argon)
 
