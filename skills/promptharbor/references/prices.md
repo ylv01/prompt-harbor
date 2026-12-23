@@ -69,6 +69,12 @@ using an API key follow API pricing. [Plan usage](https://help.openai.com/en/art
 
 - For GPT-6.3 Astra, a minute of audio uses about 600 context tokens and
   1,200 billable input tokens after its 2× audio multiplier. [Audio pricing and limits](https://developers.openai.com/api/docs/guides/audio-understanding).
+- [Claude Sonnet 5.6](https://platform.claude.com/docs/en/models/sonnet-5-6/overview)
+  costs $2 / $10 and [Claude Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview)
+  costs $4 / $20 per million standard API tokens across the 1M window.
+  Both use adaptive thinking. Total cost depends on tokens consumed.
+  [Anthropic's temporary increase in eligible subscription limits](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+  runs from December 21, 2026 through January 3, 2027 and affects plan usage only.
 - Claude Haiku 5.5 uses $0.10 / $0.50 through 100K input and $0.50 / $2.50 above
   100K, through its 1M context. Other catalog Claude models use standard rates
   across 1M. [Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing).

@@ -1,64 +1,64 @@
 # Task coverage and gaps
 
-On **2026-12-15**, **23** of 24 catalog models passed the default access and freshness checks. The table covers **49 tasks** using **186** of 331 evidence records.
+On **2026-12-23**, **25** of 26 catalog models passed the default access and freshness checks. The table covers **49 tasks** using **222** of 377 evidence records.
 
 Columns separate direct measurements from documented capabilities, related tasks and community reports. The router also checks your inputs, tools, budget and available models. The [full catalog](../skills/promptharbor/data/evidence.json) retains historical records for review.
 
 | Task | Domain / subdomain | Independent measurement | Vendor measurement | Capability / proxy | Community reports |
 |---|---|---|---|---|---|
-| `software.debug` | Software / Maintenance | claude-fable-5-2 | gemini-4-hydrogen, gemini-4-neon | claude-fable-5-2, claude-sonnet-5-5, deepseek-v4.1-flash, gpt-6.1-sol, grok-4.7 | claude-fable-5-2 (mixed), claude-opus-5-5 (positive), gemini-4-neon (positive), glm-5.3 (positive), glm-5.3-flash (positive), kimi-k3 (negative), kimi-k3.1-pro (mixed), qwen3.8-27b (positive) |
-| `software.repo` | Software / Maintenance | claude-fable-5-2, claude-haiku-5-5, claude-opus-5-5, claude-sonnet-5-5, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3, glm-5.3-flash, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, grok-4.7, kimi-k3, kimi-k3.1-pro | claude-fable-5-2, gemini-4-hydrogen, gemini-4-neon | claude-fable-5-2, claude-sonnet-5-5, deepseek-v4.1-flash, gemini-4-hydrogen, glm-5.3, gpt-6.1-sol, grok-4.7, kimi-k3, mimo-v2.6-pro-ultraspeed | claude-opus-5-5 (positive), gemini-3.8-flash (mixed), gemini-3.8-flash (positive), gemini-4-hydrogen (positive), gemini-4-neon (positive), glm-5.3-flash (negative), gpt-6-luna (mixed), kimi-k3 (negative), kimi-k3.1-pro (mixed), qwen3.8-27b (mixed), qwen3.8-27b (positive) |
-| `software.algorithm` | Software / Algorithms | — | — | — | deepseek-v4.1-flash (positive), gemini-4-neon (negative), glm-5.3 (positive), glm-5.3-flash (positive), gpt-6.2-sol (positive), kimi-k3.1-pro (positive), mimo-v2.6-flash (positive), mimo-v2.6-pro (positive), mimo-v2.6-pro-ultraspeed (positive) |
-| `software.frontend` | Software / Interfaces | claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5, gemini-4-carbon, gemini-4-neon, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, kimi-k3.1-pro | — | glm-5.3-flash, gpt-6.2-astra, gpt-6.2-sol | claude-fable-5-2 (mixed), gemini-3.8-flash (mixed), gemini-4-carbon (mixed), gemini-4-carbon (positive), gemini-4-hydrogen (mixed), gemini-4-hydrogen (positive), gemini-4-neon (positive), glm-5.3-flash (mixed), gpt-6.2-astra (positive), gpt-6.2-sol (mixed), gpt-6.3-astra (mixed), grok-4.7 (negative), kimi-k3 (positive), kimi-k3.1-pro (mixed), mimo-v2.6-pro-ultraspeed (mixed) |
+| `software.debug` | Software / Maintenance | claude-fable-5-2, claude-opus-5-6, claude-sonnet-5-6 | gemini-4-hydrogen, gemini-4-neon | claude-fable-5-2, claude-sonnet-5-5, deepseek-v4.1-flash, gpt-6.1-sol, grok-4.7 | claude-fable-5-2 (mixed), claude-opus-5-5 (positive), gemini-4-neon (positive), glm-5.3-flash (positive), kimi-k3 (negative), kimi-k3.1-pro (mixed), qwen3.8-27b (positive) |
+| `software.repo` | Software / Maintenance | claude-fable-5-2, claude-haiku-5-5, claude-opus-5-5, claude-opus-5-6, claude-sonnet-5-5, claude-sonnet-5-6, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3, glm-5.3-flash, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, grok-4.7, kimi-k3, kimi-k3.1-pro | claude-fable-5-2, gemini-4-hydrogen, gemini-4-neon | claude-fable-5-2, claude-sonnet-5-5, deepseek-v4.1-flash, gemini-4-hydrogen, glm-5.3, gpt-6.1-sol, grok-4.7, kimi-k3, mimo-v2.6-pro-ultraspeed | claude-opus-5-5 (positive), gemini-3.8-flash (mixed), gemini-3.8-flash (positive), gemini-4-hydrogen (positive), gemini-4-neon (positive), glm-5.3-flash (negative), gpt-6-luna (mixed), kimi-k3 (negative), kimi-k3.1-pro (mixed), qwen3.8-27b (mixed), qwen3.8-27b (positive) |
+| `software.algorithm` | Software / Algorithms | claude-opus-5-6, claude-sonnet-5-6 | — | — | claude-opus-5-6 (positive), claude-sonnet-5-6 (positive), deepseek-v4.1-flash (positive), gemini-4-neon (negative), glm-5.3-flash (positive), gpt-6.2-sol (positive), kimi-k3.1-pro (positive), mimo-v2.6-flash (positive), mimo-v2.6-pro (positive), mimo-v2.6-pro-ultraspeed (positive) |
+| `software.frontend` | Software / Interfaces | claude-fable-5-2, claude-opus-5-5, claude-opus-5-6, claude-sonnet-5-5, claude-sonnet-5-6, gemini-4-carbon, gemini-4-neon, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | glm-5.3-flash, gpt-6.2-astra, gpt-6.2-sol | claude-fable-5-2 (mixed), claude-opus-5-6 (mixed), claude-sonnet-5-6 (positive), gemini-3.8-flash (mixed), gemini-4-carbon (mixed), gemini-4-carbon (positive), gemini-4-hydrogen (mixed), gemini-4-hydrogen (positive), gemini-4-neon (positive), glm-5.3-flash (mixed), gpt-6.2-astra (positive), gpt-6.2-sol (mixed), gpt-6.3-astra (mixed), grok-4.7 (negative), kimi-k3 (positive), kimi-k3.1-pro (mixed), mimo-v2.6-pro-ultraspeed (mixed) |
 | `software.security` | Software / Security | — | — | — | — |
-| `software.architecture` | Software / Architecture | — | — | glm-5.3 | claude-fable-5-2 (negative) |
-| `software.terminal` | Software / Tools | — | claude-fable-5-2, deepseek-v4.1-flash, gemini-4-hydrogen | — | glm-5.3-flash (negative), mimo-v2.6-flash (negative) |
+| `software.architecture` | Software / Architecture | — | — | claude-opus-5-6, claude-sonnet-5-6, glm-5.3 | claude-fable-5-2 (negative) |
+| `software.terminal` | Software / Tools | claude-opus-5-6, claude-sonnet-5-6 | claude-fable-5-2, deepseek-v4.1-flash, gemini-4-hydrogen | — | glm-5.3-flash (negative), mimo-v2.6-flash (negative) |
 | `software.testing` | Software / Quality | — | — | glm-5.3 | grok-4.7 (negative) |
 | `math.contest` | Mathematics / Problem solving | — | — | claude-fable-5-2 | — |
 | `math.proof` | Mathematics / Proof | — | — | — | — |
-| `math.formal` | Mathematics / Formal verification | claude-fable-5-2, gemini-4-carbon, gemini-4-hydrogen, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | — | — |
+| `math.formal` | Mathematics / Formal verification | claude-fable-5-2, claude-opus-5-6, claude-sonnet-5-6, gemini-4-carbon, gemini-4-hydrogen, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | — | — |
 | `math.numerical` | Mathematics / Computation | — | — | — | — |
-| `finance.filings` | Finance / Fundamental analysis | claude-fable-5-2, claude-haiku-5-5, claude-opus-5-5, claude-sonnet-5-5, gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3, glm-5.3-flash, gpt-6-luna, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, grok-4.7, kimi-k3, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro | — | glm-5.3-flash | — |
-| `finance.valuation` | Finance / Fundamental analysis | — | — | glm-5.3-flash | — |
-| `finance.backtest` | Finance / Quantitative research | — | — | claude-opus-5-5, claude-sonnet-5-5, gemini-3.8-flash, glm-5.3, kimi-k3 | — |
-| `finance.factor` | Finance / Quantitative research | claude-opus-5-5, claude-sonnet-5-5, gemini-3.8-flash, glm-5.3, kimi-k3 | — | — | — |
+| `finance.filings` | Finance / Fundamental analysis | claude-fable-5-2, claude-haiku-5-5, claude-opus-5-5, claude-opus-5-6, claude-sonnet-5-5, claude-sonnet-5-6, gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3, glm-5.3-flash, gpt-6-luna, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, grok-4.7, kimi-k3, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro | — | glm-5.3-flash | — |
+| `finance.valuation` | Finance / Fundamental analysis | — | — | claude-opus-5-6, claude-sonnet-5-6, glm-5.3-flash | — |
+| `finance.backtest` | Finance / Quantitative research | — | — | — | — |
+| `finance.factor` | Finance / Quantitative research | — | — | — | — |
 | `finance.derivatives` | Finance / Quantitative research | — | — | — | — |
-| `science.reasoning` | Science / Domain reasoning | — | — | claude-fable-5-2, gemini-4-hydrogen | — |
-| `science.compute` | Science / Computational research | gemini-4-carbon | claude-fable-5-2, gemini-4-hydrogen | — | — |
+| `science.reasoning` | Science / Domain reasoning | — | — | claude-fable-5-2, claude-opus-5-6, claude-sonnet-5-6, gemini-4-hydrogen | — |
+| `science.compute` | Science / Computational research | claude-opus-5-6, claude-sonnet-5-6, gemini-4-carbon | claude-fable-5-2, gemini-4-hydrogen | — | — |
 | `science.literature` | Science / Literature | — | — | gemini-3.8-flash | — |
-| `science.hypothesis` | Science / Discovery | — | — | — | — |
+| `science.hypothesis` | Science / Discovery | — | — | claude-opus-5-6, claude-sonnet-5-6 | — |
 | `writing.creative` | Writing / Creative | claude-fable-5-2, gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, mimo-v2.6-pro | — | — | — |
 | `writing.edit` | Writing / Editing | — | — | — | gemini-4-neon (positive), gpt-6.3-astra (positive) |
-| `writing.professional` | Writing / Professional | — | — | claude-opus-5-5, claude-sonnet-5-5, glm-5.3-flash, gpt-6.1-sol, grok-4.7 | claude-opus-5-5 (negative), claude-sonnet-5-5 (negative) |
+| `writing.professional` | Writing / Professional | — | — | claude-opus-5-5, claude-sonnet-5-5, claude-sonnet-5-6, glm-5.3-flash, gpt-6.1-sol, grok-4.7 | claude-opus-5-5 (negative), claude-opus-5-6 (positive), claude-sonnet-5-5 (negative), claude-sonnet-5-6 (positive) |
 | `writing.translation` | Writing / Multilingual | — | — | gpt-6-luna | — |
-| `context.retrieve` | Long context / Retrieval | — | gemini-4-neon | gemini-4-neon | qwen3.8-27b (positive) |
-| `context.synthesis` | Long context / Synthesis | — | — | claude-fable-5-2, claude-opus-5-5, gemini-4-neon, glm-5.3-flash, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — |
+| `context.retrieve` | Long context / Retrieval | — | gemini-4-neon | gemini-4-neon | claude-opus-5-6 (positive), claude-sonnet-5-6 (positive), qwen3.8-27b (positive) |
+| `context.synthesis` | Long context / Synthesis | — | — | claude-fable-5-2, claude-opus-5-5, claude-opus-5-6, gemini-4-neon, glm-5.3-flash, gpt-6.3-astra | — |
 | `context.summary` | Long context / Compression | — | — | gpt-6-luna, kimi-k3.1-pro | gemini-3.8-flash (positive) |
-| `agent.workflow` | Agents / Tool use | gemini-4-hydrogen, gemini-4-neon, gpt-6.3-astra | — | claude-fable-5-2, claude-haiku-5-5, claude-sonnet-5-5, gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, grok-4.7, kimi-k3, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed, qwen3.8-27b | gpt-6.1-sol (mixed), gpt-6.2-sol (mixed), mimo-v2.6-flash (positive), mimo-v2.6-pro (mixed), qwen3.8-27b (mixed) |
-| `agent.computer` | Agents / Computer use | — | claude-fable-5-2, deepseek-v4.1-flash, gemini-4-hydrogen | gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3-flash, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — |
-| `agent.long` | Agents / Planning | gpt-6.2-astra, gpt-6.2-sol | — | claude-fable-5-2, claude-opus-5-5, gemini-4-carbon, glm-5.3, gpt-6.3-astra | glm-5.3-flash (negative), gpt-6.2-astra (negative), gpt-6.3-astra (mixed), mimo-v2.6-flash (negative) |
+| `agent.workflow` | Agents / Tool use | gemini-4-hydrogen, gemini-4-neon, gpt-6.3-astra | claude-opus-5-6, claude-sonnet-5-6 | claude-fable-5-2, claude-haiku-5-5, claude-sonnet-5-5, claude-sonnet-5-6, gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra, grok-4.7, kimi-k3, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed, qwen3.8-27b | gpt-6.1-sol (mixed), gpt-6.2-sol (mixed), mimo-v2.6-flash (positive), mimo-v2.6-pro (mixed), qwen3.8-27b (mixed) |
+| `agent.computer` | Agents / Computer use | claude-opus-5-6, claude-sonnet-5-6 | claude-fable-5-2, deepseek-v4.1-flash, gemini-4-hydrogen | gemini-4-carbon, gemini-4-hydrogen, glm-5.3-flash, gpt-6.1-sol, gpt-6.3-astra | — |
+| `agent.long` | Agents / Planning | gpt-6.2-astra, gpt-6.2-sol | — | claude-fable-5-2, claude-opus-5-5, claude-opus-5-6, claude-sonnet-5-6, gemini-4-carbon, glm-5.3, gpt-6.3-astra | glm-5.3-flash (negative), gpt-6.2-astra (negative), gpt-6.3-astra (mixed), mimo-v2.6-flash (negative) |
 | `vision.chart` | Vision / Reasoning | — | claude-fable-5-2, gemini-4-hydrogen | qwen3.8-27b | gemini-3.8-flash (positive) |
-| `vision.document` | Vision / Documents | gemini-4-neon | — | gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3-flash, gpt-6.2-astra, gpt-6.2-sol, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed, qwen3.8-27b | gemini-3.8-flash (positive) |
-| `vision.video` | Vision / Temporal | — | — | gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, glm-5.3-flash, gpt-6.3-astra, kimi-k3, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed, qwen3.8-27b | gemini-3.8-flash (positive) |
-| `vision.spatial` | Vision / Spatial reasoning | — | — | glm-5.3-flash | gpt-6.2-astra (positive), gpt-6.2-sol (positive) |
+| `vision.document` | Vision / Documents | gemini-4-neon | — | gemini-4-carbon, gemini-4-hydrogen, glm-5.3-flash, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed, qwen3.8-27b | gemini-3.8-flash (positive) |
+| `vision.video` | Vision / Temporal | — | — | gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, glm-5.3-flash, gpt-6.3-astra, kimi-k3, kimi-k3.1-pro, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed, qwen3.8-27b | gemini-3.8-flash (positive) |
+| `vision.spatial` | Vision / Spatial reasoning | — | claude-opus-5-6, claude-sonnet-5-6 | glm-5.3-flash | gpt-6.2-astra (positive), gpt-6.2-sol (positive) |
 | `research.web` | Research / Web investigation | — | claude-fable-5-2 | claude-opus-5-5, gemini-3.8-flash | — |
 | `research.facts` | Research / Verification | — | — | claude-fable-5-2, gemini-3.8-flash | — |
-| `data.analysis` | Data / Analysis | gemini-4-hydrogen, gemini-4-neon, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | claude-sonnet-5-5, gemini-3.8-flash | — |
+| `data.analysis` | Data / Analysis | gemini-4-hydrogen, gemini-4-neon, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | claude-sonnet-5-5, claude-sonnet-5-6, gemini-3.8-flash | claude-opus-5-6 (positive), claude-sonnet-5-6 (mixed) |
 | `data.sql` | Data / Querying | gemini-4-hydrogen, gemini-4-neon, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | — | — |
 | `data.extract` | Data / Extraction | — | — | claude-haiku-5-5, gpt-6-luna, kimi-k3, kimi-k3.1-pro | claude-haiku-5-5 (mixed), claude-haiku-5-5 (positive), claude-opus-5-5 (positive), claude-sonnet-5-5 (positive), gemini-3.8-flash (positive), kimi-k3.1-pro (positive) |
-| `data.spreadsheet` | Data / Spreadsheets | — | — | glm-5.3-flash | gpt-6.3-astra (mixed) |
-| `audio.understand` | Audio / Understanding | — | — | gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gpt-6.3-astra, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed | gpt-6.3-astra (positive) |
+| `data.spreadsheet` | Data / Spreadsheets | claude-opus-5-6, claude-sonnet-5-6 | — | glm-5.3-flash | gpt-6.3-astra (mixed) |
+| `audio.understand` | Audio / Understanding | — | — | gemini-3.8-flash, gemini-4-carbon, gemini-4-hydrogen, gpt-6.3-astra, mimo-v2.6-flash, mimo-v2.6-pro, mimo-v2.6-pro-ultraspeed | gpt-6.3-astra (positive) |
 | `education.tutor` | Education / Learning | — | — | gpt-6-luna | — |
-| `professional.legal` | Professional / Legal | gpt-6.2-astra, gpt-6.2-sol | — | — | — |
+| `professional.legal` | Professional / Legal | claude-opus-5-6, claude-sonnet-5-6, gpt-6.2-astra, gpt-6.2-sol | — | — | — |
 | `professional.medical` | Professional / Medical | — | — | — | — |
 | `general.everyday` | General / Everyday | — | — | gpt-6-luna | — |
 | `data.schema` | Data / Database design | — | — | — | — |
-| `software.frontend.design` | Software / Interface design | claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5, gemini-4-carbon, gemini-4-neon, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | gpt-6.2-astra, gpt-6.2-sol, kimi-k3.1-pro | claude-fable-5-2 (mixed), gemini-4-carbon (negative), gemini-4-carbon (positive), gemini-4-hydrogen (mixed), glm-5.3-flash (mixed), gpt-6.2-astra (positive), gpt-6.2-sol (mixed), grok-4.7 (negative), kimi-k3 (positive), kimi-k3.1-pro (mixed), kimi-k3.1-pro (negative) |
+| `software.frontend.design` | Software / Interface design | claude-fable-5-2, claude-opus-5-5, claude-sonnet-5-5, gemini-4-carbon, gemini-4-neon, gpt-6.1-sol, gpt-6.2-astra, gpt-6.2-sol, gpt-6.3-astra | — | gpt-6.2-astra, gpt-6.2-sol | claude-fable-5-2 (mixed), claude-opus-5-6 (positive), claude-sonnet-5-6 (mixed), gemini-4-carbon (negative), gemini-4-carbon (positive), gemini-4-hydrogen (mixed), glm-5.3-flash (mixed), gpt-6.2-astra (positive), gpt-6.2-sol (mixed), grok-4.7 (negative), kimi-k3 (positive), kimi-k3.1-pro (mixed), kimi-k3.1-pro (negative) |
 | `software.frontend.fidelity` | Software / Interface fidelity | claude-opus-5-5, claude-sonnet-5-5, gpt-6.1-sol, kimi-k3.1-pro, mimo-v2.6-flash | — | glm-5.3-flash | claude-fable-5-2 (mixed), gemini-4-carbon (negative), gemini-4-hydrogen (positive), kimi-k3.1-pro (negative), mimo-v2.6-pro-ultraspeed (mixed) |
 
 ## Explicit gaps
 
-`software.security`, `math.proof`, `math.numerical`, `finance.derivatives`, `science.hypothesis`, `professional.medical`, `data.schema`
+`software.security`, `math.proof`, `math.numerical`, `finance.backtest`, `finance.factor`, `finance.derivatives`, `professional.medical`, `data.schema`
 
 These tasks are recognizable even when the catalog cannot establish a winner. Research live evidence, retain a feasible current model as a baseline, or propose a task trial.
 
@@ -282,3 +282,24 @@ These tasks are recognizable even when the catalog cannot establish a winner. Re
 - [Finance Agent v2.1 · company filing research](https://www.vals.ai/benchmarks/fabv2-1) — Vals AI; checked 2026-12-15; publication 2026-12-11.
 - [Quant-Arena · iterative signal research, Table 2](https://arxiv.org/html/2610.30113v1) — Qian et al. / arXiv; checked 2026-12-15; publication 2026-10-21.
 - [Better Stack tests Kimi K3 on a developer landing page](https://betterstack.com/community/guides/ai/kimi-claude-astra-design/) — Better Stack / Stanley Ulili; checked 2026-12-15; publication not established.
+- [Claude Sonnet 5.6 specifications and API pricing](https://platform.claude.com/docs/en/models/sonnet-5-6/overview) — Anthropic; checked 2026-12-23; publication 2026-12-21.
+- [Claude Opus 5.6 specifications and API pricing](https://platform.claude.com/docs/en/models/opus-5-6/overview) — Anthropic; checked 2026-12-23; publication 2026-12-21.
+- [Claude Opus 5.6 and Sonnet 5.6 release evaluations](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Anthropic; checked 2026-12-23; publication 2026-12-21.
+- [FrontierCode 2.0 results for Claude Code at xhigh](https://cognition.com/frontiercode) — Cognition; checked 2026-12-23; publication 2026-12-20.
+- [Senior SWE-Bench results for design and investigation](https://snorkel.ai/blog/claude-opus-5-6-vs-sonnet-5-6/) — Snorkel AI; checked 2026-12-23; publication 2026-12-21.
+- [Claude 5.6 effort settings and fallback analysis](https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation) — Vals AI; checked 2026-12-23; publication 2026-12-22.
+- [Vibe Code Bench v1.1.1 · December 22 board](https://www.vals.ai/benchmarks/vibe-code-v1-1-1) — Vals AI; checked 2026-12-23; publication 2026-12-22.
+- [SWE-bench Multimodal · December 21 board](https://www.vals.ai/benchmarks/swebench-multimodal) — Vals AI; checked 2026-12-23; publication 2026-12-21.
+- [IOI v2 · December 20 board](https://www.vals.ai/benchmarks/ioi) — Vals AI; checked 2026-12-23; publication 2026-12-20.
+- [Terminal-Bench 4.1 · December 22 board](https://www.vals.ai/benchmarks/terminal-bench-4-1) — Vals AI; checked 2026-12-23; publication 2026-12-22.
+- [Terminal-Bench-Science v0.1.0 · December 21 board](https://www.vals.ai/benchmarks/terminal-bench-science) — Vals AI; checked 2026-12-23; publication 2026-12-21.
+- [MysteryMechanism · December 21 board](https://www.vals.ai/benchmarks/mysterymechanism) — Vals AI; checked 2026-12-23; publication 2026-12-21.
+- [Autoform-Hard · December 20 board](https://www.vals.ai/benchmarks/autoform_hard) — Vals AI; checked 2026-12-23; publication 2026-12-20.
+- [Finance Agent v2.1 · December 22 board](https://www.vals.ai/benchmarks/fabv2-1) — Vals AI; checked 2026-12-23; publication 2026-12-22.
+- [Excel Modeling Benchmark v1.1 · December 22 board](https://www.vals.ai/benchmarks/emb-v1-1) — Vals AI; checked 2026-12-23; publication 2026-12-22.
+- [Legal Research Bench v2 · December 22 board](https://www.vals.ai/benchmarks/legal_research) — Vals AI; checked 2026-12-23; publication 2026-12-22.
+- [CUA-bench Work · December 21 board](https://www.vals.ai/benchmarks/cua_work) — Vals AI; checked 2026-12-23; publication 2026-12-21.
+- [Six single-prompt web builds at low effort](https://ruocco.it/news/claude-opus-5-6-vs-sonnet-5-6-six-jobs-real-bill/) — Vito Ruocco; checked 2026-12-23; publication 2026-12-22.
+- [Four SVG and Canvas prototypes in Claude Code](https://jishuzhan.net/article/2135215264387665921) — 技术栈 / ZzT; checked 2026-12-23; publication 2026-12-22.
+- [Parser and cache checks at different API effort levels](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback) — Aleksei Aleinikov; checked 2026-12-23; publication 2026-12-22.
+- [Repeat trials on email, document questions and CSV cleanup](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6) — AI for Mortals; checked 2026-12-23; publication 2026-12-21.

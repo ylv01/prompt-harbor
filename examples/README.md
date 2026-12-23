@@ -13,6 +13,17 @@ For older examples, use the date shown in each saved output. October examples
 that reference previously removed models can be reproduced from the
 [October catalog archive](https://github.com/ylv01/prompt-harbor/tree/4851e016b37f11b6c427835fec20792e00ea0307).
 
+## Claude 5.6
+
+The [two-model book page](claude56-web.json) asks for working interactions.
+With access restricted to Sonnet 5.6 and Opus 5.6, the helper returns two
+choices. Sonnet ranks first on this task. The Vibe Code Bench tests cover
+working flows. Check the page on a phone before accepting the design.
+
+```sh
+python skills/promptharbor/scripts/harbor.py recommend --job examples/claude56-web.json --as-of 2026-12-23
+```
+
 ## One question
 
 `frontend.json` demonstrates visual design restricted to three models the user

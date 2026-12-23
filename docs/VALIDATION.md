@@ -169,3 +169,16 @@ evaluation fixtures and scoring process are in `evals/`.
   covering all 23 active models. The maintenance queue still contains 145 expired
   evidence records and 94 source reviews. Model metadata, price references and
   community searches were current on the snapshot date.
+
+## Claude Sonnet 5.6 and Opus 5.6 · 2026-12-23
+
+- All 149 local tests passed. The two-model checks cover access, budget,
+  input modalities, task-specific comparisons and community signals.
+- All 46 new records passed the date checks. Both models have six task
+  reports from four origins each. None of the 155 expired records or 94
+  source reviews in the maintenance queue belong to these additions.
+- The extracted v0.5.1 package reproduced the new web example and the earlier
+  book-page example in both languages. The December 15 query reproduced
+  all 11 files in the library project handoff.
+- The restored December 15 models, evidence, sources, community research,
+  Chinese translations, taxonomy and policy match the v0.5.0 catalog.

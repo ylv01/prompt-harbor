@@ -1,5 +1,34 @@
 # Research log
 
+## December 23, 2026 · Claude Sonnet 5.6 and Opus 5.6
+
+[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) released
+both models on December 21. The [Sonnet](https://platform.claude.com/docs/en/models/sonnet-5-6/overview)
+and [Opus](https://platform.claude.com/docs/en/models/opus-5-6/overview)
+API specifications list text and image inputs, text output and always-on
+adaptive thinking. The December 20 dates on several boards refer to their
+own updates. PromptHarbor exposes the new rows from the December 23 review.
+
+- [Vibe Code Bench](https://www.vals.ai/benchmarks/vibe-code-v1-1-1) measures
+  web application functionality. Sonnet led this pair. [FrontierCode](https://cognition.com/frontiercode)
+  scored Opus higher for repository changes with both models using Claude Code
+  at xhigh. [Cognition's announcement](https://devin.ai/blog/claude-opus-5-6-sonnet-5-6)
+  describes the same run, which counts once.
+- [Snorkel](https://snorkel.ai/blog/claude-opus-5-6-vs-sonnet-5-6/) saw similar
+  quality overall. Only 81 of 100 tasks had complete runs for both models.
+  We record the design and investigation subsets as direct evidence without
+  assigning comparison wins for small differences in those samples.
+- [Vals AI](https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation)
+  used high effort on its Index components and max elsewhere. On Terminal-Bench
+  4.1 it counted successful fallbacks to earlier models. The catalog reports
+  this in the result and keeps these scores separate from other harnesses.
+- Four independent authors or teams tried each model. The [web builds](https://ruocco.it/news/claude-opus-5-6-vs-sonnet-5-6-six-jobs-real-bill/)
+  and [visual prototypes](https://jishuzhan.net/article/2135215264387665921)
+  separate functionality from visual detail. [Small programming exercises](https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback)
+  and [office tasks](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6)
+  provide additional low-confidence observations. The three office tasks
+  share one origin. We did not independently rerun these reports.
+
 ## December 15, 2026 review
 
 The latest [coverage matrix](COVERAGE.md) separates original frontend design,

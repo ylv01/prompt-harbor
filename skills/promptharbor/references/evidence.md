@@ -46,6 +46,12 @@ Different effort configurations remain named. No statistical significance is imp
 within-cohort leader; it can be null even when Top 3 is populated. The public
 answer should render `recommendations`, not treat `primary` as the only choice.
 
+For a single task, the short explanation prefers a direct independent
+measurement, then a direct vendor measurement. Within that evidence level
+it prioritizes comparison groups shared with another eligible model for
+the same task, then the most recent report or review. This only determines
+which claim to quote after the ranking is complete.
+
 Confidence is deliberately capped at `limited` for seeded recommendations.
 Higher confidence in the host answer requires convergent independent evidence
 and a close match to the actual task; it is qualitative, not a probability.

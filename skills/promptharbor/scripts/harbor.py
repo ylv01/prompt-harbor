@@ -541,7 +541,13 @@ def route(job, data, today=None):
             direct = [ev for ev in c['evidence'] if ev['kind'] == kind and ev['measurement']
                       and tasks.intersection(ev['direct_tasks'])]
             if direct:
-                ev = max(direct, key=lambda row: row['reported_on'] or row['reviewed_on'])
+                # Explain the observed comparison when eligible peers share it.
+                # With no comparable peer, use the most recent direct result.
+                peer_groups = {e['comparison_group'] for peer in candidates if peer is not c
+                               for e in peer['evidence'] if e.get('comparison_group')
+                               and tasks.intersection(e['direct_tasks'])}
+                ev = max(direct, key=lambda row: (row.get('comparison_group') in peer_groups,
+                                                  row['reported_on'] or row['reviewed_on']))
                 claim = catalog_text(data, 'evidence', ev['id'], 'claim', ev['claim'], language)
                 reason = f"{claim} [{say(kind)}]({sources[ev['source_id']]['url']})"
         if community and len(tasks) == 1:

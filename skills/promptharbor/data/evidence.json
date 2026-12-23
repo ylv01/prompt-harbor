@@ -8983,6 +8983,1220 @@
           "rationale": "The report identifies specific visual and interaction details. One subjective comparison offers little corroboration across other layouts."
         }
       }
+    },
+    {
+      "id": "claude-sonnet-5-6-api",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-sonnet-5-6-api",
+      "kind": "official_capability",
+      "claim": "Anthropic describes focused data analysis, drafting and tool use as typical workloads.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "data.analysis",
+        "writing.professional",
+        "agent.workflow"
+      ],
+      "measurement": null,
+      "setting": "Claude API with a bounded brief and host-provided tools.",
+      "limitations": "Check each result against the supplied rows, facts or tool state. No success rate is given.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-sonnet-5-6-frontiercode",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-frontiercode",
+      "kind": "independent_eval",
+      "claim": "FrontierCode 2.0 weighted mergeability score was 52.1% with Claude Code at xhigh.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 52.1,
+        "unit": "percent",
+        "protocol": "Claude Code at xhigh on 132 tasks, blocking failures score zero"
+      },
+      "setting": "Cognition ran all 132 tasks. The separate pass rate was 56.5%.",
+      "limitations": "The board shows the best observed effort for each model. The dated entry predates the public launch by one day. Fallback use is unspecified.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-frontiercode-2026-12-20"
+    },
+    {
+      "id": "claude-sonnet-5-6-snorkel-build",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-snorkel",
+      "kind": "independent_eval",
+      "claim": "Snorkel reports 44% (44/99) passing correctness and quality checks on Design and Build.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [
+        "software.architecture"
+      ],
+      "measurement": {
+        "benchmark": "Senior SWE-Bench",
+        "version": "Design and Build · 2026-12-21",
+        "metric": "tasteful pass@1",
+        "value": 44,
+        "unit": "percent",
+        "protocol": "High effort, three attempts on each of 33 shared tasks, correctness and quality gates"
+      },
+      "setting": "High effort, three attempts per task on 33 tasks from the 81 with complete runs for both models.",
+      "limitations": "Environment errors excluded 19 tasks. Snorkel considers the overall results close. The small subset gap is inconclusive. Harness and fallback details are unspecified.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-sonnet-5-6-snorkel-fix",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-snorkel",
+      "kind": "independent_eval",
+      "claim": "Snorkel reports 26% (37/144) passing correctness and quality checks on Investigate and Fix.",
+      "direct_tasks": [
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Senior SWE-Bench",
+        "version": "Investigate and Fix · 2026-12-21",
+        "metric": "tasteful pass@1",
+        "value": 26,
+        "unit": "percent",
+        "protocol": "High effort, three attempts on each of 48 shared tasks, correctness and quality gates"
+      },
+      "setting": "High effort, three attempts per task on 48 tasks from the 81 with complete runs for both models.",
+      "limitations": "Environment errors excluded 19 tasks. Snorkel considers the overall results close. The small subset gap is inconclusive. Harness and fallback details are unspecified.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-sonnet-5-6-multimodal",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-multimodal",
+      "kind": "independent_eval",
+      "claim": "On screenshot-based JavaScript issues, 50% of patches passed the repository tests.",
+      "direct_tasks": [
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "SWE-bench Multimodal",
+        "version": "480-task test split",
+        "metric": "resolved issues",
+        "value": 50,
+        "unit": "percent",
+        "protocol": "Max, offline mini-swe-agent, issue text plus screenshots, one patch per issue"
+      },
+      "setting": "Max effort, one offline mini-swe-agent run per issue across 11 repositories. The model saw the text and attached images.",
+      "limitations": "This measures debugging with screenshots. It cannot establish visual fidelity on a new page. The board reports no per-task fallback counts.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-multimodal-2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6-vibe",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-vibe",
+      "kind": "independent_eval",
+      "claim": "Vibe Code Bench averaged 83.29% on functional web app tests with OpenHands.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Vibe Code Bench",
+        "version": "1.1.1",
+        "metric": "mean app workflow test score",
+        "value": 83.29,
+        "unit": "percent",
+        "protocol": "High, modified OpenHands, five hours or 1,000 turns, automated UI checks"
+      },
+      "setting": "High effort, sandbox with web access, at most five hours or 1,000 turns. A workflow passes only when every UI step succeeds.",
+      "limitations": "Automated workflows cover behavior. Assess design and screenshot fidelity separately. Fallback frequency is unknown.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-vibe-2026-12-22"
+    },
+    {
+      "id": "claude-sonnet-5-6-ioi",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-ioi",
+      "kind": "independent_eval",
+      "claim": "The IOI v2 mean score across three competition years was 89.5%.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "IOI",
+        "version": "v2",
+        "metric": "mean olympiad score",
+        "value": 89.5,
+        "unit": "percent",
+        "protocol": "Max, offline OpenCode, C++20, 18 problems, official subtask grading"
+      },
+      "setting": "Max effort in offline OpenCode with C++20. Six problems per year with hidden tests withheld until grading.",
+      "limitations": "Subtasks earn partial credit. The previous harness gave feedback during attempts. Per-run fallback is unknown.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-ioi-2026-12-20"
+    },
+    {
+      "id": "claude-sonnet-5-6-terminal",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-terminal",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench 4.1 averaged 62.63% with fallback enabled. Safeguards blocked 12/198 runs.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "avg@3 pass rate",
+        "value": 62.63,
+        "unit": "percent",
+        "protocol": "High, Mini-SWE-agent, 66 tasks, three runs per task, full verifier pass, fallback allowed"
+      },
+      "setting": "High effort, Mini-SWE-agent, three runs on each of 66 tasks. Each verifier requires a full pass.",
+      "limitations": "Vals counted successes from older fallback models. This score describes the deployed route. See the [Vals fallback analysis](https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation).",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-terminal-2026-12-22"
+    },
+    {
+      "id": "claude-sonnet-5-6-science",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-science",
+      "kind": "independent_eval",
+      "claim": "On Terminal-Bench-Science, 55.71% of the 70 computational workflows passed all checks.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [
+        "science.reasoning"
+      ],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1.0",
+        "metric": "pass@1",
+        "value": 55.71,
+        "unit": "percent",
+        "protocol": "Max, mini-swe-agent with bash, 70 tasks, one graded run, infrastructure retries"
+      },
+      "setting": "Max effort using a single bash tool in mini-swe-agent. Each sandboxed task got one graded run.",
+      "limitations": "Provider and infrastructure failures could be retried. Fallback counts are unknown. Other harnesses and multi-run averages can differ.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-science-2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6-mechanism",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-mechanism",
+      "kind": "independent_eval",
+      "claim": "MysteryMechanism accepted 63.06% of the proposed functions on hidden probes.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "science.hypothesis"
+      ],
+      "measurement": {
+        "benchmark": "MysteryMechanism",
+        "version": "222 mechanisms, 2026-12-21",
+        "metric": "functional recovery accuracy",
+        "value": 63.06,
+        "unit": "percent",
+        "protocol": "Max, offline shell, two observations, 2d+1 additional experiments, private probes"
+      },
+      "setting": "Max effort, offline shell. Infer a hidden relationship from two observations and at most 2d+1 experiments for d variables.",
+      "limitations": "Recovering known functions provides only indirect evidence for generating novel hypotheses. Fallback counts are unknown.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-mechanism-2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6-lean",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-lean",
+      "kind": "independent_eval",
+      "claim": "Autoform-Hard accepted 43 of 56 Lean proofs (76.79%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-20",
+        "metric": "accepted proofs",
+        "value": 76.79,
+        "unit": "percent",
+        "protocol": "Max, shared Lean 4 sandbox with Mathlib, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "Max effort with Lean 4 and Mathlib. One attempt per task, capped at three hours and $200. A separate kernel replayed the proofs.",
+      "limitations": "A selected hard subset. The board date precedes public release by one day. Individual run dates and fallback counts are unknown.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-lean-2026-12-20"
+    },
+    {
+      "id": "claude-sonnet-5-6-filings",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-filings",
+      "kind": "independent_eval",
+      "claim": "Finance Agent v2.1 awarded 65.01% weighted credit for financial research.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1",
+        "metric": "dealbreaker-gated weighted partial credit",
+        "value": 65.01,
+        "unit": "percent",
+        "protocol": "High, shared six-tool harness, two-hour limit, critical misses zero the question"
+      },
+      "setting": "High effort with EDGAR, web search, page parsing, retrieval, calculator and price history. Two hours per task.",
+      "limitations": "A critical miss zeros the question. Other checks allow partial credit. This says little about trading strategies. Fallback counts are unknown.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-filings-2026-12-22"
+    },
+    {
+      "id": "claude-sonnet-5-6-excel",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-excel",
+      "kind": "independent_eval",
+      "claim": "On financial Excel workbooks, the EMB v1.1 overall score was 76%.",
+      "direct_tasks": [
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [
+        "finance.valuation"
+      ],
+      "measurement": {
+        "benchmark": "Excel Modeling Benchmark",
+        "version": "1.1",
+        "metric": "overall workbook score",
+        "value": 76.0,
+        "unit": "percent",
+        "protocol": "High, financial Excel models, template cell matching and scratch rubric"
+      },
+      "setting": "High effort. Vals checks template cells exactly and grades newly built models on values, formulas and presentation.",
+      "limitations": "Check valuation assumptions separately. A small overall difference is inconclusive. Exact tool configuration and fallback counts are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-excel-2026-12-22"
+    },
+    {
+      "id": "claude-sonnet-5-6-legal",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-legal",
+      "kind": "independent_eval",
+      "claim": "On Legal Research Bench v2, 51.92% of US law answers met every required criterion.",
+      "direct_tasks": [
+        "professional.legal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Legal Research Bench",
+        "version": "v2",
+        "metric": "all-pass accuracy",
+        "value": 51.92,
+        "unit": "percent",
+        "protocol": "High, US law, search and document tools, LLM judge, all rubric items required"
+      },
+      "setting": "High effort with case law, web and document retrieval. A model judge checks a lawyer-authored rubric.",
+      "limitations": "Limited to US law. Verify the jurisdiction, authorities and citations with a professional. Fallback counts are unknown.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-legal-2026-12-22"
+    },
+    {
+      "id": "claude-sonnet-5-6-desktop",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-vals-desktop",
+      "kind": "independent_eval",
+      "claim": "On CUA-bench Work, 42.1% of desktop tasks met every milestone.",
+      "direct_tasks": [
+        "agent.computer"
+      ],
+      "proxy_tasks": [
+        "agent.long"
+      ],
+      "measurement": {
+        "benchmark": "CUA-bench Work",
+        "version": "2026-12-21",
+        "metric": "full milestone pass rate",
+        "value": 42.1,
+        "unit": "percent",
+        "protocol": "Max, Valkyrie, offline Ubuntu GUI, 20 hours per task, one retry for infrastructure failure"
+      },
+      "setting": "Max effort. Valkyrie supplies screenshots, mouse and keyboard actions on offline Ubuntu for up to 20 hours.",
+      "limitations": "No scripting. One infrastructure retry is allowed. The score concerns this application mix. Fallback counts are unknown.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-desktop-2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6-benchcad",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-launch",
+      "kind": "vendor_eval",
+      "claim": "Anthropic reports 82% on BenchCAD 2.1 with tools.",
+      "direct_tasks": [
+        "vision.spatial"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "BenchCAD",
+        "version": "2.1",
+        "metric": "reported score",
+        "value": 82,
+        "unit": "percent",
+        "protocol": "Anthropic launch comparison with tools at highest reported effort"
+      },
+      "setting": "Release evaluation at the highest reported effort with tools enabled.",
+      "limitations": "The release table omits per-run tool and fallback details. Check spatial constraints independently on your own drawings.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-benchcad-2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6-workflows",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-launch",
+      "kind": "vendor_eval",
+      "claim": "Anthropic lists 50% on AutomationBench 1.5 business workflows.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench",
+        "version": "1.5",
+        "metric": "reported score",
+        "value": 50,
+        "unit": "percent",
+        "protocol": "Anthropic release table at highest reported effort"
+      },
+      "setting": "Release comparison of tool-based workflows at the highest reported effort.",
+      "limitations": "The table gives no per-run tool or fallback trace. Verify permissions and final state on your integration.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-workflows-2026-12-21"
+    },
+    {
+      "id": "claude-sonnet-5-6-community-web",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-ruocco",
+      "kind": "community_test",
+      "claim": "All six interactive builds ran on the first submission, including the sequencer and driving demo.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at low effort with tools and web disabled. One message per build, checked by the author in a browser.",
+      "limitations": "Six selected creative briefs, one attempt each. The author published the outputs. We did not rerun them.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "Vito Ruocco",
+        "origin_id": "vito-ruocco",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://ruocco.it/ai-demos/opus-5-6-vs-sonnet-5-6-vs-opus-5-5-real-bill/"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "All six worked without a repair, which supports first-pass implementation on this small sample.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-community-prototype",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-zzt",
+      "kind": "community_test",
+      "claim": "The watch layout and interactive prototypes worked, although the illustrated coffee cup clipped through the beak.",
+      "direct_tasks": [
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code v2.1.354, medium effort, no tools. Four single-shot SVG and Canvas briefs checked with a headless browser and source inspection.",
+      "limitations": "The article shows screenshots. A single reviewer judged visual detail without a reference-matching rubric.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "ZzT",
+        "origin_id": "zzt-jishuzhan",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://jishuzhan.net/article/2135215264387665921"
+        ],
+        "rating": {
+          "value": 7,
+          "rationale": "The prototypes were usable. A visible overlap reduced confidence in the final polish.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-community-algorithm",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-aleinikov",
+      "kind": "community_test",
+      "claim": "The expression parser passed 35 hidden checks and the TTL cache passed 22 in both runs at each tested effort.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Public API, two attempts per programming task at medium, high, max.",
+      "limitations": "Two small problems. The hidden checks are private. Separate counting puzzles are outside this assessment.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "Aleksei Aleinikov",
+        "origin_id": "aleksei-aleinikov",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [],
+        "rating": {
+          "value": 8,
+          "rationale": "Repeated checks support reliable handling of these bounded programming exercises.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-community-csv",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-office",
+      "kind": "community_test",
+      "claim": "The first CSV omitted a contact and reported 158 rows while returning 145. The second matched all 146 expected rows.",
+      "direct_tasks": [
+        "data.analysis"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at medium effort, two runs with tools disabled. The article includes the prompt.",
+      "limitations": "One contact list with email-based deduplication. The full input and answer key were unavailable for replication.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "AI for Mortals Staff",
+        "origin_id": "ai-for-mortals",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6"
+        ],
+        "rating": {
+          "value": 4.5,
+          "rationale": "The omission and incorrect total make a separate count essential despite a successful second attempt.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-community-retrieval",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-office",
+      "kind": "community_test",
+      "claim": "Both runs answered all five questions about the 48-page NIST AI Risk Management Framework and correctly identified the absence of penalties.",
+      "direct_tasks": [
+        "context.retrieve"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at medium effort, two runs with tools disabled. The article includes the prompt.",
+      "limitations": "One public document with five questions. This does not test recall throughout a million-token context.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "AI for Mortals Staff",
+        "origin_id": "ai-for-mortals",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "The reviewer checked quotations against the document and found no invented text.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-community-email",
+      "model_id": "claude-sonnet-5-6",
+      "source_id": "claude-56-office",
+      "kind": "community_test",
+      "claim": "Both replies reconciled the rescheduled workshop, gave the correct weekday and answered practical questions from the six-message thread.",
+      "direct_tasks": [
+        "writing.professional"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at medium effort, two runs with tools disabled. The article includes the prompt.",
+      "limitations": "One workshop thread. Review recipients and commitments before sending any draft.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "AI for Mortals Staff",
+        "origin_id": "ai-for-mortals",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "The drafts resolved the calendar inconsistency and retained the requested logistics.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6-api",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-opus-5-6-api",
+      "kind": "official_capability",
+      "claim": "Anthropic lists multi-hour code changes, complex systems and knowledge work as use cases.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "agent.long",
+        "software.architecture",
+        "context.synthesis"
+      ],
+      "measurement": null,
+      "setting": "Claude API with host-provided tools and context.",
+      "limitations": "The context limit alone says little about recall, successful handoffs or unattended completion.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-opus-5-6-frontiercode",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-frontiercode",
+      "kind": "independent_eval",
+      "claim": "FrontierCode 2.0 weighted mergeability score was 57.6% with Claude Code at xhigh.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 57.6,
+        "unit": "percent",
+        "protocol": "Claude Code at xhigh on 132 tasks, blocking failures score zero"
+      },
+      "setting": "Cognition ran all 132 tasks. The separate pass rate was 62.3%.",
+      "limitations": "The board shows the best observed effort for each model. The dated entry predates the public launch by one day. Fallback use is unspecified.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-frontiercode-2026-12-20"
+    },
+    {
+      "id": "claude-opus-5-6-snorkel-build",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-snorkel",
+      "kind": "independent_eval",
+      "claim": "Snorkel reports 42% (42/99) passing correctness and quality checks on Design and Build.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [
+        "software.architecture"
+      ],
+      "measurement": {
+        "benchmark": "Senior SWE-Bench",
+        "version": "Design and Build · 2026-12-21",
+        "metric": "tasteful pass@1",
+        "value": 42,
+        "unit": "percent",
+        "protocol": "High effort, three attempts on each of 33 shared tasks, correctness and quality gates"
+      },
+      "setting": "High effort, three attempts per task on 33 tasks from the 81 with complete runs for both models.",
+      "limitations": "Environment errors excluded 19 tasks. Snorkel considers the overall results close. The small subset gap is inconclusive. Harness and fallback details are unspecified.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-opus-5-6-snorkel-fix",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-snorkel",
+      "kind": "independent_eval",
+      "claim": "Snorkel reports 24% (34/144) passing correctness and quality checks on Investigate and Fix.",
+      "direct_tasks": [
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Senior SWE-Bench",
+        "version": "Investigate and Fix · 2026-12-21",
+        "metric": "tasteful pass@1",
+        "value": 24,
+        "unit": "percent",
+        "protocol": "High effort, three attempts on each of 48 shared tasks, correctness and quality gates"
+      },
+      "setting": "High effort, three attempts per task on 48 tasks from the 81 with complete runs for both models.",
+      "limitations": "Environment errors excluded 19 tasks. Snorkel considers the overall results close. The small subset gap is inconclusive. Harness and fallback details are unspecified.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "claude-opus-5-6-multimodal",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-multimodal",
+      "kind": "independent_eval",
+      "claim": "On screenshot-based JavaScript issues, 61.67% of patches passed the repository tests.",
+      "direct_tasks": [
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "SWE-bench Multimodal",
+        "version": "480-task test split",
+        "metric": "resolved issues",
+        "value": 61.67,
+        "unit": "percent",
+        "protocol": "Max, offline mini-swe-agent, issue text plus screenshots, one patch per issue"
+      },
+      "setting": "Max effort, one offline mini-swe-agent run per issue across 11 repositories. The model saw the text and attached images.",
+      "limitations": "This measures debugging with screenshots. It cannot establish visual fidelity on a new page. The board reports no per-task fallback counts.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-multimodal-2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6-vibe",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-vibe",
+      "kind": "independent_eval",
+      "claim": "Vibe Code Bench averaged 80.47% on functional web app tests with OpenHands.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Vibe Code Bench",
+        "version": "1.1.1",
+        "metric": "mean app workflow test score",
+        "value": 80.47,
+        "unit": "percent",
+        "protocol": "High, modified OpenHands, five hours or 1,000 turns, automated UI checks"
+      },
+      "setting": "High effort, sandbox with web access, at most five hours or 1,000 turns. A workflow passes only when every UI step succeeds.",
+      "limitations": "Automated workflows cover behavior. Assess design and screenshot fidelity separately. Fallback frequency is unknown.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-vibe-2026-12-22"
+    },
+    {
+      "id": "claude-opus-5-6-ioi",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-ioi",
+      "kind": "independent_eval",
+      "claim": "The IOI v2 mean score across three competition years was 94.44%.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "IOI",
+        "version": "v2",
+        "metric": "mean olympiad score",
+        "value": 94.44,
+        "unit": "percent",
+        "protocol": "Max, offline OpenCode, C++20, 18 problems, official subtask grading"
+      },
+      "setting": "Max effort in offline OpenCode with C++20. Six problems per year with hidden tests withheld until grading.",
+      "limitations": "Subtasks earn partial credit. The previous harness gave feedback during attempts. Per-run fallback is unknown.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-ioi-2026-12-20"
+    },
+    {
+      "id": "claude-opus-5-6-terminal",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-terminal",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench 4.1 averaged 67.17% with fallback enabled. Safeguards blocked 26/198 runs.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "avg@3 pass rate",
+        "value": 67.17,
+        "unit": "percent",
+        "protocol": "High, Mini-SWE-agent, 66 tasks, three runs per task, full verifier pass, fallback allowed"
+      },
+      "setting": "High effort, Mini-SWE-agent, three runs on each of 66 tasks. Each verifier requires a full pass.",
+      "limitations": "Vals counted successes from older fallback models. This score describes the deployed route. See the [Vals fallback analysis](https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation).",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-terminal-2026-12-22"
+    },
+    {
+      "id": "claude-opus-5-6-science",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-science",
+      "kind": "independent_eval",
+      "claim": "On Terminal-Bench-Science, 71.43% of the 70 computational workflows passed all checks.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [
+        "science.reasoning"
+      ],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1.0",
+        "metric": "pass@1",
+        "value": 71.43,
+        "unit": "percent",
+        "protocol": "Max, mini-swe-agent with bash, 70 tasks, one graded run, infrastructure retries"
+      },
+      "setting": "Max effort using a single bash tool in mini-swe-agent. Each sandboxed task got one graded run.",
+      "limitations": "Provider and infrastructure failures could be retried. Fallback counts are unknown. Other harnesses and multi-run averages can differ.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-science-2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6-mechanism",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-mechanism",
+      "kind": "independent_eval",
+      "claim": "MysteryMechanism accepted 59.46% of the proposed functions on hidden probes.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "science.hypothesis"
+      ],
+      "measurement": {
+        "benchmark": "MysteryMechanism",
+        "version": "222 mechanisms, 2026-12-21",
+        "metric": "functional recovery accuracy",
+        "value": 59.46,
+        "unit": "percent",
+        "protocol": "Max, offline shell, two observations, 2d+1 additional experiments, private probes"
+      },
+      "setting": "Max effort, offline shell. Infer a hidden relationship from two observations and at most 2d+1 experiments for d variables.",
+      "limitations": "Recovering known functions provides only indirect evidence for generating novel hypotheses. Fallback counts are unknown.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-mechanism-2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6-lean",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-lean",
+      "kind": "independent_eval",
+      "claim": "Autoform-Hard accepted 41 of 56 Lean proofs (73.21%).",
+      "direct_tasks": [
+        "math.formal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Autoform-Hard",
+        "version": "56-task validation subset, 2026-12-20",
+        "metric": "accepted proofs",
+        "value": 73.21,
+        "unit": "percent",
+        "protocol": "Max, shared Lean 4 sandbox with Mathlib, one attempt, three hours and $200 per task, independent kernel replay"
+      },
+      "setting": "Max effort with Lean 4 and Mathlib. One attempt per task, capped at three hours and $200. A separate kernel replayed the proofs.",
+      "limitations": "A selected hard subset. The board date precedes public release by one day. Individual run dates and fallback counts are unknown.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-lean-2026-12-20"
+    },
+    {
+      "id": "claude-opus-5-6-filings",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-filings",
+      "kind": "independent_eval",
+      "claim": "Finance Agent v2.1 awarded 67.9% weighted credit for financial research.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1",
+        "metric": "dealbreaker-gated weighted partial credit",
+        "value": 67.9,
+        "unit": "percent",
+        "protocol": "High, shared six-tool harness, two-hour limit, critical misses zero the question"
+      },
+      "setting": "High effort with EDGAR, web search, page parsing, retrieval, calculator and price history. Two hours per task.",
+      "limitations": "A critical miss zeros the question. Other checks allow partial credit. This says little about trading strategies. Fallback counts are unknown.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-filings-2026-12-22"
+    },
+    {
+      "id": "claude-opus-5-6-excel",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-excel",
+      "kind": "independent_eval",
+      "claim": "On financial Excel workbooks, the EMB v1.1 overall score was 76.48%.",
+      "direct_tasks": [
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [
+        "finance.valuation"
+      ],
+      "measurement": {
+        "benchmark": "Excel Modeling Benchmark",
+        "version": "1.1",
+        "metric": "overall workbook score",
+        "value": 76.48,
+        "unit": "percent",
+        "protocol": "High, financial Excel models, template cell matching and scratch rubric"
+      },
+      "setting": "High effort. Vals checks template cells exactly and grades newly built models on values, formulas and presentation.",
+      "limitations": "Check valuation assumptions separately. A small overall difference is inconclusive. Exact tool configuration and fallback counts are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-excel-2026-12-22"
+    },
+    {
+      "id": "claude-opus-5-6-legal",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-legal",
+      "kind": "independent_eval",
+      "claim": "On Legal Research Bench v2, 58.65% of US law answers met every required criterion.",
+      "direct_tasks": [
+        "professional.legal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Legal Research Bench",
+        "version": "v2",
+        "metric": "all-pass accuracy",
+        "value": 58.65,
+        "unit": "percent",
+        "protocol": "High, US law, search and document tools, LLM judge, all rubric items required"
+      },
+      "setting": "High effort with case law, web and document retrieval. A model judge checks a lawyer-authored rubric.",
+      "limitations": "Limited to US law. Verify the jurisdiction, authorities and citations with a professional. Fallback counts are unknown.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-legal-2026-12-22"
+    },
+    {
+      "id": "claude-opus-5-6-desktop",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-vals-desktop",
+      "kind": "independent_eval",
+      "claim": "On CUA-bench Work, 45% of desktop tasks met every milestone.",
+      "direct_tasks": [
+        "agent.computer"
+      ],
+      "proxy_tasks": [
+        "agent.long"
+      ],
+      "measurement": {
+        "benchmark": "CUA-bench Work",
+        "version": "2026-12-21",
+        "metric": "full milestone pass rate",
+        "value": 45,
+        "unit": "percent",
+        "protocol": "Max, Valkyrie, offline Ubuntu GUI, 20 hours per task, one retry for infrastructure failure"
+      },
+      "setting": "Max effort. Valkyrie supplies screenshots, mouse and keyboard actions on offline Ubuntu for up to 20 hours.",
+      "limitations": "No scripting. One infrastructure retry is allowed. The score concerns this application mix. Fallback counts are unknown.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-desktop-2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6-benchcad",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-launch",
+      "kind": "vendor_eval",
+      "claim": "Anthropic reports 91.4% on BenchCAD 2.1 with tools.",
+      "direct_tasks": [
+        "vision.spatial"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "BenchCAD",
+        "version": "2.1",
+        "metric": "reported score",
+        "value": 91.4,
+        "unit": "percent",
+        "protocol": "Anthropic launch comparison with tools at highest reported effort"
+      },
+      "setting": "Release evaluation at the highest reported effort with tools enabled.",
+      "limitations": "The release table omits per-run tool and fallback details. Check spatial constraints independently on your own drawings.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-benchcad-2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6-workflows",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-launch",
+      "kind": "vendor_eval",
+      "claim": "Anthropic lists 63% on AutomationBench 1.5 business workflows.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench",
+        "version": "1.5",
+        "metric": "reported score",
+        "value": 63,
+        "unit": "percent",
+        "protocol": "Anthropic release table at highest reported effort"
+      },
+      "setting": "Release comparison of tool-based workflows at the highest reported effort.",
+      "limitations": "The table gives no per-run tool or fallback trace. Verify permissions and final state on your integration.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-workflows-2026-12-21"
+    },
+    {
+      "id": "claude-opus-5-6-community-web",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-ruocco",
+      "kind": "community_test",
+      "claim": "Five of six web builds ran as delivered. The author repaired a black screen in the castle scene and published both versions.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at low effort with tools and web disabled. One message per build, checked by the author in a browser.",
+      "limitations": "Six selected creative briefs, one attempt each. The author published the outputs. We did not rerun them.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "Vito Ruocco",
+        "origin_id": "vito-ruocco",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://ruocco.it/ai-demos/opus-5-6-vs-sonnet-5-6-vs-opus-5-5-real-bill/"
+        ],
+        "rating": {
+          "value": 6.5,
+          "rationale": "Most builds worked, but the blank screen required a manual fix before the scene could be used.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6-community-prototype",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-zzt",
+      "kind": "community_test",
+      "claim": "The author found the illustrated props well placed and highlighted the watch face, gear train and motion details.",
+      "direct_tasks": [
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code v2.1.354, medium effort, no tools. Four single-shot SVG and Canvas briefs checked with a headless browser and source inspection.",
+      "limitations": "The article shows screenshots. A single reviewer judged visual detail without a reference-matching rubric.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "ZzT",
+        "origin_id": "zzt-jishuzhan",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://jishuzhan.net/article/2135215264387665921"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "The reported layering and coordinated motion support visual prototyping across several elements.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6-community-algorithm",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-aleinikov",
+      "kind": "community_test",
+      "claim": "The expression parser passed 35 hidden checks and the TTL cache passed 22 in both runs at each tested effort.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Public API, two attempts per programming task at low, medium, high, xhigh, max.",
+      "limitations": "Two small problems. The hidden checks are private. Separate counting puzzles are outside this assessment.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "Aleksei Aleinikov",
+        "origin_id": "aleksei-aleinikov",
+        "grade": "firsthand",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [],
+        "rating": {
+          "value": 8,
+          "rationale": "Repeated checks support reliable handling of these bounded programming exercises.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6-community-csv",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-office",
+      "kind": "community_test",
+      "claim": "Both runs returned all 146 unique contacts from 172 rows and matched the answer key cell by cell.",
+      "direct_tasks": [
+        "data.analysis"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at medium effort, two runs with tools disabled. The article includes the prompt.",
+      "limitations": "One contact list with email-based deduplication. The full input and answer key were unavailable for replication.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "AI for Mortals Staff",
+        "origin_id": "ai-for-mortals",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "Both cleaned files passed the cell checks and the row totals reconciled.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6-community-retrieval",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-office",
+      "kind": "community_test",
+      "claim": "Both runs answered all five questions about the 48-page NIST AI Risk Management Framework and correctly identified the absence of penalties.",
+      "direct_tasks": [
+        "context.retrieve"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at medium effort, two runs with tools disabled. The article includes the prompt.",
+      "limitations": "One public document with five questions. This does not test recall throughout a million-token context.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "AI for Mortals Staff",
+        "origin_id": "ai-for-mortals",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "The reviewer checked quotations against the document and found no invented text.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-6-community-email",
+      "model_id": "claude-opus-5-6",
+      "source_id": "claude-56-office",
+      "kind": "community_test",
+      "claim": "Both replies reconciled the rescheduled workshop, gave the correct weekday and answered practical questions from the six-message thread.",
+      "direct_tasks": [
+        "writing.professional"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Claude Code at medium effort, two runs with tools disabled. The article includes the prompt.",
+      "limitations": "One workshop thread. Review recipients and commitments before sending any draft.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "AI for Mortals Staff",
+        "origin_id": "ai-for-mortals",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "The drafts resolved the calendar inconsistency and retained the requested logistics.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
     }
   ]
 }

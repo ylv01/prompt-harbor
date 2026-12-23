@@ -1962,6 +1962,195 @@
       "published_on": null,
       "checked_on": "2026-12-15",
       "review_days": 14
+    },
+    {
+      "id": "claude-sonnet-5-6-api",
+      "title": "Claude Sonnet 5.6 specifications and API pricing",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-opus-5-6-api",
+      "title": "Claude Opus 5.6 specifications and API pricing",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-launch",
+      "title": "Claude Opus 5.6 and Sonnet 5.6 release evaluations",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-frontiercode",
+      "title": "FrontierCode 2.0 results for Claude Code at xhigh",
+      "publisher": "Cognition",
+      "url": "https://cognition.com/frontiercode",
+      "published_on": "2026-12-20",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-snorkel",
+      "title": "Senior SWE-Bench results for design and investigation",
+      "publisher": "Snorkel AI",
+      "url": "https://snorkel.ai/blog/claude-opus-5-6-vs-sonnet-5-6/",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-effort",
+      "title": "Claude 5.6 effort settings and fallback analysis",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-vibe",
+      "title": "Vibe Code Bench v1.1.1 · December 22 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-multimodal",
+      "title": "SWE-bench Multimodal · December 21 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/swebench-multimodal",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-ioi",
+      "title": "IOI v2 · December 20 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/ioi",
+      "published_on": "2026-12-20",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-terminal",
+      "title": "Terminal-Bench 4.1 · December 22 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-science",
+      "title": "Terminal-Bench-Science v0.1.0 · December 21 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/terminal-bench-science",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-mechanism",
+      "title": "MysteryMechanism · December 21 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/mysterymechanism",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-lean",
+      "title": "Autoform-Hard · December 20 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/autoform_hard",
+      "published_on": "2026-12-20",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-filings",
+      "title": "Finance Agent v2.1 · December 22 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/fabv2-1",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-excel",
+      "title": "Excel Modeling Benchmark v1.1 · December 22 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/emb-v1-1",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-legal",
+      "title": "Legal Research Bench v2 · December 22 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/legal_research",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-vals-desktop",
+      "title": "CUA-bench Work · December 21 board",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/benchmarks/cua_work",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-ruocco",
+      "title": "Six single-prompt web builds at low effort",
+      "publisher": "Vito Ruocco",
+      "url": "https://ruocco.it/news/claude-opus-5-6-vs-sonnet-5-6-six-jobs-real-bill/",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-zzt",
+      "title": "Four SVG and Canvas prototypes in Claude Code",
+      "publisher": "技术栈 / ZzT",
+      "url": "https://jishuzhan.net/article/2135215264387665921",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-aleinikov",
+      "title": "Parser and cache checks at different API effort levels",
+      "publisher": "Aleksei Aleinikov",
+      "url": "https://www.alekseialeinikov.com/en/blog/topics/ai/claude-opus-5-6-vs-sonnet-5-6-benchmarks-pricing-fallback",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "claude-56-office",
+      "title": "Repeat trials on email, document questions and CSV cleanup",
+      "publisher": "AI for Mortals",
+      "url": "https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
     }
   ]
 }
