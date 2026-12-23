@@ -3,7 +3,7 @@
 <p align="center"><b>把问题发来，看看手里的模型谁更适合接这项任务。</b></p>
 <p align="center">
   <a href="LICENSE"><img src="assets/badges/license.svg" alt="Apache 2.0 许可证"></a>
-  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="版本 0.5.1"></a>
+  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="版本 0.5.2"></a>
   <a href="skills/promptharbor/SKILL.md"><img src="assets/badges/skill.svg" alt="Agent Skill"></a>
   <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="模型数据 2026-12-23"></a>
 </p>
@@ -97,19 +97,21 @@ $promptharbor 帮我选模型。我要核对两份年报里同一项收入为什
 
 ### 模型目录
 
-截至 **2026-12-23**，可供筛选的型号有 **25 款**，共识别 **49 种任务**。每种任务的实测覆盖不同。[任务覆盖表](docs/COVERAGE.md) · [社区评分与原始报告](docs/COMMUNITY.md)
+截至 **2026-12-23**，可供筛选的型号有 **30 款**，共识别 **49 种任务**。每种任务的实测覆盖不同。[任务覆盖表](docs/COVERAGE.md) · [社区评分与原始报告](docs/COMMUNITY.md)
 
 | 提供方 | 型号 |
 |---|---|
 | OpenAI | GPT-6.3 Astra、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Sol、GPT-6 Luna |
 | Anthropic | Claude Fable 5.2、Opus 5.6、Sonnet 5.6、Opus 5.5、Sonnet 5.5、Haiku 5.5 |
-| Google | Gemini 4 Neon、Carbon、Hydrogen、Gemini 3.8 Flash |
-| Moonshot AI | Kimi K3.1 Pro、Kimi K3 |
+| Google | Gemini Helium、Gemini 4 Neon、Carbon、Hydrogen、Gemini 3.8 Flash |
+| Moonshot AI | Kimi K3.2 Flash、Kimi K3.1 Pro、Kimi K3 |
 | Xiaomi | MiMo-V2.6-Pro、Flash、Pro-UltraSpeed |
-| Z.ai | GLM-5.3、GLM-5.3-Flash |
+| Z.ai | GLM-5.4、GLM-5.3、GLM-5.3-Flash |
 | DeepSeek | DeepSeek-V4.1-Flash（1214） |
-| Alibaba | Qwen3.8-27B |
+| Alibaba | Qwen4-Max、Qwen4-35B-A3B、Qwen3.8-27B |
 | SpaceXSI | Grok 4.7 |
+
+**在网页里用，还是接入自己的程序？** [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) 已在网页、App、Kimi Work 和 Kimi Code 开放，[API 仍需联系销售](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)。需要自助开通 API 或下载权重时，直接说出这个条件，PromptHarbor 就会过滤掉不符合的型号。[查看同一任务的推荐变化](examples/README.md#public-model-access)
 
 **只在两款 Claude 5.6 之间选呢？** 还是上面的图书详情页，先试 Sonnet，它在[网页功能测试](https://www.vals.ai/benchmarks/vibe-code-v1-1-1)中得分更高。如果要跨文件改造现有代码库，Opus 在[仓库变更评测](https://cognition.com/frontiercode)中更占优。[复现这次推荐](examples/README.md#claude-56)
 

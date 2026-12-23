@@ -12,6 +12,7 @@ All fields except `tasks` are optional. Unknown fields fail validation.
   "available_models": ["gpt-6.1-sol", "claude-opus-5-5", "deepseek-v4.1-flash"],
   "input_modalities": ["text"],
   "tools_required": true,
+  "api_required": false,
   "context_tokens": 24000,
   "open_weights_only": false,
   "allow_preview": false,
@@ -37,6 +38,12 @@ job's prompt; otherwise helper output is English. The resolved language is
 included in the result and applies to recommendation reasons, explanations and
 Markdown headings. Supplied notes and original source titles retain their text;
 the host writes its explanations and saved documents in the user's language.
+
+Set `api_required` to `true` for jobs that need a self-service API. This
+excludes client-only models even when their ID is in `available_models`.
+Tool use inside a client is a separate capability. A shared API requirement
+in project `constraints` applies to every part. Use `open_weights_only` for
+local deployment. The host must still check account, plan and region.
 
 `community_weight`: optional number from 0 to 0.4. Omit to use task-specific
 defaults; 0 disables community influence. See [community policy](community.md).

@@ -182,3 +182,18 @@ evaluation fixtures and scoring process are in `evals/`.
   all 11 files in the library project handoff.
 - The restored December 15 models, evidence, sources, community research,
   Chinese translations, taxonomy and policy match the v0.5.0 catalog.
+
+## Public model access · 2026-12-23
+
+- All 158 local tests passed on Windows with Python 3.13.9. The nine new
+  cases cover API and client access, model constraints, price validity,
+  switching, separate design evaluations, community evidence and history.
+- All 76 added records across 29 tasks passed the date checks. The 155
+  expired records and 94 source reviews already in the maintenance queue
+  belong to earlier data. Model, price and community search checks are current.
+- The extracted v0.5.2 package reproduced the API shortlist, the client
+  notice, the Claude 5.6 example and the earlier book page in both languages.
+  All 11 library handoff files matched the saved December 15 output.
+- The original 26 model records, 377 evidence records, 239 sources and 26
+  community search entries were preserved. Seven restored catalog sections
+  matched v0.5.1 for queries dated December 15 and December 22.

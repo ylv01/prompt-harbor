@@ -1,5 +1,36 @@
 # Research log
 
+## December 23, 2026 · Public access across seven providers
+
+We checked the other seven providers already in the catalog. A user must be
+able to use an official client, sign up for an API or obtain published weights.
+A paid plan may be required. Invitations, waitlists and private tests alone
+do not qualify. Account and region limits still apply.
+
+| Provider | Access checked on December 23 |
+|---|---|
+| Moonshot AI | [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) launched on December 22 in Kimi Work, Code, web and app. [The API](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart) requires a sales contact. Weights are forthcoming. |
+| Google | [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) has a stable identifier and free and paid API tiers. Search grounding needs the paid tier. |
+| Z.ai | [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) is available on the API and all Coding Plan tiers. Prices use [Z.ai](https://docs.z.ai/guides/overview/pricing). |
+| Alibaba | [Qwen4-Max](https://www.alibabacloud.com/help/en/model-studio/qwen4-max) and [Qwen4-35B-A3B](https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b) have Model Studio endpoints. We use Singapore International rates through the documented thinking-mode input limits. The [35B checkpoint](https://huggingface.co/Qwen/Qwen4-35B-A3B) is downloadable. |
+| Xiaomi | The [MiMo model log](https://mimo.mi.com/docs/en-US/updates/model) lists the existing V2.6 Pro, Flash and Pro-UltraSpeed endpoints. |
+| DeepSeek | The catalog already tracks [V4.1 Flash 1214](https://api-docs.deepseek.com/news/news261214/). |
+| SpaceXSI | The [Grok model directory](https://docs.grok.com/developers/models) still lists Grok 4.7 as the latest general model. |
+
+We recorded [Arena Frontend](https://arena.ai/leaderboard/code/webdev/frontend)
+and [Reference-Based Design](https://arena.ai/leaderboard/code/webdev/reference-based-design)
+separately from the December 21 model pages. Those votes reflect preferences.
+They establish neither pixel accuracy nor functional correctness. Some intervals
+overlap. The catalog records each model's effort label where available.
+
+For Kimi, [FlowSynt](https://news.flowsynt.com/kimi-k3-2-flash-moonshot-2026-12-22/)
+helped read the launch image. We count the table once as a vendor evaluation.
+[Artificial Analysis](https://artificialanalysis.ai/models/kimi-k3-2-flash) reports
+its own runs. [ifanr](https://www.ifanr.com/1703628) tested interactive demos
+and reconstructing an interface from a recording. These share one origin.
+We reviewed published observations for all five new models without independently
+rerunning the community tests. See [task ratings and sources](COMMUNITY.md).
+
 ## December 23, 2026 · Claude Sonnet 5.6 and Opus 5.6
 
 [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) released

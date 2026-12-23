@@ -1107,6 +1107,213 @@
           }
         ]
       }
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "source_id": "gemini-helium-docs",
+      "status": "available",
+      "verified_on": "2026-12-23",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "context_tokens": 1048576,
+      "tool_calling": true,
+      "open_weights": false,
+      "price_usd_per_million": {
+        "max_input_tokens": 1048576,
+        "input": 1.5,
+        "output": 7.5,
+        "scope": "Standard uncached Gemini API text rates in USD per million. Output includes thinking. Cache and tools billed separately."
+      },
+      "notes": [
+        "Google released gemini-helium on December 18, 2026. The Gemini API and AI Studio have free and paid tiers. Google Search grounding requires a paid tier.",
+        "Text, images, audio, video and documents share 1,048,576 tokens with reasoning and text output. The default output limit is 65,536. Video processing defaults to auto. The Live API is unavailable.",
+        "Thinking levels range from minimal to xhigh with high as the default. Tool access depends on the host. Standard output pricing includes thinking."
+      ],
+      "price_reference": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "source_id": "gemini-helium-docs",
+        "verified_on": "2026-12-23",
+        "tiers": [
+          {
+            "max_input_tokens": 1048576,
+            "input": 1.5,
+            "output": 7.5
+          }
+        ],
+        "notes": {
+          "en": "Standard paid API. Free-tier limits and tool access vary.",
+          "zh-CN": "标准付费 API 单价。免费档位有用量和工具限制。"
+        }
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "provider": "Z.ai",
+      "source_id": "glm54-api",
+      "status": "available",
+      "verified_on": "2026-12-23",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "context_tokens": 1000000,
+      "tool_calling": true,
+      "open_weights": false,
+      "price_usd_per_million": {
+        "max_input_tokens": 1000000,
+        "input": 1.4,
+        "output": 4.4,
+        "scope": "Z.ai standard uncached API. Coding Plan quotas and tools are separate."
+      },
+      "notes": [
+        "Z.ai offers the API and all Coding Plan tiers. Thinking is required. Text, images and videos are supported with up to 128K output tokens.",
+        "On weekly quota plans Z.ai reports 1.5 times the GLM-5.3 allowance. Check the specific plan. No official downloadable checkpoint was verified."
+      ],
+      "price_reference": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "source_id": "glm54-pricing",
+        "verified_on": "2026-12-23",
+        "tiers": [
+          {
+            "max_input_tokens": 1000000,
+            "input": 1.4,
+            "output": 4.4
+          }
+        ],
+        "notes": {
+          "en": "Z.ai standard uncached API. Coding Plan quotas and tools are separate.",
+          "zh-CN": "智谱国际站标准非缓存 API 价格。订阅额度和工具费用另计。"
+        }
+      }
+    },
+    {
+      "id": "qwen4-max",
+      "name": "Qwen4-Max",
+      "provider": "Qwen",
+      "source_id": "qwen4max-api",
+      "status": "available",
+      "verified_on": "2026-12-23",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "context_tokens": 1000000,
+      "tool_calling": true,
+      "open_weights": false,
+      "price_usd_per_million": {
+        "max_input_tokens": 983616,
+        "input": 1.5,
+        "output": 4.5,
+        "scope": "Singapore International list price through the thinking input limit. Global scope differs."
+      },
+      "notes": [
+        "Use qwen4-max directly. The retired preview ID routes here. Model Studio accepts text, images and video. Thinking effort defaults to high.",
+        "The 1M window includes the reply. Input is limited to 983,616 tokens with thinking and 991,808 without. Check output headroom."
+      ],
+      "price_reference": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "source_id": "qwen4max-api",
+        "verified_on": "2026-12-23",
+        "tiers": [
+          {
+            "max_input_tokens": 983616,
+            "input": 1.5,
+            "output": 4.5
+          }
+        ],
+        "notes": {
+          "en": "Singapore International list price through the thinking input limit. Global scope differs.",
+          "zh-CN": "百炼新加坡国际部署标准价，按思考模式输入上限展示。全球部署价格有别。"
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "name": "Qwen4-35B-A3B",
+      "provider": "Qwen",
+      "source_id": "qwen435-api",
+      "status": "available",
+      "verified_on": "2026-12-23",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "context_tokens": 1000000,
+      "tool_calling": true,
+      "open_weights": true,
+      "price_usd_per_million": {
+        "max_input_tokens": 983000,
+        "input": 0.06,
+        "output": 0.36,
+        "scope": "Singapore International API list price through the thinking input limit. Self-hosting has separate costs."
+      },
+      "notes": [
+        "Model Studio accepts text, images and video in a 1M context window. Maximum input is 983K tokens with thinking and 991K without.",
+        "The Apache 2.0 checkpoint has 1,048,576 native context tokens. Local memory needs include the additional embedding tables. Verify runtime support for tools and video."
+      ],
+      "price_reference": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "source_id": "qwen435-api",
+        "verified_on": "2026-12-23",
+        "tiers": [
+          {
+            "max_input_tokens": 983000,
+            "input": 0.06,
+            "output": 0.36
+          }
+        ],
+        "notes": {
+          "en": "Singapore International API list price through the thinking input limit. Self-hosting has separate costs.",
+          "zh-CN": "百炼新加坡国际部署标准价，按思考模式输入上限展示。自部署成本另计。"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "provider": "Moonshot AI",
+      "source_id": "kimi-32-flash-launch",
+      "status": "available",
+      "client_only": true,
+      "verified_on": "2026-12-23",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "context_tokens": 1048576,
+      "tool_calling": true,
+      "open_weights": false,
+      "price_usd_per_million": null,
+      "notes": [
+        "Available in Kimi Web, Work, Code and the app subject to plan and rollout. The API requires contacting sales. No public weights were confirmed.",
+        "Use low or high effort for routine work. Max can run long. Restrict file access when using coding tools. Check the client’s context and upload limits."
+      ],
+      "price_reference": {
+        "currency": "USD",
+        "unit": "per_million_tokens",
+        "source_id": "kimi-32-price",
+        "verified_on": "2026-12-23",
+        "tiers": [],
+        "notes": {
+          "en": "Announced $0.30 / $1.20 only. Check your Kimi plan.",
+          "zh-CN": "预告价 $0.30 / $1.20，客户端用量按会员方案核算。"
+        }
+      }
     }
   ]
 }

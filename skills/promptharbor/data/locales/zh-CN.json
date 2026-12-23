@@ -2298,6 +2298,401 @@
       "setting": "Claude Code 的 medium 档位，关闭工具运行两次。原文附有提示词。",
       "limitations": "仅测试一个培训邮件串。发送草稿前仍需核对收件人和承诺事项。",
       "rating_rationale": "草稿解决了日期冲突，保留了必要的会务信息。"
+    },
+    "gemini-helium-capabilities": {
+      "claim": "稳定版 API 支持音频与文档输入、计算机操作、Google 搜索和结构化输出。",
+      "setting": "需由宿主开启相关工具，搜索增强需付费档位。",
+      "limitations": "功能支持仅说明任务可行，须另测提取和引用的准确性。"
+    },
+    "gemini-helium-repo": {
+      "claim": "在 Antigravity CLI 的 xhigh 档位，FrontierCode 2.0 的合并就绪度加权得分为 37%。",
+      "setting": "共 132 道代码库任务，单独统计的通过率为 40.9%。",
+      "limitations": "榜单取观测到的最佳档位。执行框架和预算可能影响结果，未说明回退设置。"
+    },
+    "gemini-helium-workflow": {
+      "claim": "在 xhigh 档位，Gemini Helium 在 100 个 AutomationBench 流程中有 52 个连续五次通过。",
+      "setting": "Zapier 检查模拟业务应用的最终状态。使用 high 档位时有 48 题五次均通过。",
+      "limitations": "xhigh 档位有 82 题至少一次通过，单次成功不代表稳定。未披露确切发布日期及回退设置。"
+    },
+    "gemini-helium-vals-vibe": {
+      "claim": "在 OpenHands 环境中，Vibe Code Bench 的网页应用流程平均得分为 74.88%。",
+      "setting": "high 档位，沙箱可联网，每题最多 5 小时或 1,000 轮。流程内每个界面步骤都成功才算通过。",
+      "limitations": "自动化流程检查功能行为。视觉设计和截图还原度需另测。回退频率未知。"
+    },
+    "gemini-helium-vals-excel": {
+      "claim": "在金融工作簿测试 EMB v1.1 中，总分为 73.87%。",
+      "setting": "high 档位。Vals 逐格核对模板，按数值、公式和呈现质量评估从零搭建的模型。",
+      "limitations": "估值假设需单独审核。总分的小幅差距不足以下结论。具体工具配置和回退次数未披露。"
+    },
+    "gemini-helium-vals-filings": {
+      "claim": "Finance Agent v2.1 财报研究任务的加权得分为 65.24%。",
+      "setting": "high 档位，使用 EDGAR、网页搜索、页面解析、信息检索、计算器和历史价格六种工具，每题两小时。",
+      "limitations": "关键项出错则整题零分，其他项可得部分分数。结果无法证明交易策略有效。回退次数未知。"
+    },
+    "gemini-helium-vals-legal": {
+      "claim": "在 Legal Research Bench v2 美国法律研究任务中，62.02% 的回答满足全部必要条件。",
+      "setting": "high 档位，使用判例、网络和文档检索。由模型按律师编写的标准评分。",
+      "limitations": "范围限于美国法。应由专业人士核实适用辖区、法律依据和引文。回退次数未知。"
+    },
+    "gemini-helium-terminal": {
+      "claim": "Vals 报告 Terminal-Bench 4.1 的平均通过率为 46.97%。",
+      "setting": "high 档位和 Mini-SWE-agent，66 道任务各运行三次后取平均值。",
+      "limitations": "型号页提供默认推理档位。各次回退设置未知，不同执行框架的结果可能有差异。"
+    },
+    "gemini-helium-video": {
+      "claim": "Google 在 Video-MME-v2 中同时提供视频和音频，分组得分为 64.6%。",
+      "setting": "未启用工具，安全过滤保持开启，报告中选取 Gemini 测试得分最高的推理档位。",
+      "limitations": "部分其他型号仅获得视频帧。请用实际素材核验时间和细节。未给出回退明细。"
+    },
+    "gemini-helium-graph": {
+      "claim": "Google 报告长上下文 GraphWalks 的广度优先搜索 F1 为 86.8%。",
+      "setting": "共 200 道图遍历题，上下文跨度为 25.6 万至 100 万 token，取测试中的最佳档位。",
+      "limitations": "图遍历只能间接反映长文档处理能力。工具和回退细节未披露。"
+    },
+    "gemini-helium-science": {
+      "claim": "Google 报告 Terminal-Bench Science 0.1 的平均奖励为 61%。",
+      "setting": "使用 Antigravity CLI，每题三次，取测试中的最佳推理档位。",
+      "limitations": "仅适合在相同执行框架下比较。报告未列出逐题回退情况。"
+    },
+    "gemini-helium-presentation": {
+      "claim": "AA-Briefcase 给出的 Gemini Helium 文档呈现评分为 1,884 Elo。",
+      "setting": "Artificial Analysis 在 xhigh 档位评估 PDF 和幻灯片的呈现质量。",
+      "limitations": "版面质量对写作能力的参考有限，事实须另行核查。工具和回退细节未完整披露。"
+    },
+    "gemini-helium-community-widget": {
+      "claim": "只要求一个天气组件，却得到一整页仪表盘，温度信息很难找到。",
+      "setting": "Every 团队试用两天，未明确此次运行的推理档位。",
+      "limitations": "单次主观设计评审，文章附有截图。",
+      "rating_rationale": "界面超出需求范围，核心信息不够醒目。"
+    },
+    "gemini-helium-community-debug": {
+      "claim": "Helium 将已有工程升级至 Unreal Engine 5.9，修复五处导入或配置问题并在 Mac 上编译通过。",
+      "setting": "Every 团队试用两天，未明确此次运行的推理档位。",
+      "limitations": "原文展示了一台 Mac 的运行效果，未提供补丁和完整日志。",
+      "rating_rationale": "工程能实际运行，支持它处理这类配置问题的能力。"
+    },
+    "gemini-helium-community-web": {
+      "claim": "单文件骑行动画在 AI Studio 中可运行，支持交互调节，带有视差背景和同步踩踏效果。",
+      "setting": "在 Google AI Studio 用同一需求与 Hydrogen 对照。推理档位和确切发布日期未知。",
+      "limitations": "仅在宿主预览里展示一次，未在其他浏览器独立复测。",
+      "rating_rationale": "网页实际运行并组合了多项要求的交互效果。"
+    },
+    "gemini-helium-community-video": {
+      "claim": "Helium 将舞台意外定位在约 3 分 26 秒至 3 分 28 秒，并指出遮挡的文字难以辨认。",
+      "setting": "在 Google AI Studio 用同一需求与 Hydrogen 对照。推理档位和确切发布日期未知。",
+      "limitations": "仅测一段短发布会视频，没有完整的人工时间标注。",
+      "rating_rationale": "对事件位置和不确定信息的描述有助于核查这段素材。"
+    },
+    "gemini-helium-community-filings": {
+      "claim": "在核查两份年报时，Helium 通过三年累计额反推未单列的年度费用，并复核了相关比率。",
+      "setting": "在 Google AI Studio 用同一需求与 Hydrogen 对照。推理档位和确切发布日期未知。",
+      "limitations": "仅展示一次对比的部分截图，仍需独立核验计算。",
+      "rating_rationale": "交叉计算有帮助，但未提供完整核对过程。"
+    },
+    "gemini-helium-community-go": {
+      "claim": "审查代理发现八处遗漏，修正后的增量搜索通过 Go 项目检查，但高亮对比度不足。",
+      "setting": "Antigravity CLI 的 high 档位，配两名审查代理。确切发布日期未知。",
+      "limitations": "仅测试作者仓库的一项功能，未见公开补丁或受控复跑。",
+      "rating_rationale": "通过多项审查后才通过测试，初次交付仍需验证。"
+    },
+    "glm-5.4-vals-vibe": {
+      "claim": "OpenHands 网页应用流程测试平均得分为 64.11%。",
+      "setting": "max 档位，沙箱可联网，每题最多 5 小时或 1,000 轮。流程内每个界面步骤都成功才算通过。 [Vals 配置](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "OpenHands 检查功能流程，视觉质量需另行评估。 单次运行日期和回退情况未披露。"
+    },
+    "glm-5.4-vals-filings": {
+      "claim": "Finance Agent v2.1 财报研究加权得分为 62.55%。",
+      "setting": "max 档位，使用 EDGAR、网页搜索、页面解析、信息检索、计算器和历史价格六种工具，每题两小时。 [Vals 配置](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "关键项错误则整题零分，未测试交易策略。 单次运行日期和回退情况未披露。"
+    },
+    "glm-5.4-vals-excel": {
+      "claim": "EMB v1.1 金融工作簿任务总得分为 69.95%。",
+      "setting": "max 档位。Vals 逐格核对模板，按数值、公式和呈现质量评估从零搭建的模型。 [Vals 配置](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "结果综合了模板填充和从零建模。需独立验证估值假设。 单次运行日期和回退情况未披露。"
+    },
+    "glm-5.4-vals-terminal": {
+      "claim": "在 Mini-SWE-agent 环境中，Terminal-Bench 4.1 三轮平均通过率为 39.9%。",
+      "setting": "max 档位，Mini-SWE-agent 对 66 题各运行三次。必须通过该题全部验证。 [Vals 配置](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "一项检查未通过即整题零分，结果受执行框架影响。 单次运行日期和回退情况未披露。"
+    },
+    "glm-5.4-vals-legal": {
+      "claim": "在 Legal Research Bench v2 美国法律研究中，53.37% 的回答符合全部要求。",
+      "setting": "max 档位，使用判例、网络和文档检索。由模型按律师编写的标准评分。 [Vals 配置](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "仅覆盖美国法并采用模型评分，须另核实法律依据与适用辖区。 单次运行日期和回退情况未披露。"
+    },
+    "glm-5.4-vals-ioi": {
+      "claim": "IOI v2 三届算法竞赛平均得分为 66.72%。",
+      "setting": "max 档位，离线 OpenCode 和 C++20。每届 6 题，提交前无法查看隐藏测试。 [Vals 配置](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "子任务可获部分分数，结论只适用于竞赛编程。 单次运行日期和回退情况未披露。"
+    },
+    "qwen4-max-vals-vibe": {
+      "claim": "OpenHands 网页应用流程测试平均得分为 74.05%。",
+      "setting": "xhigh 档位，沙箱可联网，每题最多 5 小时或 1,000 轮。流程内每个界面步骤都成功才算通过。 [Vals 配置](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "OpenHands 检查功能流程，视觉质量需另行评估。 单次运行日期和回退情况未披露。"
+    },
+    "qwen4-max-vals-filings": {
+      "claim": "Finance Agent v2.1 财报研究加权得分为 66.68%。",
+      "setting": "xhigh 档位，使用 EDGAR、网页搜索、页面解析、信息检索、计算器和历史价格六种工具，每题两小时。 [Vals 配置](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "关键项错误则整题零分，未测试交易策略。 单次运行日期和回退情况未披露。"
+    },
+    "qwen4-max-vals-excel": {
+      "claim": "EMB v1.1 金融工作簿任务总得分为 70.83%。",
+      "setting": "xhigh 档位。Vals 逐格核对模板，按数值、公式和呈现质量评估从零搭建的模型。 [Vals 配置](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "结果综合了模板填充和从零建模。需独立验证估值假设。 单次运行日期和回退情况未披露。"
+    },
+    "qwen4-max-vals-terminal": {
+      "claim": "在 Mini-SWE-agent 环境中，Terminal-Bench 4.1 三轮平均通过率为 49.49%。",
+      "setting": "xhigh 档位，Mini-SWE-agent 对 66 题各运行三次。必须通过该题全部验证。 [Vals 配置](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "一项检查未通过即整题零分，结果受执行框架影响。 单次运行日期和回退情况未披露。"
+    },
+    "glm-5.4-aa-repo": {
+      "claim": "FrontierCode-AA 2.0 的代码库工程得分为 28.2%。",
+      "setting": "Artificial Analysis，Coding agent，max 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "glm-5.4-aa-workflow": {
+      "claim": "AutomationBench-AA 1.5 的流程自动化得分为 57.6%。",
+      "setting": "Artificial Analysis，Business tools，max 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "glm-5.4-aa-compute": {
+      "claim": "Terminal-Bench-Science 0.1 的科研计算得分为 24.8%。",
+      "setting": "Artificial Analysis，Terminal agent，max 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "glm-5.4-vision": {
+      "claim": "厂商文档列出文本、图像和视频原生输入。",
+      "setting": "支持对应输入格式的客户端通过托管 API 调用。",
+      "limitations": "输入兼容性不能说明文档识别或视频时序推理的实测准确率。"
+    },
+    "qwen4-max-aa-repo": {
+      "claim": "FrontierCode-AA 2.0 的代码库工程得分为 26.5%。",
+      "setting": "Artificial Analysis，Coding agent，未披露逐次推理档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-max-aa-workflow": {
+      "claim": "AutomationBench-AA 1.5 的流程自动化得分为 73.6%。",
+      "setting": "Artificial Analysis，Business tools，未披露逐次推理档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-max-aa-compute": {
+      "claim": "Terminal-Bench-Science 0.1 的科研计算得分为 23.3%。",
+      "setting": "Artificial Analysis，Terminal agent，未披露逐次推理档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-max-vision": {
+      "claim": "厂商文档列出文本、图像和视频原生输入。",
+      "setting": "支持对应输入格式的客户端通过托管 API 调用。",
+      "limitations": "输入兼容性不能说明文档识别或视频时序推理的实测准确率。"
+    },
+    "qwen4-35b-a3b-aa-repo": {
+      "claim": "FrontierCode-AA 2.0 的代码库工程得分为 16.1%。",
+      "setting": "Artificial Analysis，Coding agent，xhigh 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-35b-a3b-aa-workflow": {
+      "claim": "AutomationBench-AA 1.5 的流程自动化得分为 49.1%。",
+      "setting": "Artificial Analysis，Business tools，xhigh 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-35b-a3b-aa-compute": {
+      "claim": "Terminal-Bench-Science 0.1 的科研计算得分为 5.2%。",
+      "setting": "Artificial Analysis，Terminal agent，xhigh 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-35b-a3b-aa-terminal": {
+      "claim": "Terminal-Bench 4.1 的终端任务得分为 21.2%。",
+      "setting": "Artificial Analysis，Terminal agent，xhigh 档位。",
+      "limitations": "该型号的评测问答未列明运行日期、工具预算或回退详情。仅适合同一评测方内对照。"
+    },
+    "qwen4-35b-a3b-vision": {
+      "claim": "厂商文档列出文本、图像和视频原生输入。",
+      "setting": "支持对应输入格式的客户端通过托管 API 调用。",
+      "limitations": "输入兼容性不能说明文档识别或视频时序推理的实测准确率。"
+    },
+    "glm-5.4-community-card": {
+      "claim": "作者肯定了移动端信息卡片的层级，并确认成品采用指定的 1:3 版式。",
+      "setting": "根据群聊截图制作 HTML 卡片，原文附需求和成品。",
+      "limitations": "仅为标准 API 发布前的一次审美评价。客户端和档位未知。",
+      "rating_rationale": "该样例满足明确的版式约束。"
+    },
+    "glm-5.4-community-trade": {
+      "claim": "评测者可在同一界面比较库存、运费和订单期限，无需来回滚动。",
+      "setting": "浏览器贸易模拟任务，包含一轮修改和交互录屏。",
+      "limitations": "仅为标准 API 发布前的一次媒体对比。未报告完整回归测试和推理档位。",
+      "rating_rationale": "同屏布局便于测试者反复决策。"
+    },
+    "qwen4-max-community-retrieve": {
+      "claim": "在 722,029 和 940,357 token 的两次输入中，三条标记信息均被逐字找回。",
+      "setting": "经 OpenCode Go API 使用原文公开的提示词。档位未披露。",
+      "limitations": "单一作者使用人工构造输入，无法证明一般长文档的完整召回能力。",
+      "rating_rationale": "两个长度下均逐字找回，支持定向检索。"
+    },
+    "qwen4-max-community-invoice": {
+      "claim": "模型转录了合成发票，并发现一行多计了 100 美元。",
+      "setting": "经 OpenCode Go API 使用原文公开的提示词。档位未披露。",
+      "limitations": "单一作者使用人工构造输入，无法证明一般长文档的完整召回能力。",
+      "rating_rationale": "转录和修正后的合计数与预设错误一致。"
+    },
+    "qwen4-35b-a3b-community-orders": {
+      "claim": "三次均从群聊中正确提取全部 36 个订单字段，包括改量和取消。",
+      "setting": "RTX 5090 上通过 llama.cpp 运行 Q4_K_M 量化版，三个随机种子，原文附结果表和输出节选。",
+      "limitations": "仅测一种本地量化，每类一道题，托管 API 可能有差异。",
+      "rating_rationale": "六笔有变更的订单均得到一致结果。"
+    },
+    "qwen4-35b-a3b-community-debug": {
+      "claim": "修复 LRU 缓存后，三轮分别通过 14、14 和 10 项隐藏测试，共 14 项。第三轮在淘汰条目时引入类型错误。",
+      "setting": "RTX 5090 上通过 llama.cpp 运行 Q4_K_M 量化版，三个随机种子，原文附结果表和输出节选。",
+      "limitations": "仅测一种本地量化，每类一道题，托管 API 可能有差异。",
+      "rating_rationale": "两次完整修复，一次出现回归，交付前应运行测试。"
+    },
+    "qwen4-35b-a3b-community-writing": {
+      "claim": "三次微小说写作中只有一次满足全部六项约束。另一次耗尽预算，未交付正文。",
+      "setting": "RTX 5090 上通过 llama.cpp 运行 Q4_K_M 量化版，三个随机种子，原文附结果表和输出节选。",
+      "limitations": "仅测一种本地量化，每类一道题，托管 API 可能有差异。",
+      "rating_rationale": "一次没有正文，一次违反约束，交付不稳定。"
+    },
+    "kimi-k3.2-flash-terminal": {
+      "claim": "月之暗面报告的终端任务成绩为 60.6 分（Terminal-Bench 4.1）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。编程评测使用 Claude Code。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-repo": {
+      "claim": "月之暗面报告的仓库工程成绩为 46.2 分（FrontierSWE v2）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。编程评测使用 Claude Code，数据与 FrontierCode 分开记录。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-science": {
+      "claim": "月之暗面报告的科研计算成绩为 47.1 分（Terminal-Bench-Science 0.1）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。表中未逐项说明重试与评分细节。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-desktop": {
+      "claim": "月之暗面报告的桌面操作成绩为 82.1 分（OSWorld 2.1）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。各次运行的部署方式和桌面权限未知。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-workflow": {
+      "claim": "月之暗面报告的业务流程成绩为 76 分（AutomationBench-AA release table, 2026-12-22）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。工具定义和各流程的尝试次数未披露。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-chart": {
+      "claim": "月之暗面报告的使用 Python 读图成绩为 88.4 分（Chartography Python enabled）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。允许使用 Python 辅助分析图表。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-chart-base": {
+      "claim": "月之暗面报告的基础读图成绩为 59.6 分（Chartography base row）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。这是基础读图成绩，与允许使用 Python 的结果分开记录。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-spatial": {
+      "claim": "月之暗面报告的空间推理成绩为 42.3 分（BenchCAD 2.1）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。该项工具配置未知。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-spreadsheet": {
+      "claim": "月之暗面报告的金融电子表格成绩为 61 分（Kimi Finance Bench internal Excel Modeling）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。厂商内部工作簿测试，未找到可公开复跑的完整题集。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-gpqa": {
+      "claim": "月之暗面报告的研究生水平科学问答成绩为 93.2 分（GPQA Diamond）。",
+      "setting": "max 档位，温度 1.0，top-p 0.95。科学选择题无法充分反映实验能力。",
+      "limitations": "厂商测量，未披露回退细节。需结合实际客户端与推理档位复核。"
+    },
+    "kimi-k3.2-flash-native-input": {
+      "claim": "Kimi 原生支持图像和视频输入。月之暗面列出了文档处理和信息抽取场景。",
+      "setting": "支持上传媒体的 Kimi 客户端。",
+      "limitations": "上下文长度无法证明时间定位或信息抽取的准确率。"
+    },
+    "kimi-k3.2-flash-support": {
+      "claim": "月之暗面列出的用途包括文献整理、数据清洗和财报指标提取。",
+      "setting": "厂商描述的客户端任务。",
+      "limitations": "请对照原文核实数字与来源。应用场景说明不衡量正确率。"
+    },
+    "kimi-k3.2-flash-community-three": {
+      "claim": "爱范儿在生成的 Three.js 游泳馆中自由移动，并在编钟展厅网页中触发了合成钟声。",
+      "setting": "Kimi Code 的 high 档位，原文展示了实际画面。",
+      "limitations": "案例来自同一媒体，客户端工具和追加修改均可能影响结果。未独立复跑。",
+      "rating_rationale": "移动、光照和因操作而变化的声音在这些案例中均可用，支持交互原型设计。"
+    },
+    "kimi-k3.2-flash-community-recording": {
+      "claim": "作者提供音乐年度回顾录屏，生成的可编辑页面还原了布局和动效，后续局部修改也保留了此前的效果。",
+      "setting": "Kimi Code 的 high 档位，原文展示了实际画面。",
+      "limitations": "案例来自同一媒体，客户端工具和追加修改均可能影响结果。未独立复跑。",
+      "rating_rationale": "作者可查看源码并修改成品，但没有逐个屏幕尺寸测量像素差异。"
+    },
+    "kimi-k3.2-flash-aa-repo": {
+      "claim": "Artificial Analysis 的仓库工程评测 FrontierCode-AA 2.0 得分为 30.3%。",
+      "setting": "Artificial Analysis 测试环境，max 档位。",
+      "limitations": "未披露具体运行日期、工具预算和回退情况。评测方在公共 API 开通前已获得模型访问权限。"
+    },
+    "kimi-k3.2-flash-aa-workflow": {
+      "claim": "Artificial Analysis 的工具工作流评测 AutomationBench-AA 1.5 得分为 75.7%。",
+      "setting": "Artificial Analysis 测试环境，max 档位。",
+      "limitations": "未披露具体运行日期、工具预算和回退情况。评测方在公共 API 开通前已获得模型访问权限。"
+    },
+    "kimi-k3.2-flash-aa-terminal": {
+      "claim": "Artificial Analysis 的终端任务评测 Terminal-Bench 4.1 得分为 57.1%。",
+      "setting": "Artificial Analysis 测试环境，max 档位。",
+      "limitations": "未披露具体运行日期、工具预算和回退情况。评测方在公共 API 开通前已获得模型访问权限。"
+    },
+    "kimi-k3.2-flash-aa-compute": {
+      "claim": "Artificial Analysis 的科研计算评测 Terminal-Bench-Science 0.1 得分为 33.3%。",
+      "setting": "Artificial Analysis 测试环境，max 档位。",
+      "limitations": "未披露具体运行日期、工具预算和回退情况。评测方在公共 API 开通前已获得模型访问权限。"
+    },
+    "kimi-k3.2-flash-arena-frontend-2026-12-21": {
+      "claim": "Kimi K3.2 Flash (Max) 的前端偏好评分为 1,801 ± 21。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/kimi-k3.2-flash-max-fgpl)",
+      "limitations": "偏好受设置影响。误差区间重叠时无法断定胜负，也不能保证交互可用。"
+    },
+    "gemini-helium-arena-frontend-2026-12-21": {
+      "claim": "Gemini Helium (xHigh) 的前端偏好评分为 1,782 ± 15。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/gemini-helium-xhigh-u26j)",
+      "limitations": "偏好受设置影响。误差区间重叠时无法断定胜负，也不能保证交互可用。"
+    },
+    "glm-5.4-arena-frontend-2026-12-21": {
+      "claim": "GLM-5.4 (Max) 的前端偏好评分为 1,728 ± 12。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/glm-5.4-max-19ae)",
+      "limitations": "偏好受设置影响。误差区间重叠时无法断定胜负，也不能保证交互可用。"
+    },
+    "qwen4-max-arena-frontend-2026-12-21": {
+      "claim": "Qwen4-Max (xHigh) 的前端偏好评分为 1,766 ± 13。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-max-xhigh-lm5r)",
+      "limitations": "偏好受设置影响。误差区间重叠时无法断定胜负，也不能保证交互可用。"
+    },
+    "qwen4-35b-a3b-arena-frontend-2026-12-21": {
+      "claim": "Qwen4-35B-A3B 的前端偏好评分为 1,582 ± 22。",
+      "setting": "12 月 21 日榜单的两两偏好投票。未列出推理档位。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-35b-a3b-i3mi)",
+      "limitations": "偏好受设置影响。误差区间重叠时无法断定胜负，也不能保证交互可用。"
+    },
+    "kimi-k3.2-flash-arena-reference-based-design-2026-12-21": {
+      "claim": "Kimi K3.2 Flash (Max) 在参考现有界面的设计任务中获得 1,779 分的偏好评分。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/kimi-k3.2-flash-max-fgpl)",
+      "limitations": "投票反映布局和风格的相似程度。请另行对照原稿核实像素位置与交互。"
+    },
+    "gemini-helium-arena-reference-based-design-2026-12-21": {
+      "claim": "Gemini Helium (xHigh) 在参考现有界面的设计任务中获得 1,798 分的偏好评分。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/gemini-helium-xhigh-u26j)",
+      "limitations": "投票反映布局和风格的相似程度。请另行对照原稿核实像素位置与交互。"
+    },
+    "glm-5.4-arena-reference-based-design-2026-12-21": {
+      "claim": "GLM-5.4 (Max) 在参考现有界面的设计任务中获得 1,713 分的偏好评分。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/glm-5.4-max-19ae)",
+      "limitations": "投票反映布局和风格的相似程度。请另行对照原稿核实像素位置与交互。"
+    },
+    "qwen4-max-arena-reference-based-design-2026-12-21": {
+      "claim": "Qwen4-Max (xHigh) 在参考现有界面的设计任务中获得 1,748 分的偏好评分。",
+      "setting": "12 月 21 日榜单的两两偏好投票。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-max-xhigh-lm5r)",
+      "limitations": "投票反映布局和风格的相似程度。请另行对照原稿核实像素位置与交互。"
+    },
+    "qwen4-35b-a3b-arena-reference-based-design-2026-12-21": {
+      "claim": "Qwen4-35B-A3B 在参考现有界面的设计任务中获得 1,587 分的偏好评分。",
+      "setting": "12 月 21 日榜单的两两偏好投票。未列出推理档位。[型号分项](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-35b-a3b-i3mi)",
+      "limitations": "投票反映布局和风格的相似程度。请另行对照原稿核实像素位置与交互。"
     }
   },
   "models": {
@@ -2483,6 +2878,37 @@
         "支持文本和图像输入、文本输出。API 上下文为 100 万 token，最多输出 12.8 万 token。自适应思考始终开启，默认档位为 medium。",
         "请核对组织权限。Claude API 默认要求保留数据 30 天，符合零数据保留条件的组织除外。",
         "部分请求可能回退到较早的 Claude 型号。请核对实际工具权限和任务用量。"
+      ]
+    },
+    "gemini-helium": {
+      "notes": [
+        "Google 于 2026 年 12 月 18 日发布稳定版 gemini-helium。Gemini API 和 AI Studio 均有免费及付费档位，Google 搜索增强需付费档位。",
+        "文本、图像、音频、视频和文档与推理及文本输出共用 1,048,576 个 token，默认最多输出 65,536 个 token。视频处理默认为 auto，不支持 Live API。",
+        "思考档位从 minimal 到 xhigh，默认为 high。工具权限取决于宿主，标准输出价格包含思考 token。"
+      ]
+    },
+    "glm-5.4": {
+      "notes": [
+        "智谱提供标准 API，所有 Coding Plan 档位均可用。必须开启思考。支持文本、图像和视频输入，最多输出 12.8 万 token。",
+        "按周计量的套餐中，智谱标注该型号用量为 GLM-5.3 的 1.5 倍。具体以套餐为准。未核实到可下载的官方权重。"
+      ]
+    },
+    "qwen4-max": {
+      "notes": [
+        "请直接使用 qwen4-max，已停用的预览版 ID 也会转到该型号。百炼支持文本、图片和视频，默认思考档位为 high。",
+        "100 万 token 的窗口包含回复。开启思考时最多输入 983,616 token，关闭时最多输入 991,808 token，需为回复预留空间。"
+      ]
+    },
+    "qwen4-35b-a3b": {
+      "notes": [
+        "百炼支持文本、图像和视频，窗口为 100 万 token。思考模式最多输入 98.3 万 token，非思考模式 99.1 万。",
+        "Apache 2.0 权重原生窗口为 1,048,576 token。本地运行还要考虑额外嵌入表所占的内存。请核实推理框架的工具与视频支持。"
+      ]
+    },
+    "kimi-k3.2-flash": {
+      "notes": [
+        "可通过 Kimi 网页、App、Work 和 Code 使用，具体权限取决于套餐与上线进度。API 需要联系销售，尚未核实有公开权重。",
+        "日常任务建议使用 low 或 high，max 可能耗时很长。使用编程工具时请限制文件访问范围，并核对客户端的上下文及上传限制。"
       ]
     }
   }

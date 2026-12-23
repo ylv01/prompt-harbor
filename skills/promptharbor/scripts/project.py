@@ -28,7 +28,7 @@ def contained(base, value):
 
 def task_job(project, task):
     constraints = project.get('constraints', {})
-    for key in ('available_models', 'open_weights_only', 'allow_preview', 'max_input_price', 'max_output_price'):
+    for key in ('available_models', 'api_required', 'open_weights_only', 'allow_preview', 'max_input_price', 'max_output_price'):
         require(key not in constraints or key not in task['job'] or constraints[key] == task['job'][key],
                 'Task cannot override shared hard constraint: ' + key)
     return {**constraints, **task['job']}

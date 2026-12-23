@@ -28,6 +28,9 @@ def price_reference(model, sources, policy, today, language='en', context_tokens
               'currency': 'USD', 'unit': 'per_million_tokens', 'tiers': [],
               'source': None, 'context_tokens': context_tokens, 'note': None, 'valid_until': None}
     def finish():
+        # Never show a future API quote if its source or validity checks failed.
+        if model.get('client_only') and result['status'] == 'unknown':
+            result['note'] = None
         if result['note']:
             result['text'] += ' · ' + result['note']
         return result
@@ -56,6 +59,9 @@ def price_reference(model, sources, policy, today, language='en', context_tokens
             return finish()
     if age < 0 or age > policy['metadata_max_age_days']:
         result['text'] = say('Unknown — price reference needs refresh')
+        return finish()
+    if model.get('client_only'):
+        result.update(status='unavailable', text=say('API not publicly available'))
         return finish()
     tiers = raw.get('tiers')
     if not isinstance(tiers, list) or not tiers:
@@ -90,13 +96,13 @@ def price_reference(model, sources, policy, today, language='en', context_tokens
 
 
 def price_refresh_due(model, policy, today):
-    """Track dated priced records, without treating missing prices as overdue."""
+    """Track active quotes and dated client access notices, ignoring missing prices."""
     if 'price_reference' in model:
         raw = model['price_reference']
     else:
         legacy = model.get('price_usd_per_million')
         raw = {'verified_on': model.get('verified_on'), 'tiers': [legacy]} if legacy else None
-    if not isinstance(raw, dict) or not raw.get('tiers'):
+    if not isinstance(raw, dict) or not (raw.get('tiers') or model.get('client_only')):
         return False
     try:
         age = (today - date.fromisoformat(raw['verified_on'])).days

@@ -10197,6 +10197,1955 @@
           "assessed_on": "2026-12-23"
         }
       }
+    },
+    {
+      "id": "gemini-helium-capabilities",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-docs",
+      "kind": "official_capability",
+      "claim": "The stable API accepts audio and documents and supports computer use, Google Search and structured output.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "audio.understand",
+        "agent.computer",
+        "research.web",
+        "vision.document",
+        "data.extract"
+      ],
+      "measurement": null,
+      "setting": "Enable the required tools in the host. Search grounding requires a paid tier.",
+      "limitations": "These features establish feasibility only. Test extraction and source accuracy separately.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-repo",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-cognition",
+      "kind": "independent_eval",
+      "claim": "FrontierCode 2.0 reports a 37% weighted mergeability score with Antigravity CLI at xhigh.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode",
+        "version": "2.0, 132-task all set",
+        "metric": "aggregate mergeability score",
+        "value": 37,
+        "unit": "percent",
+        "protocol": "Antigravity CLI at xhigh on 132 tasks, blocking failures score zero"
+      },
+      "setting": "132 repository tasks. The separate pass rate was 40.9%.",
+      "limitations": "The board reports the best observed effort. Other harnesses and budgets can differ. Fallback is unspecified.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-workflow",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-zapier",
+      "kind": "independent_eval",
+      "claim": "Gemini Helium passed all five runs on 52 of 100 AutomationBench workflows at xhigh.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench",
+        "version": "1.5",
+        "metric": "pass^5",
+        "value": 52,
+        "unit": "percent",
+        "protocol": "Zapier, xhigh, 100 tasks, five trials in simulated applications"
+      },
+      "setting": "Zapier checked the resulting state across simulated business applications. High effort passed all five runs on 48 tasks.",
+      "limitations": "82 tasks passed at least once at xhigh. A single success can mask inconsistent execution. Exact publication day and fallback settings are unspecified.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-vals-vibe",
+      "model_id": "gemini-helium",
+      "source_id": "claude-56-vals-vibe",
+      "kind": "independent_eval",
+      "claim": "Vibe Code Bench averaged 74.88% on web app workflows with OpenHands.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Vibe Code Bench",
+        "version": "1.1.1",
+        "metric": "mean app workflow test score",
+        "value": 74.88,
+        "unit": "percent",
+        "protocol": "High, modified OpenHands, five hours or 1,000 turns, automated UI checks"
+      },
+      "setting": "High effort, sandbox with web access, at most five hours or 1,000 turns. A workflow passes only when every UI step succeeds.",
+      "limitations": "Automated workflows cover behavior. Assess design and screenshot fidelity separately. Fallback frequency is unknown.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-vibe-2026-12-22"
+    },
+    {
+      "id": "gemini-helium-vals-excel",
+      "model_id": "gemini-helium",
+      "source_id": "claude-56-vals-excel",
+      "kind": "independent_eval",
+      "claim": "The overall financial workbook score on EMB v1.1 was 73.87%.",
+      "direct_tasks": [
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [
+        "finance.valuation"
+      ],
+      "measurement": {
+        "benchmark": "Excel Modeling Benchmark",
+        "version": "1.1",
+        "metric": "overall workbook score",
+        "value": 73.87,
+        "unit": "percent",
+        "protocol": "High, financial Excel models, template cell matching and scratch rubric"
+      },
+      "setting": "High effort. Vals checks template cells exactly and grades newly built models on values, formulas and presentation.",
+      "limitations": "Check valuation assumptions separately. A small overall difference is inconclusive. Exact tool configuration and fallback counts are unspecified.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-excel-2026-12-22"
+    },
+    {
+      "id": "gemini-helium-vals-filings",
+      "model_id": "gemini-helium",
+      "source_id": "claude-56-vals-filings",
+      "kind": "independent_eval",
+      "claim": "Finance Agent v2.1 awarded 65.24% weighted credit for financial research.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1",
+        "metric": "dealbreaker-gated weighted partial credit",
+        "value": 65.24,
+        "unit": "percent",
+        "protocol": "High, shared six-tool harness, two-hour limit, critical misses zero the question"
+      },
+      "setting": "High effort with EDGAR, web search, page parsing, retrieval, calculator and price history. Two hours per task.",
+      "limitations": "A critical miss zeros the question. Other checks allow partial credit. This says little about trading strategies. Fallback counts are unknown.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-filings-2026-12-22"
+    },
+    {
+      "id": "gemini-helium-vals-legal",
+      "model_id": "gemini-helium",
+      "source_id": "claude-56-vals-legal",
+      "kind": "independent_eval",
+      "claim": "On Legal Research Bench v2, 62.02% of US law answers met every required criterion.",
+      "direct_tasks": [
+        "professional.legal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Legal Research Bench",
+        "version": "v2",
+        "metric": "all-pass accuracy",
+        "value": 62.02,
+        "unit": "percent",
+        "protocol": "High, US law, search and document tools, LLM judge, all rubric items required"
+      },
+      "setting": "High effort with case law, web and document retrieval. A model judge checks a lawyer-authored rubric.",
+      "limitations": "Limited to US law. Verify the jurisdiction, authorities and citations with a professional. Fallback counts are unknown.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "claude-56-legal-2026-12-22"
+    },
+    {
+      "id": "gemini-helium-terminal",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-vals",
+      "kind": "independent_eval",
+      "claim": "Vals reports a 46.97% average pass rate on Terminal-Bench 4.1.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "avg@3 pass rate",
+        "value": 46.97,
+        "unit": "percent",
+        "protocol": "Vals, high, Mini-SWE-agent, 66 tasks, three runs per task"
+      },
+      "setting": "High effort in Mini-SWE-agent. Vals averaged three runs on each of 66 tasks.",
+      "limitations": "The model page reports the default effort. Individual fallback settings are unknown. Other harnesses differ.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-video",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-card",
+      "kind": "vendor_eval",
+      "claim": "Google measured a 64.6% group score on Video-MME-v2 using both video and audio.",
+      "direct_tasks": [
+        "vision.video"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Video-MME",
+        "version": "v2",
+        "metric": "group score",
+        "value": 64.6,
+        "unit": "percent",
+        "protocol": "Gemini API, video plus audio, no tools, best tested effort"
+      },
+      "setting": "No tools. Google reports the best tested Gemini thinking level with safety filters on.",
+      "limitations": "Some other models received frames only. Test timing and detail on the intended recordings. No fallback breakdown is given.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-graph",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-card",
+      "kind": "vendor_eval",
+      "claim": "Google reports 86.8% BFS F1 on long GraphWalks problems.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "context.retrieve",
+        "context.synthesis"
+      ],
+      "measurement": {
+        "benchmark": "GraphWalks",
+        "version": "256K–1M, December 2026",
+        "metric": "BFS F1",
+        "value": 86.8,
+        "unit": "percent",
+        "protocol": "Google, 200 problems, best tested effort"
+      },
+      "setting": "200 graph tasks spanning 256K to 1M tokens. Google reports the best tested effort.",
+      "limitations": "Graph traversal is an indirect signal for long-document work. Tool and fallback details are unspecified.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-science",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-card",
+      "kind": "vendor_eval",
+      "claim": "Google reports 61% mean reward on Terminal-Bench Science 0.1.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [
+        "science.reasoning"
+      ],
+      "measurement": {
+        "benchmark": "Terminal-Bench Science",
+        "version": "0.1",
+        "metric": "average reward",
+        "value": 61,
+        "unit": "percent",
+        "protocol": "Google, Antigravity CLI, three attempts per task"
+      },
+      "setting": "Antigravity CLI, three attempts per task, best tested effort.",
+      "limitations": "Compare only under the same harness. The report omits per-task fallback details.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-presentation",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-aa",
+      "kind": "independent_eval",
+      "claim": "AA-Briefcase reports a presentation rating of 1,884 Elo for Gemini Helium.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "writing.professional"
+      ],
+      "measurement": {
+        "benchmark": "AA-Briefcase",
+        "version": "December 2026",
+        "metric": "Presentation Elo",
+        "value": 1884,
+        "unit": "Elo",
+        "protocol": "Artificial Analysis, xhigh, visual quality of work products"
+      },
+      "setting": "Artificial Analysis evaluated PDF and slide presentation quality at xhigh.",
+      "limitations": "Presentation quality offers limited evidence about writing. Check claims separately. Full tool and fallback details were unavailable.",
+      "reported_on": "2026-12-18",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "gemini-helium-community-widget",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-every",
+      "kind": "community_test",
+      "claim": "A request for one weather widget produced a dashboard where the temperature was hard to locate.",
+      "direct_tasks": [
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Two-day evaluation by Every. The exact effort for this run is unclear.",
+      "limitations": "One subjective design review with an example screenshot.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "Tyler Nishida",
+        "origin_id": "every-tyler-nishida",
+        "grade": "artifact_report",
+        "stance": "negative",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up"
+        ],
+        "rating": {
+          "value": 4,
+          "rationale": "The design buried the primary information and exceeded the requested scope.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "gemini-helium-community-debug",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-every",
+      "kind": "community_test",
+      "claim": "Helium upgraded an existing project to Unreal Engine 5.9, fixed five import or setup issues and compiled it on a Mac.",
+      "direct_tasks": [
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Two-day evaluation by Every. The exact effort for this run is unclear.",
+      "limitations": "The article shows the result on one Mac. The patch and full logs were unavailable.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "Tyler Nishida",
+        "origin_id": "every-tyler-nishida",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "A working build is useful recovery evidence for this particular setup.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "gemini-helium-community-web",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-leikeji",
+      "kind": "community_test",
+      "claim": "The single-file cycling animation ran in AI Studio with interactive controls, parallax and coordinated pedaling.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Google AI Studio trial against Hydrogen on identical prompts. Effort and exact publication day are unknown.",
+      "limitations": "One demonstration in the host preview. Other browsers were not tested independently.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "TSknight",
+        "origin_id": "leikeji-tsknight",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.leikeji.com/article/81263"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "The animation combined multiple requested behaviors in a working page.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "gemini-helium-community-video",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-leikeji",
+      "kind": "community_test",
+      "claim": "Helium located a stage mishap near 3:26–3:28 and flagged obscured text as unclear.",
+      "direct_tasks": [
+        "vision.video"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Google AI Studio trial against Hydrogen on identical prompts. Effort and exact publication day are unknown.",
+      "limitations": "One short presentation clip, without a comprehensive set of annotated timestamps.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "TSknight",
+        "origin_id": "leikeji-tsknight",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.leikeji.com/article/81263"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "The event location and uncertainty reporting are useful on this clip.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "gemini-helium-community-filings",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-leikeji",
+      "kind": "community_test",
+      "claim": "Across two annual reports Helium reconstructed an omitted annual expense from a three-year total and checked the implied ratio.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [
+        "context.synthesis"
+      ],
+      "measurement": null,
+      "setting": "Google AI Studio trial against Hydrogen on identical prompts. Effort and exact publication day are unknown.",
+      "limitations": "Selected screenshots of one comparison. The underlying calculations require independent validation.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "TSknight",
+        "origin_id": "leikeji-tsknight",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.leikeji.com/article/81263"
+        ],
+        "rating": {
+          "value": 7,
+          "rationale": "The cross-check is useful, though the complete audit trail was unavailable.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "gemini-helium-community-go",
+      "model_id": "gemini-helium",
+      "source_id": "gemini-helium-go",
+      "kind": "community_test",
+      "claim": "Incremental search passed the Go project checks after review agents found eight gaps. Highlight contrast was weak.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Antigravity CLI at high effort with two review agents. Publication day unavailable.",
+      "limitations": "One feature in the author’s repository, without public patches or a controlled rerun.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "u/Horror_Director5330",
+        "origin_id": "reddit-horror-director5330",
+        "grade": "firsthand",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [],
+        "rating": {
+          "value": 6.5,
+          "rationale": "Tests passed after substantial review. Check behavior before accepting an initial patch.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "glm-5.4-vals-vibe",
+      "model_id": "glm-5.4",
+      "source_id": "claude-56-vals-vibe",
+      "kind": "independent_eval",
+      "claim": "OpenHands web app workflow tests averaged 64.11%.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Vibe Code Bench",
+        "version": "1.1.1",
+        "metric": "mean app workflow test score",
+        "value": 64.11,
+        "unit": "percent",
+        "protocol": "max, modified OpenHands, five hours or 1,000 turns, automated UI checks"
+      },
+      "setting": "max effort, sandbox with web access, at most five hours or 1,000 turns. A workflow passes only when every UI step succeeds. [Vals configuration](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "OpenHands tests functional steps. Review visual quality separately. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-vals-filings",
+      "model_id": "glm-5.4",
+      "source_id": "claude-56-vals-filings",
+      "kind": "independent_eval",
+      "claim": "Finance Agent v2.1 awarded 62.55% weighted credit for filing research.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1",
+        "metric": "dealbreaker-gated weighted partial credit",
+        "value": 62.55,
+        "unit": "percent",
+        "protocol": "max, shared six-tool harness, two-hour limit, critical misses zero the question"
+      },
+      "setting": "max effort with EDGAR, web search, page parsing, retrieval, calculator and price history. Two hours per task. [Vals configuration](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "Critical errors zero the question. No trading strategy was tested. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-vals-excel",
+      "model_id": "glm-5.4",
+      "source_id": "claude-56-vals-excel",
+      "kind": "independent_eval",
+      "claim": "EMB v1.1 awarded 69.95% overall on financial workbooks.",
+      "direct_tasks": [
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [
+        "finance.valuation"
+      ],
+      "measurement": {
+        "benchmark": "Excel Modeling Benchmark",
+        "version": "1.1",
+        "metric": "overall workbook score",
+        "value": 69.95,
+        "unit": "percent",
+        "protocol": "max, financial Excel models, template cell matching and scratch rubric"
+      },
+      "setting": "max effort. Vals checks template cells exactly and grades newly built models on values, formulas and presentation. [Vals configuration](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "Template accuracy and scratch workbooks contribute. Check assumptions independently. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-vals-terminal",
+      "model_id": "glm-5.4",
+      "source_id": "claude-56-vals-terminal",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench 4.1 averaged 39.9% across three Mini-SWE-agent runs.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "avg@3 pass rate",
+        "value": 39.9,
+        "unit": "percent",
+        "protocol": "max, Mini-SWE-agent, 66 tasks, three runs per task, full verifier pass"
+      },
+      "setting": "max effort, Mini-SWE-agent, three runs on each of 66 tasks. Each verifier requires a full pass. [Vals configuration](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "One failed verifier check zeroes the task. Results depend on the harness. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-vals-legal",
+      "model_id": "glm-5.4",
+      "source_id": "claude-56-vals-legal",
+      "kind": "independent_eval",
+      "claim": "On Legal Research Bench v2, 53.37% of US legal research answers met all requirements.",
+      "direct_tasks": [
+        "professional.legal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Legal Research Bench",
+        "version": "v2",
+        "metric": "all-pass accuracy",
+        "value": 53.37,
+        "unit": "percent",
+        "protocol": "max, US law, search and document tools, LLM judge, all rubric items required"
+      },
+      "setting": "max effort with case law, web and document retrieval. A model judge checks a lawyer-authored rubric. [Vals configuration](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "The US law rubric uses model grading. Check authorities and jurisdiction separately. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-vals-ioi",
+      "model_id": "glm-5.4",
+      "source_id": "claude-56-vals-ioi",
+      "kind": "independent_eval",
+      "claim": "IOI v2 gave a mean score of 66.72% across three years.",
+      "direct_tasks": [
+        "software.algorithm"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "IOI",
+        "version": "v2",
+        "metric": "mean olympiad score",
+        "value": 66.72,
+        "unit": "percent",
+        "protocol": "max, offline OpenCode, C++20, 18 problems, official subtask grading"
+      },
+      "setting": "max effort in offline OpenCode with C++20. Six problems per year with hidden tests withheld until grading. [Vals configuration](https://www.vals.ai/models/zai_glm-5.4)",
+      "limitations": "Subtasks receive partial credit. This is a programming contest. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-vals-vibe",
+      "model_id": "qwen4-max",
+      "source_id": "claude-56-vals-vibe",
+      "kind": "independent_eval",
+      "claim": "OpenHands web app workflow tests averaged 74.05%.",
+      "direct_tasks": [
+        "software.frontend"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Vibe Code Bench",
+        "version": "1.1.1",
+        "metric": "mean app workflow test score",
+        "value": 74.05,
+        "unit": "percent",
+        "protocol": "xhigh, modified OpenHands, five hours or 1,000 turns, automated UI checks"
+      },
+      "setting": "xhigh effort, sandbox with web access, at most five hours or 1,000 turns. A workflow passes only when every UI step succeeds. [Vals configuration](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "OpenHands tests functional steps. Review visual quality separately. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-vals-filings",
+      "model_id": "qwen4-max",
+      "source_id": "claude-56-vals-filings",
+      "kind": "independent_eval",
+      "claim": "Finance Agent v2.1 awarded 66.68% weighted credit for filing research.",
+      "direct_tasks": [
+        "finance.filings"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Finance Agent",
+        "version": "2.1",
+        "metric": "dealbreaker-gated weighted partial credit",
+        "value": 66.68,
+        "unit": "percent",
+        "protocol": "xhigh, shared six-tool harness, two-hour limit, critical misses zero the question"
+      },
+      "setting": "xhigh effort with EDGAR, web search, page parsing, retrieval, calculator and price history. Two hours per task. [Vals configuration](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "Critical errors zero the question. No trading strategy was tested. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-vals-excel",
+      "model_id": "qwen4-max",
+      "source_id": "claude-56-vals-excel",
+      "kind": "independent_eval",
+      "claim": "EMB v1.1 awarded 70.83% overall on financial workbooks.",
+      "direct_tasks": [
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [
+        "finance.valuation"
+      ],
+      "measurement": {
+        "benchmark": "Excel Modeling Benchmark",
+        "version": "1.1",
+        "metric": "overall workbook score",
+        "value": 70.83,
+        "unit": "percent",
+        "protocol": "xhigh, financial Excel models, template cell matching and scratch rubric"
+      },
+      "setting": "xhigh effort. Vals checks template cells exactly and grades newly built models on values, formulas and presentation. [Vals configuration](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "Template accuracy and scratch workbooks contribute. Check assumptions independently. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-vals-terminal",
+      "model_id": "qwen4-max",
+      "source_id": "claude-56-vals-terminal",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench 4.1 averaged 49.49% across three Mini-SWE-agent runs.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "avg@3 pass rate",
+        "value": 49.49,
+        "unit": "percent",
+        "protocol": "xhigh, Mini-SWE-agent, 66 tasks, three runs per task, full verifier pass"
+      },
+      "setting": "xhigh effort, Mini-SWE-agent, three runs on each of 66 tasks. Each verifier requires a full pass. [Vals configuration](https://www.vals.ai/models/alibaba_qwen4-max)",
+      "limitations": "One failed verifier check zeroes the task. Results depend on the harness. Individual run dates and fallback use are unspecified.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-aa-repo",
+      "model_id": "glm-5.4",
+      "source_id": "glm-5.4-aa",
+      "kind": "independent_eval",
+      "claim": "FrontierCode-AA 2.0 scored 28.2% on repository engineering.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode-AA",
+        "version": "2.0",
+        "metric": "reported task score",
+        "value": 28.2,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Coding agent, max"
+      },
+      "setting": "Artificial Analysis. Coding agent, max.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-aa-workflow",
+      "model_id": "glm-5.4",
+      "source_id": "glm-5.4-aa",
+      "kind": "independent_eval",
+      "claim": "AutomationBench-AA 1.5 scored 57.6% on workflow automation.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench-AA",
+        "version": "1.5",
+        "metric": "reported task score",
+        "value": 57.6,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Business tools, max"
+      },
+      "setting": "Artificial Analysis. Business tools, max.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-aa-compute",
+      "model_id": "glm-5.4",
+      "source_id": "glm-5.4-aa",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench-Science 0.1 scored 24.8% on scientific computation.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1",
+        "metric": "reported task score",
+        "value": 24.8,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Terminal agent, max"
+      },
+      "setting": "Artificial Analysis. Terminal agent, max.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-vision",
+      "model_id": "glm-5.4",
+      "source_id": "glm54-api",
+      "kind": "official_capability",
+      "claim": "The provider documents native video and image input alongside text.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "vision.video",
+        "vision.document"
+      ],
+      "measurement": null,
+      "setting": "Hosted API with a compatible client.",
+      "limitations": "Input compatibility gives no measured accuracy for document reading or temporal reasoning.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-aa-repo",
+      "model_id": "qwen4-max",
+      "source_id": "qwen4-max-aa",
+      "kind": "independent_eval",
+      "claim": "FrontierCode-AA 2.0 scored 26.5% on repository engineering.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode-AA",
+        "version": "2.0",
+        "metric": "reported task score",
+        "value": 26.5,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Coding agent, effort unspecified per run"
+      },
+      "setting": "Artificial Analysis. Coding agent, effort unspecified per run.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-aa-workflow",
+      "model_id": "qwen4-max",
+      "source_id": "qwen4-max-aa",
+      "kind": "independent_eval",
+      "claim": "AutomationBench-AA 1.5 scored 73.6% on workflow automation.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench-AA",
+        "version": "1.5",
+        "metric": "reported task score",
+        "value": 73.6,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Business tools, effort unspecified per run"
+      },
+      "setting": "Artificial Analysis. Business tools, effort unspecified per run.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-aa-compute",
+      "model_id": "qwen4-max",
+      "source_id": "qwen4-max-aa",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench-Science 0.1 scored 23.3% on scientific computation.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1",
+        "metric": "reported task score",
+        "value": 23.3,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Terminal agent, effort unspecified per run"
+      },
+      "setting": "Artificial Analysis. Terminal agent, effort unspecified per run.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-max-vision",
+      "model_id": "qwen4-max",
+      "source_id": "qwen4max-api",
+      "kind": "official_capability",
+      "claim": "The provider documents native video and image input alongside text.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "vision.video",
+        "vision.document"
+      ],
+      "measurement": null,
+      "setting": "Hosted API with a compatible client.",
+      "limitations": "Input compatibility gives no measured accuracy for document reading or temporal reasoning.",
+      "reported_on": "2026-12-11",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-35b-a3b-aa-repo",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen4-35b-a3b-aa",
+      "kind": "independent_eval",
+      "claim": "FrontierCode-AA 2.0 scored 16.1% on repository engineering.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode-AA",
+        "version": "2.0",
+        "metric": "reported task score",
+        "value": 16.1,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Coding agent, xhigh"
+      },
+      "setting": "Artificial Analysis. Coding agent, xhigh.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-35b-a3b-aa-workflow",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen4-35b-a3b-aa",
+      "kind": "independent_eval",
+      "claim": "AutomationBench-AA 1.5 scored 49.1% on workflow automation.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench-AA",
+        "version": "1.5",
+        "metric": "reported task score",
+        "value": 49.1,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Business tools, xhigh"
+      },
+      "setting": "Artificial Analysis. Business tools, xhigh.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-35b-a3b-aa-compute",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen4-35b-a3b-aa",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench-Science 0.1 scored 5.2% on scientific computation.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1",
+        "metric": "reported task score",
+        "value": 5.2,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Terminal agent, xhigh"
+      },
+      "setting": "Artificial Analysis. Terminal agent, xhigh.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-35b-a3b-aa-terminal",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen4-35b-a3b-aa",
+      "kind": "independent_eval",
+      "claim": "Terminal-Bench 4.1 scored 21.2% on terminal tasks.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "reported task score",
+        "value": 21.2,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, Terminal agent, xhigh"
+      },
+      "setting": "Artificial Analysis. Terminal agent, xhigh.",
+      "limitations": "The model FAQ omits exact run dates, tool budgets and fallback details. Compare within this evaluator only.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "qwen4-35b-a3b-vision",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen435-api",
+      "kind": "official_capability",
+      "claim": "The provider documents native video and image input alongside text.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "vision.video",
+        "vision.document"
+      ],
+      "measurement": null,
+      "setting": "Hosted API with a compatible client.",
+      "limitations": "Input compatibility gives no measured accuracy for document reading or temporal reasoning.",
+      "reported_on": "2026-12-10",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "glm-5.4-community-card",
+      "model_id": "glm-5.4",
+      "source_id": "glm54-card-review",
+      "kind": "community_test",
+      "claim": "The author liked the hierarchy of a mobile information card and confirmed the requested 1:3 layout.",
+      "direct_tasks": [
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "A group chat image supplied the content for an HTML card. The article includes the brief and result.",
+      "limitations": "One design judgment before public API release. Exact client and effort are unknown.",
+      "reported_on": "2026-11-24",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "沃垠AI",
+        "origin_id": "woyin-ai",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.woshipm.com/ai/6498783.html"
+        ],
+        "rating": {
+          "value": 7,
+          "rationale": "The layout met a concrete constraint on one example.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "glm-5.4-community-trade",
+      "model_id": "glm-5.4",
+      "source_id": "glm54-trade-review",
+      "kind": "community_test",
+      "claim": "The reviewer could compare inventory, shipping and order deadlines without scrolling between views.",
+      "direct_tasks": [
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Browser-based trade simulation with a follow-up revision and recorded interaction.",
+      "limitations": "One editorial comparison before the standard API release. No full regression tests or effort settings were reported.",
+      "reported_on": "2026-12-01",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "李娜",
+        "origin_id": "leiphone-li-na",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://m.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "The single-screen design made repeated decisions easier for the testers.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "qwen4-max-community-retrieve",
+      "model_id": "qwen4-max",
+      "source_id": "qwen4max-sulat",
+      "kind": "community_test",
+      "claim": "All three marked notes came back verbatim in both the 722,029-token and 940,357-token prompts.",
+      "direct_tasks": [
+        "context.retrieve"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "OpenCode Go API with the published prompt. Effort unspecified.",
+      "limitations": "One author and synthetic inputs. No evidence for general recall across long documents.",
+      "reported_on": "2026-12-19",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "JP Caparas",
+        "origin_id": "jp-caparas",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "Exact copies at two sizes support targeted retrieval.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "qwen4-max-community-invoice",
+      "model_id": "qwen4-max",
+      "source_id": "qwen4max-sulat",
+      "kind": "community_test",
+      "claim": "The model transcribed a synthetic invoice and detected a $100 overstatement in one line.",
+      "direct_tasks": [
+        "vision.document"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "OpenCode Go API with the published prompt. Effort unspecified.",
+      "limitations": "One author and synthetic inputs. No evidence for general recall across long documents.",
+      "reported_on": "2026-12-19",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "JP Caparas",
+        "origin_id": "jp-caparas",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "The reported transcription and corrected totals agreed with the planted error.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b-community-orders",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen435-ooo",
+      "kind": "community_test",
+      "claim": "All three runs extracted all 36 order fields from a chat, including corrected quantities and cancellations.",
+      "direct_tasks": [
+        "data.extract"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Q4_K_M in llama.cpp on an RTX 5090, three seeds. The article includes a result table and output excerpts.",
+      "limitations": "One local quantization and one exercise per task. The hosted API can differ.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "O's World",
+        "origin_id": "ooo-run",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "Consistent results on six orders with revisions.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b-community-debug",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen435-ooo",
+      "kind": "community_test",
+      "claim": "The repaired LRU cache passed 14, 14 and 10 of 14 hidden checks. The third patch introduced a type error during eviction.",
+      "direct_tasks": [
+        "software.debug"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Q4_K_M in llama.cpp on an RTX 5090, three seeds. The article includes a result table and output excerpts.",
+      "limitations": "One local quantization and one exercise per task. The hosted API can differ.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "O's World",
+        "origin_id": "ooo-run",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html"
+        ],
+        "rating": {
+          "value": 6,
+          "rationale": "Two complete repairs and one regression warrant a test run before use.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b-community-writing",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "qwen435-ooo",
+      "kind": "community_test",
+      "claim": "Only one of three short fiction attempts met all six constraints. Another exhausted its token budget without returning a draft.",
+      "direct_tasks": [
+        "writing.creative"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Q4_K_M in llama.cpp on an RTX 5090, three seeds. The article includes a result table and output excerpts.",
+      "limitations": "One local quantization and one exercise per task. The hosted API can differ.",
+      "reported_on": "2026-12-20",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "O's World",
+        "origin_id": "ooo-run",
+        "grade": "artifact_report",
+        "stance": "mixed",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html"
+        ],
+        "rating": {
+          "value": 4,
+          "rationale": "The missing draft and a violated constraint made output unreliable.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash-terminal",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 60.6 on Terminal-Bench 4.1 for terminal tasks.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [
+        "software.debug"
+      ],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "reported score",
+        "value": 60.6,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Claude Code was the coding harness.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-repo",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 46.2 on FrontierSWE v2 for repository engineering.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [
+        "software.testing"
+      ],
+      "measurement": {
+        "benchmark": "FrontierSWE",
+        "version": "v2",
+        "metric": "reported score",
+        "value": 46.2,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Claude Code was the coding harness. This is separate from FrontierCode.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-science",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 47.1 on Terminal-Bench-Science 0.1 for scientific computing.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1",
+        "metric": "reported score",
+        "value": 47.1,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. The table does not spell out retry or grading details for this subset.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-desktop",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-api",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 82.1 on OSWorld 2.1 for desktop actions.",
+      "direct_tasks": [
+        "agent.computer"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "OSWorld",
+        "version": "2.1",
+        "metric": "reported score",
+        "value": 82.1,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. The deployment and desktop permissions for each run are unknown.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-workflow",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-api",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 76 on AutomationBench-AA release table, 2026-12-22 for business workflows.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench-AA",
+        "version": "release table, 2026-12-22",
+        "metric": "reported score",
+        "value": 76,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Tool schemas and the number of attempts per workflow are unspecified.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-chart",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 88.4 on Chartography Python enabled for chart reading with Python.",
+      "direct_tasks": [
+        "vision.chart"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Chartography",
+        "version": "Python enabled",
+        "metric": "reported score",
+        "value": 88.4,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Python was available to analyze charts.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-chart-base",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 59.6 on Chartography base row for the base chart-reading evaluation.",
+      "direct_tasks": [
+        "vision.chart"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Chartography",
+        "version": "base row",
+        "metric": "reported score",
+        "value": 59.6,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. The base row is separate from the Python-assisted result.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-spatial",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 42.3 on BenchCAD 2.1 for spatial reasoning.",
+      "direct_tasks": [
+        "vision.spatial"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "BenchCAD",
+        "version": "2.1",
+        "metric": "reported score",
+        "value": 42.3,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Tool settings for this row are unknown.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-spreadsheet",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 61 on Kimi Finance Bench internal Excel Modeling for financial spreadsheets.",
+      "direct_tasks": [
+        "data.spreadsheet"
+      ],
+      "proxy_tasks": [
+        "finance.valuation"
+      ],
+      "measurement": {
+        "benchmark": "Kimi Finance Bench",
+        "version": "internal Excel Modeling",
+        "metric": "reported score",
+        "value": 61,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Internal workbook benchmark with no public test set verified.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-gpqa",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-api",
+      "kind": "vendor_eval",
+      "claim": "Moonshot reports 93.2 on GPQA Diamond for graduate science questions.",
+      "direct_tasks": [
+        "science.reasoning"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "GPQA",
+        "version": "Diamond",
+        "metric": "reported score",
+        "value": 93.2,
+        "unit": "points",
+        "protocol": "Moonshot release at max effort, temperature 1.0, top-p 0.95"
+      },
+      "setting": "Max effort, temperature 1.0, top-p 0.95. Multiple-choice science questions give little evidence of experimental skill.",
+      "limitations": "Vendor measurement. Fallback details are unknown. Check the client and effort used for your task.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-native-input",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "official_capability",
+      "claim": "Kimi accepts images and video natively. Moonshot lists document processing and information extraction.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "vision.video",
+        "vision.document",
+        "data.extract"
+      ],
+      "measurement": null,
+      "setting": "Kimi clients with media uploads.",
+      "limitations": "The context window alone cannot establish timestamp accuracy or exact extraction.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-support",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-flash-launch",
+      "kind": "official_capability",
+      "claim": "Moonshot describes paper review, data cleaning and extracting metrics from filings.",
+      "direct_tasks": [],
+      "proxy_tasks": [
+        "science.literature",
+        "finance.filings",
+        "data.analysis"
+      ],
+      "measurement": null,
+      "setting": "Provider use cases for client workflows.",
+      "limitations": "Check figures and sources against the originals. The use cases do not measure correctness.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-community-three",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-ifanr",
+      "kind": "community_test",
+      "claim": "ifanr navigated a generated Three.js pool and played synthesized notes in an interactive bell exhibit.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Kimi Code at high effort. The article shows visual examples.",
+      "limitations": "One publication selected these examples. Client tools and follow-up edits can affect results. No independent rerun.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "爱范儿",
+        "origin_id": "ifanr",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.ifanr.com/1703628"
+        ],
+        "rating": {
+          "value": 8,
+          "rationale": "Working navigation, lighting and input-dependent sound support interactive prototyping on this small sample.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash-community-recording",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-ifanr",
+      "kind": "community_test",
+      "claim": "The reviewer supplied a music recap recording. The editable page reproduced its layout and motion and retained prior changes during follow-up edits.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": null,
+      "setting": "Kimi Code at high effort. The article shows visual examples.",
+      "limitations": "One publication selected these examples. Client tools and follow-up edits can affect results. No independent rerun.",
+      "reported_on": "2026-12-22",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null,
+      "community": {
+        "author": "爱范儿",
+        "origin_id": "ifanr",
+        "grade": "artifact_report",
+        "stance": "positive",
+        "first_seen_on": "2026-12-23",
+        "artifact_urls": [
+          "https://www.ifanr.com/1703628"
+        ],
+        "rating": {
+          "value": 7.5,
+          "rationale": "The reviewer could inspect and edit the result, but did not measure pixel differences across viewports.",
+          "confidence": "low",
+          "assessed_on": "2026-12-23"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash-aa-repo",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-aa",
+      "kind": "independent_eval",
+      "claim": "Artificial Analysis reports 30.3% on FrontierCode-AA 2.0 for repository work.",
+      "direct_tasks": [
+        "software.repo"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "FrontierCode-AA",
+        "version": "2.0",
+        "metric": "reported task score",
+        "value": 30.3,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, max"
+      },
+      "setting": "Max effort under the Artificial Analysis test setup.",
+      "limitations": "Exact run dates, tool budgets and fallback are unspecified. The evaluator had model access ahead of the public API.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-aa-workflow",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-aa",
+      "kind": "independent_eval",
+      "claim": "Artificial Analysis reports 75.7% on AutomationBench-AA 1.5 for tool-based workflows.",
+      "direct_tasks": [
+        "agent.workflow"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "AutomationBench-AA",
+        "version": "1.5",
+        "metric": "reported task score",
+        "value": 75.7,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, max"
+      },
+      "setting": "Max effort under the Artificial Analysis test setup.",
+      "limitations": "Exact run dates, tool budgets and fallback are unspecified. The evaluator had model access ahead of the public API.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-aa-terminal",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-aa",
+      "kind": "independent_eval",
+      "claim": "Artificial Analysis reports 57.1% on Terminal-Bench 4.1 for terminal work.",
+      "direct_tasks": [
+        "software.terminal"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench",
+        "version": "4.1",
+        "metric": "reported task score",
+        "value": 57.1,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, max"
+      },
+      "setting": "Max effort under the Artificial Analysis test setup.",
+      "limitations": "Exact run dates, tool budgets and fallback are unspecified. The evaluator had model access ahead of the public API.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-aa-compute",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "kimi-32-aa",
+      "kind": "independent_eval",
+      "claim": "Artificial Analysis reports 33.3% on Terminal-Bench-Science 0.1 for scientific computing.",
+      "direct_tasks": [
+        "science.compute"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "Terminal-Bench-Science",
+        "version": "0.1",
+        "metric": "reported task score",
+        "value": 33.3,
+        "unit": "percent",
+        "protocol": "Artificial Analysis model FAQ, max"
+      },
+      "setting": "Max effort under the Artificial Analysis test setup.",
+      "limitations": "Exact run dates, tool budgets and fallback are unspecified. The evaluator had model access ahead of the public API.",
+      "reported_on": null,
+      "reviewed_on": "2026-12-23",
+      "comparison_group": null
+    },
+    {
+      "id": "kimi-k3.2-flash-arena-frontend-2026-12-21",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "arena-frontend-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Kimi K3.2 Flash (Max) received 1,801 ± 21 preference points for frontend work.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1801,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Frontend, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/kimi-k3.2-flash-max-fgpl)",
+      "limitations": "Preferences vary with settings. Overlapping intervals cannot establish a winner or guarantee working interactions.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-frontend-2026-12-21"
+    },
+    {
+      "id": "gemini-helium-arena-frontend-2026-12-21",
+      "model_id": "gemini-helium",
+      "source_id": "arena-frontend-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Gemini Helium (xHigh) received 1,782 ± 15 preference points for frontend work.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1782,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Frontend, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/gemini-helium-xhigh-u26j)",
+      "limitations": "Preferences vary with settings. Overlapping intervals cannot establish a winner or guarantee working interactions.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-frontend-2026-12-21"
+    },
+    {
+      "id": "glm-5.4-arena-frontend-2026-12-21",
+      "model_id": "glm-5.4",
+      "source_id": "arena-frontend-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "GLM-5.4 (Max) received 1,728 ± 12 preference points for frontend work.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1728,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Frontend, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/glm-5.4-max-19ae)",
+      "limitations": "Preferences vary with settings. Overlapping intervals cannot establish a winner or guarantee working interactions.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-frontend-2026-12-21"
+    },
+    {
+      "id": "qwen4-max-arena-frontend-2026-12-21",
+      "model_id": "qwen4-max",
+      "source_id": "arena-frontend-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Qwen4-Max (xHigh) received 1,766 ± 13 preference points for frontend work.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1766,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Frontend, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-max-xhigh-lm5r)",
+      "limitations": "Preferences vary with settings. Overlapping intervals cannot establish a winner or guarantee working interactions.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-frontend-2026-12-21"
+    },
+    {
+      "id": "qwen4-35b-a3b-arena-frontend-2026-12-21",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "arena-frontend-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Qwen4-35B-A3B received 1,582 ± 22 preference points for frontend work.",
+      "direct_tasks": [
+        "software.frontend",
+        "software.frontend.design"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Frontend, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1582,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Frontend, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. Effort unspecified. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-35b-a3b-i3mi)",
+      "limitations": "Preferences vary with settings. Overlapping intervals cannot establish a winner or guarantee working interactions.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-frontend-2026-12-21"
+    },
+    {
+      "id": "kimi-k3.2-flash-arena-reference-based-design-2026-12-21",
+      "model_id": "kimi-k3.2-flash",
+      "source_id": "arena-reference-based-design-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Kimi K3.2 Flash (Max) received 1,779 preference points for designs based on an existing interface.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Reference-Based Design, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1779,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Reference-Based Design, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/kimi-k3.2-flash-max-fgpl)",
+      "limitations": "Voters compare recognizable layouts and styles. Validate pixel alignment and interaction against the original yourself.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-reference-based-design-2026-12-21"
+    },
+    {
+      "id": "gemini-helium-arena-reference-based-design-2026-12-21",
+      "model_id": "gemini-helium",
+      "source_id": "arena-reference-based-design-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Gemini Helium (xHigh) received 1,798 preference points for designs based on an existing interface.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Reference-Based Design, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1798,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Reference-Based Design, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/gemini-helium-xhigh-u26j)",
+      "limitations": "Voters compare recognizable layouts and styles. Validate pixel alignment and interaction against the original yourself.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-reference-based-design-2026-12-21"
+    },
+    {
+      "id": "glm-5.4-arena-reference-based-design-2026-12-21",
+      "model_id": "glm-5.4",
+      "source_id": "arena-reference-based-design-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "GLM-5.4 (Max) received 1,713 preference points for designs based on an existing interface.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Reference-Based Design, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1713,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Reference-Based Design, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/glm-5.4-max-19ae)",
+      "limitations": "Voters compare recognizable layouts and styles. Validate pixel alignment and interaction against the original yourself.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-reference-based-design-2026-12-21"
+    },
+    {
+      "id": "qwen4-max-arena-reference-based-design-2026-12-21",
+      "model_id": "qwen4-max",
+      "source_id": "arena-reference-based-design-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Qwen4-Max (xHigh) received 1,748 preference points for designs based on an existing interface.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Reference-Based Design, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1748,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Reference-Based Design, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-max-xhigh-lm5r)",
+      "limitations": "Voters compare recognizable layouts and styles. Validate pixel alignment and interaction against the original yourself.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-reference-based-design-2026-12-21"
+    },
+    {
+      "id": "qwen4-35b-a3b-arena-reference-based-design-2026-12-21",
+      "model_id": "qwen4-35b-a3b",
+      "source_id": "arena-reference-based-design-2026-12-21",
+      "kind": "independent_eval",
+      "claim": "Qwen4-35B-A3B received 1,587 preference points for designs based on an existing interface.",
+      "direct_tasks": [
+        "software.frontend.fidelity"
+      ],
+      "proxy_tasks": [],
+      "measurement": {
+        "benchmark": "WebDev Arena",
+        "version": "Reference-Based Design, December 21, 2026",
+        "metric": "human preference rating",
+        "value": 1587,
+        "unit": "rating points",
+        "protocol": "Arena pairwise human preference in Reference-Based Design, dated board with effort per model"
+      },
+      "setting": "Pairwise votes on the December 21 board. Effort unspecified. [Model results](https://arena.ai/leaderboard/code/webdev/frontend/models/qwen4-35b-a3b-i3mi)",
+      "limitations": "Voters compare recognizable layouts and styles. Validate pixel alignment and interaction against the original yourself.",
+      "reported_on": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "comparison_group": "arena-reference-based-design-2026-12-21"
     }
   ]
 }

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.2 — 2026-12-23
+
+- Add Kimi K3.2 Flash, Gemini Helium, GLM-5.4, Qwen4-Max and Qwen4-35B-A3B.
+  Record 76 task evidence entries, including 15 community observations.
+- Add `api_required` for individual jobs and project plans. Kimi's clients
+  are public. Its announced API price cannot satisfy a spending limit.
+- Leave the primary choice open when a cost preference cannot be resolved.
+  Preserve the existing task scores and community weights.
+- Show how chat, API and open-weight requirements change the same shortlist.
+
 ## 0.5.1 — 2026-12-23
 
 - Add Claude Sonnet 5.6 and Opus 5.6 with standard API prices, dated

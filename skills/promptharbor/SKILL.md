@@ -3,7 +3,7 @@ name: promptharbor
 description: Identify the domain and task behind an ordinary prompt, recommend a Top 3 of suitable LLMs using current evaluations and weighted community reports, and advise whether to switch. For complex projects, split the work, offer Top 3 choices per part, produce copyable handoff prompts with shared interface contracts, and integrate returned work in the main conversation. Use when the user wants model advice or has enabled PromptHarbor routing for this conversation.
 license: Apache-2.0
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
 ---
 
 # PromptHarbor
@@ -46,6 +46,11 @@ and integrate the returned work in this conversation.
    success criteria, input modalities, tool environment, context size, available
    models, cost/latency preferences and hard constraints. Infer obvious details;
    ask only if ambiguity changes the recommendation. Do not invent exact token counts.
+   Set `api_required: true` when the user's software must call the model through
+   a self-service API. A request to design a REST API can still be done in chat.
+   Check that a public client, API or published weights are available before
+   recommending a model. Skip invite-only tests and waitlists.
+   A publicly listed price or SDK example does not establish self-service access.
 2. For a single task, read [evidence rules](references/evidence.md), then retrieve
    matching records from [evidence](data/evidence.json), [models](data/models.json)
    and their [sources](data/sources.json). The JSON helper can retrieve them:

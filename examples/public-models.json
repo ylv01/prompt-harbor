@@ -1,0 +1,13 @@
+{
+  "prompt": "我在 Kimi 网页上用 K3.2 Flash 做图书详情页。接下来想在自动化流水线里通过模型 API 生成 React 页面，支持打星和书评。下面五款里怎么选？",
+  "tasks": ["software.frontend"],
+  "current_model": "kimi-k3.2-flash",
+  "available_models": [
+    "kimi-k3.2-flash",
+    "gemini-helium",
+    "glm-5.4",
+    "qwen4-max",
+    "qwen4-35b-a3b"
+  ],
+  "api_required": true
+}
