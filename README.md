@@ -3,7 +3,7 @@
 <p align="center"><b>Which of the models you already have would you trust with this task?</b></p>
 <p align="center">
   <a href="LICENSE"><img src="assets/badges/license.svg" alt="Apache 2.0 license"></a>
-  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="Version 0.5.1"></a>
+  <a href="CHANGELOG.md"><img src="assets/badges/version.svg" alt="Version 0.5.2"></a>
   <a href="skills/promptharbor/SKILL.md"><img src="assets/badges/skill.svg" alt="Agent Skill"></a>
   <a href="docs/COVERAGE.md"><img src="assets/badges/data.svg" alt="Model data 2026-12-23"></a>
 </p>
@@ -99,19 +99,21 @@ You can change the suggested model for each part or reuse one across parts. Copy
 
 ### Model catalog
 
-The **December 23, 2026** snapshot has **25 active models** and recognizes **49 tasks**. Evidence coverage varies by task. [Coverage matrix](docs/COVERAGE.md) · [Community ratings and original reports](docs/COMMUNITY.md)
+The **December 23, 2026** snapshot has **30 active models** and recognizes **49 tasks**. Evidence coverage varies by task. [Coverage matrix](docs/COVERAGE.md) · [Community ratings and original reports](docs/COMMUNITY.md)
 
 | Provider | Models |
 |---|---|
 | OpenAI | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol, GPT-6 Luna |
 | Anthropic | Claude Fable 5.2, Opus 5.6, Sonnet 5.6, Opus 5.5, Sonnet 5.5, Haiku 5.5 |
-| Google | Gemini 4 Neon, Carbon, Hydrogen, Gemini 3.8 Flash |
-| Moonshot AI | Kimi K3.1 Pro, Kimi K3 |
+| Google | Gemini Helium, Gemini 4 Neon, Carbon, Hydrogen, Gemini 3.8 Flash |
+| Moonshot AI | Kimi K3.2 Flash, Kimi K3.1 Pro, Kimi K3 |
 | Xiaomi | MiMo-V2.6-Pro, Flash, Pro-UltraSpeed |
-| Z.ai | GLM-5.3, GLM-5.3-Flash |
+| Z.ai | GLM-5.4, GLM-5.3, GLM-5.3-Flash |
 | DeepSeek | DeepSeek-V4.1-Flash (1214) |
-| Alibaba | Qwen3.8-27B |
+| Alibaba | Qwen4-Max, Qwen4-35B-A3B, Qwen3.8-27B |
 | SpaceXSI | Grok 4.7 |
+
+**Using chat or calling an API?** [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) is available in Kimi's web, app, Work and Code clients. Its [API still requires contacting sales](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart). Tell PromptHarbor if you need a self-service API or downloadable weights. [See how the shortlist changes](examples/README.md#public-model-access).
 
 **Choosing between the two Claude 5.6 models?** For the [book page example with just these two candidates](examples/claude56-web.json), Sonnet leads on [web app functionality](https://www.vals.ai/benchmarks/vibe-code-v1-1-1). Opus leads on [repository changes](https://cognition.com/frontiercode). [Run the example](examples/README.md#claude-56)
 

@@ -33,6 +33,11 @@ See the [rating rubric and weighting rules](../skills/promptharbor/references/co
 | GPT-6.3 Astra | `agent.long` **5.5** · `audio.understand` **7.5** · `data.spreadsheet` **8.0** · `software.frontend` **8.0** · `writing.edit` **6.5** | 4 |
 | Claude Sonnet 5.6 | `context.retrieve` **8.0** · `data.analysis` **4.5** · `software.algorithm` **8.0** · `software.frontend` **8.0** · `software.frontend.design` **7.0** · `writing.professional` **7.5** | 4 |
 | Claude Opus 5.6 | `context.retrieve` **8.0** · `data.analysis` **8.0** · `software.algorithm` **8.0** · `software.frontend` **6.5** · `software.frontend.design` **8.0** · `writing.professional` **7.5** | 4 |
+| Gemini Helium | `context.synthesis` **7.0** (proxy) · `finance.filings` **7.0** · `software.debug` **7.5** · `software.frontend` **8.0** · `software.frontend.design` **4.0** · `software.repo` **6.5** · `vision.video` **7.5** | 3 |
+| GLM-5.4 | `software.frontend.design` **7.5** | 2 |
+| Qwen4-Max | `context.retrieve` **8.0** · `vision.document` **8.0** | 1 |
+| Qwen4-35B-A3B | `data.extract` **8.0** · `software.debug` **6.0** · `writing.creative` **4.0** | 1 |
+| Kimi K3.2 Flash | `software.frontend` **8.0** · `software.frontend.design` **8.0** · `software.frontend.fidelity` **7.5** | 1 |
 
 ## GPT-6.1 Sol
 
@@ -1869,3 +1874,272 @@ Both replies reconciled the rescheduled workshop, gave the correct weekday and a
 **Limits:** One workshop thread. Review recipients and commitments before sending any draft.
 
 Artifacts: [artifact 1](https://www.aiformortals.co/blog/opus-5-6-vs-sonnet-5-6).
+
+## Gemini Helium
+
+Search: 2026-12-23 · status: reviewed
+
+Three origins report working prototypes, project fixes, document cross-checks and video timing. An overcrowded widget and an incomplete first patch warrant review.
+
+Queries: `"Gemini Helium" review tested code six tasks December "I" real Claude 5.6`; `"Gemini Helium" firsthand testing frontend hands-on workflow in practice December 2026`; `"Gemini Helium" hands on code review Chinese 谷歌实测 招 前端 Gemini 4 Helium`
+
+- `context.synthesis`: **7.0/10**, low confidence, proxy mapping, 1 origin(s).
+- `finance.filings`: **7.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.debug`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend.design`: **4.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.repo`: **6.5/10**, low confidence, direct mapping, 1 origin(s).
+- `vision.video`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Tyler Nishida tests Gemini Helium on Unreal and interface work](https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up)
+
+**4/10** · negative · artifact_report · low confidence. Author: Tyler Nishida.
+Reported: 2026-12-20 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend.design`. Proxy tasks: None.
+
+A request for one weather widget produced a dashboard where the temperature was hard to locate.
+
+**Rating reason:** The design buried the primary information and exceeded the requested scope.
+
+**Limits:** One subjective design review with an example screenshot.
+
+Artifacts: [artifact 1](https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up).
+
+### [Tyler Nishida tests Gemini Helium on Unreal and interface work](https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up)
+
+**7.5/10** · positive · artifact_report · low confidence. Author: Tyler Nishida.
+Reported: 2026-12-20 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.debug`. Proxy tasks: None.
+
+Helium upgraded an existing project to Unreal Engine 5.9, fixed five import or setup issues and compiled it on a Mac.
+
+**Rating reason:** A working build is useful recovery evidence for this particular setup.
+
+**Limits:** The article shows the result on one Mac. The patch and full logs were unavailable.
+
+Artifacts: [artifact 1](https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up).
+
+### [Interactive HTML, cross-report analysis and video timing in AI Studio](https://www.leikeji.com/article/81263)
+
+**8/10** · positive · artifact_report · low confidence. Author: TSknight.
+Reported: absolute date unknown · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend`. Proxy tasks: None.
+
+The single-file cycling animation ran in AI Studio with interactive controls, parallax and coordinated pedaling.
+
+**Rating reason:** The animation combined multiple requested behaviors in a working page.
+
+**Limits:** One demonstration in the host preview. Other browsers were not tested independently.
+
+Artifacts: [artifact 1](https://www.leikeji.com/article/81263).
+
+### [Interactive HTML, cross-report analysis and video timing in AI Studio](https://www.leikeji.com/article/81263)
+
+**7.5/10** · positive · artifact_report · low confidence. Author: TSknight.
+Reported: absolute date unknown · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `vision.video`. Proxy tasks: None.
+
+Helium located a stage mishap near 3:26–3:28 and flagged obscured text as unclear.
+
+**Rating reason:** The event location and uncertainty reporting are useful on this clip.
+
+**Limits:** One short presentation clip, without a comprehensive set of annotated timestamps.
+
+Artifacts: [artifact 1](https://www.leikeji.com/article/81263).
+
+### [Interactive HTML, cross-report analysis and video timing in AI Studio](https://www.leikeji.com/article/81263)
+
+**7/10** · positive · artifact_report · low confidence. Author: TSknight.
+Reported: absolute date unknown · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `finance.filings`. Proxy tasks: `context.synthesis`.
+
+Across two annual reports Helium reconstructed an omitted annual expense from a three-year total and checked the implied ratio.
+
+**Rating reason:** The cross-check is useful, though the complete audit trail was unavailable.
+
+**Limits:** Selected screenshots of one comparison. The underlying calculations require independent validation.
+
+Artifacts: [artifact 1](https://www.leikeji.com/article/81263).
+
+### [Incremental search in a Go Markdown reader with Helium and Hydrogen](https://www.reddit.com/r/AntigravityGoogle/comments/1yoj1q7/testing_helium_vs_hydrogen_on_a_real_codebase/)
+
+**6.5/10** · mixed · firsthand · low confidence. Author: u/Horror_Director5330.
+Reported: absolute date unknown · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.repo`. Proxy tasks: None.
+
+Incremental search passed the Go project checks after review agents found eight gaps. Highlight contrast was weak.
+
+**Rating reason:** Tests passed after substantial review. Check behavior before accepting an initial patch.
+
+**Limits:** One feature in the author’s repository, without public patches or a controlled rerun.
+
+## GLM-5.4
+
+Search: 2026-12-23 · status: reviewed
+
+Two launch-period visual design reports describe a mobile card and a browser dashboard. Both predate the standard API release.
+
+Queries: `"GLM-5.4" "I tested" coding hands-on website December 2026`; `"GLM-5.4" 前端 实测 代码 亲测 2026 12月`
+
+- `software.frontend.design`: **7.5/10**, low confidence, direct mapping, 2 origin(s).
+
+### [Mobile information card from a group chat](https://www.woshipm.com/ai/6498783.html)
+
+**7/10** · positive · artifact_report · low confidence. Author: 沃垠AI.
+Reported: 2026-11-24 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend.design`. Proxy tasks: None.
+
+The author liked the hierarchy of a mobile information card and confirmed the requested 1:3 layout.
+
+**Rating reason:** The layout met a concrete constraint on one example.
+
+**Limits:** One design judgment before public API release. Exact client and effort are unknown.
+
+Artifacts: [artifact 1](https://www.woshipm.com/ai/6498783.html).
+
+### [Testing an interactive trade dashboard](https://m.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html)
+
+**8/10** · positive · artifact_report · low confidence. Author: 李娜.
+Reported: 2026-12-01 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend.design`. Proxy tasks: None.
+
+The reviewer could compare inventory, shipping and order deadlines without scrolling between views.
+
+**Rating reason:** The single-screen design made repeated decisions easier for the testers.
+
+**Limits:** One editorial comparison before the standard API release. No full regression tests or effort settings were reported.
+
+Artifacts: [artifact 1](https://m.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html).
+
+## Qwen4-Max
+
+Search: 2026-12-23 · status: reviewed
+
+Two small, prompt-documented OpenCode Go tasks share one author. The tests concern targeted retrieval and invoice reading.
+
+Queries: `"Qwen4-Max" "I tested" Coding hands-on scripts December 2026 -preview`
+
+- `context.retrieve`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `vision.document`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Qwen4-Max API trials on a source dump and invoice](https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/)
+
+**8/10** · positive · artifact_report · low confidence. Author: JP Caparas.
+Reported: 2026-12-19 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `context.retrieve`. Proxy tasks: None.
+
+All three marked notes came back verbatim in both the 722,029-token and 940,357-token prompts.
+
+**Rating reason:** Exact copies at two sizes support targeted retrieval.
+
+**Limits:** One author and synthetic inputs. No evidence for general recall across long documents.
+
+Artifacts: [artifact 1](https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/).
+
+### [Qwen4-Max API trials on a source dump and invoice](https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/)
+
+**8/10** · positive · artifact_report · low confidence. Author: JP Caparas.
+Reported: 2026-12-19 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `vision.document`. Proxy tasks: None.
+
+The model transcribed a synthetic invoice and detected a $100 overstatement in one line.
+
+**Rating reason:** The reported transcription and corrected totals agreed with the planted error.
+
+**Limits:** One author and synthetic inputs. No evidence for general recall across long documents.
+
+Artifacts: [artifact 1](https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/).
+
+## Qwen4-35B-A3B
+
+Search: 2026-12-23 · status: reviewed
+
+A local Q4_K_M trial found consistent extraction, a cache regression and a missing draft. These observations share one origin.
+
+Queries: `"Qwen4-35B-A3B" hands-on "I tested" code tests local December 2026`; `"Qwen4-35B-A3B" 实测 编程 代码 前端 结果`
+
+- `data.extract`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.debug`: **6.0/10**, low confidence, direct mapping, 1 origin(s).
+- `writing.creative`: **4.0/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Qwen4-35B-A3B local trials with three seeds](https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html)
+
+**8/10** · positive · artifact_report · low confidence. Author: O's World.
+Reported: 2026-12-20 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `data.extract`. Proxy tasks: None.
+
+All three runs extracted all 36 order fields from a chat, including corrected quantities and cancellations.
+
+**Rating reason:** Consistent results on six orders with revisions.
+
+**Limits:** One local quantization and one exercise per task. The hosted API can differ.
+
+Artifacts: [artifact 1](https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html).
+
+### [Qwen4-35B-A3B local trials with three seeds](https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html)
+
+**6/10** · mixed · artifact_report · low confidence. Author: O's World.
+Reported: 2026-12-20 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.debug`. Proxy tasks: None.
+
+The repaired LRU cache passed 14, 14 and 10 of 14 hidden checks. The third patch introduced a type error during eviction.
+
+**Rating reason:** Two complete repairs and one regression warrant a test run before use.
+
+**Limits:** One local quantization and one exercise per task. The hosted API can differ.
+
+Artifacts: [artifact 1](https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html).
+
+### [Qwen4-35B-A3B local trials with three seeds](https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html)
+
+**4/10** · mixed · artifact_report · low confidence. Author: O's World.
+Reported: 2026-12-20 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `writing.creative`. Proxy tasks: None.
+
+Only one of three short fiction attempts met all six constraints. Another exhausted its token budget without returning a draft.
+
+**Rating reason:** The missing draft and a violated constraint made output unreliable.
+
+**Limits:** One local quantization and one exercise per task. The hosted API can differ.
+
+Artifacts: [artifact 1](https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html).
+
+## Kimi K3.2 Flash
+
+Search: 2026-12-23 · status: reviewed
+
+One launch-day report covers interactive pages and recreating a recorded interface. Its syndicated copies count once. We excluded explicitly pre-release tests and commentary based solely on vendor tables.
+
+Queries: `"Kimi K3.2 Flash" "I tried" coding test hands on Dec 22 reddit GitHub`; `"K3.2 Flash" Kimi 亲测 实测 网页 前端 结果 代码 体验 文章`; `"Kimi K3.2 Flash" 实测 生成 测试 我的 12月 -发布 -新闻`
+
+- `software.frontend`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend.design`: **8.0/10**, low confidence, direct mapping, 1 origin(s).
+- `software.frontend.fidelity`: **7.5/10**, low confidence, direct mapping, 1 origin(s).
+
+### [Three.js scenes and a recording-to-web test in Kimi Code](https://www.ifanr.com/1703628)
+
+**8/10** · positive · artifact_report · low confidence. Author: 爱范儿.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend`, `software.frontend.design`. Proxy tasks: None.
+
+ifanr navigated a generated Three.js pool and played synthesized notes in an interactive bell exhibit.
+
+**Rating reason:** Working navigation, lighting and input-dependent sound support interactive prototyping on this small sample.
+
+**Limits:** One publication selected these examples. Client tools and follow-up edits can affect results. No independent rerun.
+
+Artifacts: [artifact 1](https://www.ifanr.com/1703628).
+
+### [Three.js scenes and a recording-to-web test in Kimi Code](https://www.ifanr.com/1703628)
+
+**7.5/10** · positive · artifact_report · low confidence. Author: 爱范儿.
+Reported: 2026-12-22 · first seen: 2026-12-23 · assessed: 2026-12-23.
+Direct tasks: `software.frontend.fidelity`. Proxy tasks: None.
+
+The reviewer supplied a music recap recording. The editable page reproduced its layout and motion and retained prior changes during follow-up edits.
+
+**Rating reason:** The reviewer could inspect and edit the result, but did not measure pixel differences across viewports.
+
+**Limits:** One publication selected these examples. Client tools and follow-up edits can affect results. No independent rerun.
+
+Artifacts: [artifact 1](https://www.ifanr.com/1703628).

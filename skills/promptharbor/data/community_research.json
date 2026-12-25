@@ -528,6 +528,82 @@
         "claude-opus-5-6-community-retrieval",
         "claude-opus-5-6-community-email"
       ]
+    },
+    {
+      "id": "gemini-helium",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"Gemini Helium\" review tested code six tasks December \"I\" real Claude 5.6",
+        "\"Gemini Helium\" firsthand testing frontend hands-on workflow in practice December 2026",
+        "\"Gemini Helium\" hands on code review Chinese 谷歌实测 招 前端 Gemini 4 Helium"
+      ],
+      "status": "reviewed",
+      "summary": "Three origins report working prototypes, project fixes, document cross-checks and video timing. An overcrowded widget and an incomplete first patch warrant review.",
+      "evidence_ids": [
+        "gemini-helium-community-widget",
+        "gemini-helium-community-debug",
+        "gemini-helium-community-web",
+        "gemini-helium-community-video",
+        "gemini-helium-community-filings",
+        "gemini-helium-community-go"
+      ]
+    },
+    {
+      "id": "glm-5.4",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"GLM-5.4\" \"I tested\" coding hands-on website December 2026",
+        "\"GLM-5.4\" 前端 实测 代码 亲测 2026 12月"
+      ],
+      "status": "reviewed",
+      "summary": "Two launch-period visual design reports describe a mobile card and a browser dashboard. Both predate the standard API release.",
+      "evidence_ids": [
+        "glm-5.4-community-card",
+        "glm-5.4-community-trade"
+      ]
+    },
+    {
+      "id": "qwen4-max",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"Qwen4-Max\" \"I tested\" Coding hands-on scripts December 2026 -preview"
+      ],
+      "status": "reviewed",
+      "summary": "Two small, prompt-documented OpenCode Go tasks share one author. The tests concern targeted retrieval and invoice reading.",
+      "evidence_ids": [
+        "qwen4-max-community-retrieve",
+        "qwen4-max-community-invoice"
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"Qwen4-35B-A3B\" hands-on \"I tested\" code tests local December 2026",
+        "\"Qwen4-35B-A3B\" 实测 编程 代码 前端 结果"
+      ],
+      "status": "reviewed",
+      "summary": "A local Q4_K_M trial found consistent extraction, a cache regression and a missing draft. These observations share one origin.",
+      "evidence_ids": [
+        "qwen4-35b-a3b-community-orders",
+        "qwen4-35b-a3b-community-debug",
+        "qwen4-35b-a3b-community-writing"
+      ]
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "searched_on": "2026-12-23",
+      "queries": [
+        "\"Kimi K3.2 Flash\" \"I tried\" coding test hands on Dec 22 reddit GitHub",
+        "\"K3.2 Flash\" Kimi 亲测 实测 网页 前端 结果 代码 体验 文章",
+        "\"Kimi K3.2 Flash\" 实测 生成 测试 我的 12月 -发布 -新闻"
+      ],
+      "status": "reviewed",
+      "summary": "One launch-day report covers interactive pages and recreating a recorded interface. Its syndicated copies count once. We excluded explicitly pre-release tests and commentary based solely on vendor tables.",
+      "evidence_ids": [
+        "kimi-k3.2-flash-community-three",
+        "kimi-k3.2-flash-community-recording"
+      ]
     }
   ]
 }

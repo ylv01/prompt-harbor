@@ -12,7 +12,10 @@ resource eligibility. The helper attaches `price_reference` only after selection
 Existing explicit budget caps and `priority: "cost"` still use the separate
 `price_usd_per_million` field; display tiers do not expand those established budget
 inputs. A long-input display rate can therefore be known while the legacy budget
-filter remains unknown for that length.
+filter remains unknown for that length. With cost priority, recommend a
+primary only when a single candidate has the lowest verified rate on both
+sides among equally covered options. Otherwise show the shortlist and
+explain the pricing gap or tradeoff.
 
 ## Catalog format
 
@@ -43,6 +46,18 @@ older than `metadata_max_age_days`, future-dated, expired or outside its recorde
 range is shown as unknown. Empty `tiers` means no verified standard quote, not
 free inference. `audit` reports stale priced records without making permanently
 missing quotes overdue.
+
+## Public clients ahead of API launch
+
+A model marked `client_only` can participate in interactive recommendations.
+Its `price_usd_per_million` is null and the reference has no active tiers.
+Any announced rate appears in a dated note and cannot meet a budget cap.
+Recheck access and rates before enabling API use.
+
+[Moonshot released Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+in its clients. The [API platform](https://platform.kimi.ai/docs/pricing/chat)
+still requires contacting sales as of December 23. The announced $0.30 / $1.20
+per million tokens is separate from membership usage.
 
 ## ChatGPT plan usage
 

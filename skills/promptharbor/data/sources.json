@@ -2151,6 +2151,294 @@
       "published_on": "2026-12-21",
       "checked_on": "2026-12-23",
       "review_days": 14
+    },
+    {
+      "id": "gemini-helium-docs",
+      "title": "Gemini Helium stable API specifications, features and pricing",
+      "publisher": "Google",
+      "url": "https://aistudio.google.com/docs/models/gemini-helium",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-card",
+      "title": "Gemini Helium model card and linked evaluation methodology",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-cognition",
+      "title": "FrontierCode 2.0 · Gemini Helium with Antigravity CLI",
+      "publisher": "Cognition",
+      "url": "https://cognition.com/frontiercode",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-zapier",
+      "title": "Gemini Helium workflow completion across five trials",
+      "publisher": "Zapier",
+      "url": "https://zapier.com/benchmarks/gemini-helium-report",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-vals",
+      "title": "Gemini Helium task evaluation settings and launch results",
+      "publisher": "Vals AI",
+      "url": "https://www.vals.ai/models/google_gemini-helium",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-aa",
+      "title": "Gemini Helium at high and xhigh effort on terminal and office tasks",
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/gemini-helium",
+      "published_on": "2026-12-18",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-every",
+      "title": "Tyler Nishida tests Gemini Helium on Unreal and interface work",
+      "publisher": "Every / Grant Harvey",
+      "url": "https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up",
+      "published_on": "2026-12-20",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-leikeji",
+      "title": "Interactive HTML, cross-report analysis and video timing in AI Studio",
+      "publisher": "雷科技 / TSknight",
+      "url": "https://www.leikeji.com/article/81263",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "gemini-helium-go",
+      "title": "Incremental search in a Go Markdown reader with Helium and Hydrogen",
+      "publisher": "Reddit / r/AntigravityGoogle",
+      "url": "https://www.reddit.com/r/AntigravityGoogle/comments/1yoj1q7/testing_helium_vs_hydrogen_on_a_real_codebase/",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm54-api",
+      "title": "GLM-5.4 API and Coding Plan availability",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "publisher": "Z.ai",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm54-launch",
+      "title": "GLM-5.4 standard API launch",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "publisher": "Z.ai",
+      "published_on": "2026-12-02",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm54-pricing",
+      "title": "Z.ai standard token rates for GLM-5.4",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "publisher": "Z.ai",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen4max-api",
+      "title": "Qwen4-Max regional prices and input limits",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max",
+      "publisher": "Alibaba Cloud",
+      "published_on": "2026-12-11",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen435-api",
+      "title": "Qwen4-35B-A3B API and regional prices",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b",
+      "publisher": "Alibaba Cloud",
+      "published_on": "2026-12-10",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen435-card",
+      "title": "Qwen4-35B-A3B Apache 2.0 weights and deployment notes",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publisher": "Qwen",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm-5.4-vals-settings",
+      "title": "glm-5.4 · model settings",
+      "url": "https://www.vals.ai/models/zai_glm-5.4",
+      "publisher": "Vals AI",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen4-max-vals-settings",
+      "title": "qwen4-max · model settings",
+      "url": "https://www.vals.ai/models/alibaba_qwen4-max",
+      "publisher": "Vals AI",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm-5.4-aa",
+      "title": "glm-5.4 · task results in the model FAQ",
+      "url": "https://artificialanalysis.ai/models/glm-5-4",
+      "publisher": "Artificial Analysis",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen4-max-aa",
+      "title": "qwen4-max · task results in the model FAQ",
+      "url": "https://artificialanalysis.ai/models/qwen4-max",
+      "publisher": "Artificial Analysis",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen4-35b-a3b-aa",
+      "title": "qwen4-35b-a3b · task results in the model FAQ",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "publisher": "Artificial Analysis",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm54-card-review",
+      "title": "Mobile information card from a group chat",
+      "url": "https://www.woshipm.com/ai/6498783.html",
+      "publisher": "沃垠AI",
+      "published_on": "2026-11-24",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "glm54-trade-review",
+      "title": "Testing an interactive trade dashboard",
+      "url": "https://m.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
+      "publisher": "雷峰网 / 李娜",
+      "published_on": "2026-12-01",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen4max-sulat",
+      "title": "Qwen4-Max API trials on a source dump and invoice",
+      "url": "https://news.sulat.com/2026/12/19/workbuddy-qwen4-max/",
+      "publisher": "Sulat / JP Caparas",
+      "published_on": "2026-12-19",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "qwen435-ooo",
+      "title": "Qwen4-35B-A3B local trials with three seeds",
+      "url": "https://ooo.run/post/qwen4-vs-muse-glimmer-1-5-rtx-5090.html",
+      "publisher": "O's World",
+      "published_on": "2026-12-20",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-32-flash-launch",
+      "title": "Kimi K3.2 Flash release, access and reported evaluations",
+      "publisher": "Moonshot AI",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-32-api",
+      "title": "Kimi K3.2 Flash capabilities and API access requirements",
+      "publisher": "Moonshot AI",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-32-price",
+      "title": "Kimi API pricing and current availability",
+      "publisher": "Moonshot AI",
+      "url": "https://platform.kimi.ai/docs/pricing/chat",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-32-table",
+      "title": "Transcript of the Moonshot evaluation table and settings",
+      "publisher": "FlowSynt",
+      "url": "https://news.flowsynt.com/kimi-k3-2-flash-moonshot-2026-12-22/",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-32-ifanr",
+      "title": "Three.js scenes and a recording-to-web test in Kimi Code",
+      "publisher": "爱范儿",
+      "url": "https://www.ifanr.com/1703628",
+      "published_on": "2026-12-22",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "kimi-32-aa",
+      "title": "Kimi K3.2 Flash at Max · task results",
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+      "published_on": null,
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "arena-frontend-2026-12-21",
+      "title": "WebDev Arena · Frontend, December 21",
+      "publisher": "Arena",
+      "url": "https://arena.ai/leaderboard/code/webdev/frontend",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
+    },
+    {
+      "id": "arena-reference-based-design-2026-12-21",
+      "title": "WebDev Arena · Reference-Based Design, December 21",
+      "publisher": "Arena",
+      "url": "https://arena.ai/leaderboard/code/webdev/reference-based-design",
+      "published_on": "2026-12-21",
+      "checked_on": "2026-12-23",
+      "review_days": 14
     }
   ]
 }

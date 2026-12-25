@@ -45,6 +45,8 @@ MESSAGES = {
     'shortlist': '候选推荐', 'provisional': '暂定推荐', 'insufficient_evidence': '证据不足',
     'limited': '有限', 'insufficient': '不足', 'low': '低', 'medium': '中', 'high': '高',
     'unknown': '未知', 'stay': '继续使用', 'test_first': '先试做', 'consider_switch': '考虑切换',
+    'Official clients only. Public API pending': '仅官方客户端或网页，公共 API 尚未开放',
+    'API not publicly available': '公共 API 尚未开放',
     'user_listed': '用户已有资源', 'verify_account_access': '需确认账号权限',
     'input_modality_not_verified': '未核实所需输入形式', 'context_too_small_or_unknown': '上下文不足或未核实',
     'tools_not_verified': '未核实工具支持', 'closed_weights': '没有该型号可下载的开放权重',

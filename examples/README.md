@@ -13,6 +13,23 @@ For older examples, use the date shown in each saved output. October examples
 that reference previously removed models can be reproduced from the
 [October catalog archive](https://github.com/ylv01/prompt-harbor/tree/4851e016b37f11b6c427835fec20792e00ea0307).
 
+## Public model access
+
+The [five-model example](public-models.json) asks which model to call from
+a workflow that generates a React page. Run it against the December 23 catalog.
+
+```sh
+python skills/promptharbor/scripts/harbor.py recommend --job examples/public-models.json --as-of 2026-12-23
+```
+
+| How the user works | Job settings | Shortlist |
+|---|---|---|
+| Interactive client | `api_required: false` | Kimi K3.2 Flash, Gemini Helium, Qwen4-Max |
+| Self-service API | `api_required: true` | Gemini Helium, Qwen4-Max, GLM-5.4 |
+| Downloadable weights | `api_required: false`, `open_weights_only: true` | Qwen4-35B-A3B |
+
+在这五款里，手动用网页做前端时可继续用 Kimi。接入自动化流水线时，Kimi 的公共 API 尚未开放，建议改用表中第二行的候选。要在本地部署，只有 Qwen4-35B-A3B 已公开权重。价格栏里的预告价不会用于预算筛选。
+
 ## Claude 5.6
 
 The [two-model book page](claude56-web.json) asks for working interactions.

@@ -101,6 +101,10 @@ def validate(data):
         require(set(model["input_modalities"]) <= MODALITIES, "Invalid modality")
         require(model["status"] in {"available", "preview", "retired"}, "Invalid lifecycle")
         require(type(model["open_weights"]) is bool, "open_weights must be boolean")
+        require(type(model.get("client_only", False)) is bool, "client_only must be boolean")
+        if model.get("client_only"):
+            require(not model["open_weights"] and model["price_usd_per_million"] is None,
+                    "Client-only access cannot supply open weights or a public API budget rate")
         require(model["context_tokens"] is None or type(model["context_tokens"]) is int
                 and model["context_tokens"] > 0, "Invalid context")
         require(iso(model["verified_on"]) <= snapshot, "Future model metadata")
@@ -178,7 +182,7 @@ def classify(prompt, data):
 
 def validate_job(job, data):
     allowed = {"tasks", "prompt", "classification_method", "classification_confidence", "notes",
-               "current_model", "available_models", "input_modalities", "context_tokens", "tools_required",
+               "current_model", "available_models", "input_modalities", "context_tokens", "tools_required", "api_required",
                "open_weights_only", "allow_preview", "priority", "max_input_price", "max_output_price", "community_weight", "language"}
     require(isinstance(job, dict) and not set(job) - allowed, "Unknown job field")
     resolve_language(job.get('language'))
@@ -186,7 +190,7 @@ def validate_job(job, data):
     require(isinstance(job.get("tasks"), list) and 0 < len(job["tasks"]) <= 6, "Provide 1–6 task IDs")
     require(all(isinstance(t, str) for t in job["tasks"]) and set(job["tasks"]) <= tasks, "Unknown task ID")
     require(len(job["tasks"]) == len(set(job["tasks"])), "Duplicate task ID")
-    for key in ("tools_required", "open_weights_only", "allow_preview"):
+    for key in ("tools_required", "api_required", "open_weights_only", "allow_preview"):
         require(key not in job or type(job[key]) is bool, f"{key} must be boolean")
     for key in ("context_tokens", "max_input_price", "max_output_price"):
         if key in job:
@@ -247,13 +251,15 @@ def eligibility(model, job, data, today):
         reasons.append("context_too_small_or_unknown")
     if job.get("tools_required") and model["tool_calling"] is not True:
         reasons.append("tools_not_verified")
+    if job.get("api_required") and model.get("client_only"):
+        reasons.append("no_public_api")
     if job.get("open_weights_only") and not model["open_weights"]:
         reasons.append("closed_weights")
     for side in ("input", "output"):
         cap = job.get(f"max_{side}_price")
         if cap is not None:
             price = model["price_usd_per_million"]
-            # Only standard short-context rates are represented in the seed dataset.
+            # Budget filters use active rates only, never announced or display-only prices.
             if price is None or job.get("context_tokens", 0) > price["max_input_tokens"]:
                 reasons.append(f"{side}_price_unknown_for_request")
             elif price[side] > cap:
@@ -419,11 +425,14 @@ def route(job, data, today=None):
             continue
         direct = set().union(*(set(e["direct_tasks"]) for e in rows if e["measurement"] and e["kind"] != "community_test")) & tasks
         independent = set().union(*(set(e["direct_tasks"]) for e in rows if e["kind"] == "independent_eval")) & tasks
+        access = "user_listed" if "available_models" in job else "verify_account_access"
+        if model.get("client_only"):
+            access = "client_only"
         candidates.append({"model_id": model["id"], "name": model["name"], "direct_tasks": sorted(direct),
                            "independent_tasks": sorted(independent), "covered_tasks": sorted(coverage),
                            "missing_tasks": sorted(tasks - coverage), "evidence": rows,
                            "price": model["price_usd_per_million"], "limitations": catalog_text(data, 'models', model['id'], 'notes', model['notes'], language),
-                           "resources": {"access": "user_listed" if "available_models" in job else "verify_account_access",
+                           "resources": {"access": access,
                                          "input_modalities": model["input_modalities"], "context_tokens": model["context_tokens"],
                                          "tool_calling": model["tool_calling"], "open_weights": model["open_weights"],
                                          "price_applies": bool(model["price_usd_per_million"] and job.get("context_tokens", 0) <= model["price_usd_per_million"]["max_input_tokens"])},
@@ -481,7 +490,11 @@ def route(job, data, today=None):
                 decision = "provisional"
                 rationale = say("Lowest recorded input and output unit rates among equally covered candidates; total task cost remains unknown.")
             else:
-                warnings.append(say("Cost preference cannot be resolved: rates are missing, tied, or have different tradeoffs."))
+                # A task winner is not a cost winner when prices cannot be compared.
+                primary = None
+                decision = "shortlist"
+                rationale = say("Cost preference cannot be resolved: rates are missing, tied, or have different tradeoffs.")
+                warnings.append(rationale)
     current = job.get("current_model")
     switch = {"action": "unknown", "reason": say("Current model was not provided; do not infer it from the assistant's identity.")}
     if current:
@@ -489,11 +502,14 @@ def route(job, data, today=None):
         eligible_current = next((c for c in candidates if c["model_id"] == current), None)
         hard = next((e["reasons"] for e in excluded if e["model_id"] == current), [])
         hard_incompatible = {"input_modality_not_verified", "context_too_small_or_unknown", "tools_not_verified",
-                             "closed_weights", "input_price_over_budget", "output_price_over_budget", "unavailable_or_preview"}
+                             "closed_weights", "no_public_api", "input_price_over_budget", "output_price_over_budget", "unavailable_or_preview"}
         if current not in known:
             switch = {"action": "unknown", "reason": say("Current model is outside the catalog; verify its exact version and capabilities.")}
         elif candidates and set(hard) & hard_incompatible:
-            switch = {"action": "consider_switch", "reason": say('Current model does not meet a verified hard constraint: {constraints}', constraints=', '.join(say(h) for h in hard))}
+            reasons = [say('API not publicly available' if h == 'no_public_api' else h)
+                       for h in hard if h in hard_incompatible]
+            switch = {"action": "consider_switch", "reason": say(
+                'Current model does not meet a verified hard constraint: {constraints}', constraints=', '.join(reasons))}
         elif eligible_current and (primary == current or tasks == {"general.everyday"}):
             switch = {"action": "stay", "reason": say("No demonstrated benefit outweighs moving this task and its context.")}
         elif candidates and eligible_current:
@@ -591,8 +607,9 @@ def markdown(result, data=None):
     for candidate in result["recommendations"]:
         lines += [f"## {candidate['rank']}. {candidate['name']}", "", candidate["reason"], ""]
         resources = candidate["resources"]
+        access = 'Official clients only. Public API pending' if resources['access'] == 'client_only' else resources['access']
         lines += [say('Access: {access}; open weights: {weights}; context: {context} tokens.',
-                      access=say(resources['access']), weights=say('yes' if resources['open_weights'] else 'no'),
+                      access=say(access), weights=say('yes' if resources['open_weights'] else 'no'),
                       context=resources['context_tokens'] or say('unknown'))]
         reference = candidate.get('price_reference')
         lines += ([say('Price reference')+': '+price_cell(reference, language)] if reference
